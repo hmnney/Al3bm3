@@ -1,39 +1,71 @@
 'use client';
 
-import { useState } from 'react';
-import { ShieldCheck, Save, Eye, EyeOff, LogOut } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { ShieldCheck, Save, Eye, EyeOff, LogOut, Loader2 } from 'lucide-react';
 import { useSettings } from '../../_lib/settings-context';
 import { useToast } from '@/hooks/use-toast';
 import { AdminPageHeader } from '../../_components/admin-page-header';
 import { SettingsCard, SettingRow } from '../../_components/settings-card';
 import { cn } from '@/lib/utils';
-import { logoutAdmin } from '../../_lib/auth';
+import {
+  changeAdminPassword,
+  getAdminUser,
+  logoutAdmin,
+} from '../../_lib/auth';
 import { useRouter } from 'next/navigation';
 
 export default function SecuritySettingsPage() {
   const { settings, update } = useSettings();
   const { toast } = useToast();
   const router = useRouter();
-  const [pwd, setPwd] = useState(settings.security.adminPassword);
+  const [email, setEmail] = useState('');
+  const [pwd, setPwd] = useState('');
   const [confirm, setConfirm] = useState('');
   const [showPwd, setShowPwd] = useState(false);
+  const [saving, setSaving] = useState(false);
 
-  const savePassword = () => {
-    if (pwd.length < 4) {
-      toast({ title: 'كلمة مرور ضعيفة', description: 'يجب أن تكون 4 أحرف على الأقل', variant: 'destructive' });
+  useEffect(() => {
+    void getAdminUser().then((user) => setEmail(user?.email ?? ''));
+  }, []);
+
+  const savePassword = async () => {
+    if (pwd.length < 12) {
+      toast({
+        title: 'كلمة مرور ضعيفة',
+        description: 'استخدم 12 حرفاً على الأقل',
+        variant: 'destructive',
+      });
       return;
     }
-    if (confirm && pwd !== confirm) {
-      toast({ title: 'عدم تطابق', description: 'كلمتا المرور غير متطابقتين', variant: 'destructive' });
+    if (pwd !== confirm) {
+      toast({
+        title: 'عدم تطابق',
+        description: 'كلمتا المرور غير متطابقتين',
+        variant: 'destructive',
+      });
       return;
     }
-    update({ security: { ...settings.security, adminPassword: pwd } });
+
+    setSaving(true);
+    const result = await changeAdminPassword(pwd);
+    setSaving(false);
+
+    if (!result.ok) {
+      toast({
+        title: 'تعذر تغيير كلمة المرور',
+        description: result.error,
+        variant: 'destructive',
+      });
+      return;
+    }
+
+    setPwd('');
     setConfirm('');
-    toast({ title: 'تم الحفظ', description: 'حُفظت كلمة مرور الأدمن الجديدة' });
+    toast({ title: 'تم الحفظ', description: 'تم تحديث كلمة مرور حساب الإدارة' });
   };
 
-  const logoutNow = () => {
-    logoutAdmin();
+  const logoutNow = async () => {
+    await logoutAdmin();
     toast({ title: 'تم تسجيل الخروج', description: 'ستتم إعادة توجيهك لصفحة الدخول' });
     router.replace('/admin/login');
   };
@@ -42,24 +74,34 @@ export default function SecuritySettingsPage() {
     <div className="mx-auto max-w-3xl">
       <AdminPageHeader
         title="الأمان"
-        subtitle="كلمة مرور الأدمن وانتهاء الجلسة والخروج التلقائي"
+        subtitle="حساب الإدارة وانتهاء الجلسة والخروج التلقائي"
       />
 
       <div className="flex flex-col gap-5">
         <SettingsCard
-          title="كلمة مرور الأدمن"
-          description="كلمة المرور اللازمة للوصول إلى لوحة التحكم"
+          title="حساب الإدارة"
+          description="تسجيل الدخول يتم عبر Supabase Auth، ولا توجد كلمة مرور افتراضية أو مشتركة"
           icon={<ShieldCheck className="h-5 w-5" />}
         >
-          <SettingRow label="كلمة المرور الجديدة">
+          {email && (
+            <SettingRow label="البريد الإلكتروني الحالي">
+              <p dir="ltr" className="text-left text-sm font-bold text-foreground">
+                {email}
+              </p>
+            </SettingRow>
+          )}
+
+          <SettingRow label="كلمة المرور الجديدة" hint="12 حرفاً على الأقل">
             <div className="relative">
               <input
                 type={showPwd ? 'text' : 'password'}
+                autoComplete="new-password"
                 value={pwd}
                 onChange={(e) => setPwd(e.target.value)}
                 className="w-full rounded-lg border border-input bg-background/60 px-3 py-2 pl-10 text-sm text-foreground outline-none focus:border-primary"
               />
               <button
+                type="button"
                 onClick={() => setShowPwd((s) => !s)}
                 className="absolute left-2 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
                 aria-label="إظهار/إخفاء"
@@ -72,6 +114,7 @@ export default function SecuritySettingsPage() {
           <SettingRow label="تأكيد كلمة المرور" hint="أعد كتابة كلمة المرور">
             <input
               type={showPwd ? 'text' : 'password'}
+              autoComplete="new-password"
               value={confirm}
               onChange={(e) => setConfirm(e.target.value)}
               placeholder="تأكيد"
@@ -81,11 +124,13 @@ export default function SecuritySettingsPage() {
 
           <div className="mt-3 flex justify-end">
             <button
+              type="button"
               onClick={savePassword}
-              className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-4 py-2 text-sm font-semibold text-white shadow-lg transition-all hover:opacity-90"
+              disabled={saving || !pwd}
+              className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-4 py-2 text-sm font-semibold text-white shadow-lg transition-all hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
             >
-              <Save className="h-4 w-4" />
-              حفظ كلمة المرور
+              {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
+              تغيير كلمة المرور
             </button>
           </div>
         </SettingsCard>
@@ -126,6 +171,7 @@ export default function SecuritySettingsPage() {
             hint="تسجيل خروج بعد فترة خمول"
           >
             <button
+              type="button"
               onClick={() =>
                 update({
                   security: {
@@ -155,6 +201,7 @@ export default function SecuritySettingsPage() {
           description="إنهاء جلستك الحالية فوراً"
         >
           <button
+            type="button"
             onClick={logoutNow}
             className="inline-flex items-center gap-2 rounded-full border border-destructive/40 bg-destructive/10 px-4 py-2 text-sm font-bold text-destructive transition-all hover:bg-destructive/20"
           >
