@@ -1,19 +1,132 @@
 /*
   Secure the admin panel and question bank.
 
-  Before applying this migration:
-  1. Create the admin account in Supabase Dashboard > Authentication > Users.
-  2. Disable public sign-ups in Authentication settings.
-  3. After this migration, add that user's UUID to public.admin_users using
-     the SQL editor (see SECURITY_SETUP.md). No admin is created automatically,
-     because this migration must never invent or embed a credential.
+  This migration is intentionally self-contained for the live project, where
+  the normalized questions/categories tables were never created and the data
+  still lives in the app_state.admin-data JSON blob. It first creates those
+  tables, copies the blob data into them, and keeps the original app_state
+  rows untouched as a fallback. Only then does it lock down access.
 
-  Result:
-  - Visitors can read questions, categories, interactive categories, and
-    question media so the game keeps working without an account.
-  - Only accounts listed in admin_users can insert, update, or delete data.
-  - Admin settings (including any legacy AI key) are no longer public.
+  Legacy point values are mapped to the current board values:
+  200 -> 250, 400 -> 500, 600 -> 750.
 */
+
+-- ---------------------------------------------------------------------------
+-- Backup + normalized tables + one-time blob migration
+-- ---------------------------------------------------------------------------
+
+DO $$
+BEGIN
+  IF to_regclass('public.app_state_backup_20261231') IS NULL THEN
+    EXECUTE 'CREATE TABLE public.app_state_backup_20261231 AS SELECT * FROM public.app_state';
+  END IF;
+END $$;
+
+ALTER TABLE public.app_state_backup_20261231 ENABLE ROW LEVEL SECURITY;
+REVOKE ALL ON TABLE public.app_state_backup_20261231 FROM anon, authenticated;
+
+CREATE TABLE IF NOT EXISTS public.questions (
+  id text PRIMARY KEY,
+  category text NOT NULL,
+  points integer NOT NULL,
+  difficulty text NOT NULL DEFAULT 'medium',
+  question text NOT NULL,
+  question_type text NOT NULL DEFAULT 'normal',
+  option_a text,
+  option_b text,
+  option_c text,
+  option_d text,
+  answer text NOT NULL,
+  image text,
+  audio text,
+  video text,
+  tmdb_id integer,
+  tmdb_media text,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  updated_at timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS public.categories (
+  id text PRIMARY KEY,
+  name text NOT NULL,
+  description text NOT NULL DEFAULT '',
+  glyph text NOT NULL DEFAULT '',
+  gradient text NOT NULL DEFAULT '',
+  image text,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  updated_at timestamptz NOT NULL DEFAULT now()
+);
+
+INSERT INTO public.categories (id, name, description, glyph, gradient, image)
+SELECT
+  c->>'id',
+  COALESCE(NULLIF(c->>'name', ''), c->>'id'),
+  COALESCE(c->>'description', ''),
+  COALESCE(NULLIF(c->>'glyph', ''), '🎯'),
+  COALESCE(NULLIF(c->>'gradient', ''), 'from-blue-500/80 to-indigo-700/80'),
+  NULLIF(c->>'image', '')
+FROM public.app_state,
+     jsonb_array_elements(
+       CASE
+         WHEN jsonb_typeof(data->'categories') = 'array' THEN data->'categories'
+         ELSE '[]'::jsonb
+       END
+     ) AS c
+WHERE id = 'admin-data'
+  AND NULLIF(c->>'id', '') IS NOT NULL
+ON CONFLICT (id) DO NOTHING;
+
+INSERT INTO public.questions (
+  id, category, points, difficulty, question, question_type,
+  option_a, option_b, option_c, option_d, answer, image, audio, video,
+  tmdb_id, tmdb_media
+)
+SELECT
+  q->>'id',
+  q->>'categoryId',
+  CASE COALESCE((q->>'points')::integer, 500)
+    WHEN 200 THEN 250
+    WHEN 400 THEN 500
+    WHEN 600 THEN 750
+    ELSE COALESCE((q->>'points')::integer, 500)
+  END,
+  CASE
+    WHEN q->>'difficulty' IN ('easy', 'medium', 'hard') THEN q->>'difficulty'
+    ELSE 'medium'
+  END,
+  q->>'question',
+  CASE
+    WHEN q->>'questionType' = 'multiple_choice' THEN 'multiple_choice'
+    ELSE 'normal'
+  END,
+  NULLIF(q->>'optionA', ''),
+  NULLIF(q->>'optionB', ''),
+  NULLIF(q->>'optionC', ''),
+  NULLIF(q->>'optionD', ''),
+  q->>'answer',
+  NULLIF(q->>'image', ''),
+  NULLIF(q->>'audio', ''),
+  NULLIF(q->>'video', ''),
+  NULLIF(q->>'tmdb_id', '')::integer,
+  NULLIF(q->>'tmdb_media', '')
+FROM public.app_state,
+     jsonb_array_elements(
+       CASE
+         WHEN jsonb_typeof(data->'questions') = 'array' THEN data->'questions'
+         ELSE '[]'::jsonb
+       END
+     ) AS q
+WHERE id = 'admin-data'
+  AND NULLIF(q->>'id', '') IS NOT NULL
+  AND NULLIF(q->>'categoryId', '') IS NOT NULL
+  AND NULLIF(q->>'question', '') IS NOT NULL
+  AND NULLIF(q->>'answer', '') IS NOT NULL
+ON CONFLICT (id) DO NOTHING;
+
+CREATE INDEX IF NOT EXISTS idx_questions_category ON public.questions (category);
+CREATE INDEX IF NOT EXISTS idx_questions_category_points ON public.questions (category, points);
+CREATE INDEX IF NOT EXISTS idx_questions_updated_at ON public.questions (updated_at DESC);
+CREATE INDEX IF NOT EXISTS idx_categories_name ON public.categories (name);
 
 -- ---------------------------------------------------------------------------
 -- Admin allow-list
