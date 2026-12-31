@@ -1,0 +1,3152 @@
+[
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "البداية (Inception)",
+  "image": "movie-posters/1.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "بين النجوم (Interstellar)",
+  "image": "movie-posters/2.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "بريكينغ باد (Breaking Bad)",
+  "image": "movie-posters/3.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "صراع العروش (Game of Thrones)",
+  "image": "movie-posters/4.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "فارس الظلام (The Dark Knight)",
+  "image": "movie-posters/5.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "لا كاسا دي بابيل (La Casa de Papel)",
+  "image": "movie-posters/6.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "طفيلي (Parasite)",
+  "image": "movie-posters/7.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "ويبلاش (Whiplash)",
+  "image": "movie-posters/8.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "المحقق الحقيقي (True Detective)",
+  "image": "movie-posters/9.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "تشيرنوبيل (Chernobyl)",
+  "image": "movie-posters/10.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "جزيرة شاتر (Shutter Island)",
+  "image": "movie-posters/11.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "بيكي بلايندرز (Peaky Blinders)",
+  "image": "movie-posters/12.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "أولدبوي (Oldboy)",
+  "image": "movie-posters/13.jpg",
+  "options": [
+   "المطارد (The Chaser)",
+   "أولدبوي (Oldboy)",
+   "رأيت الشيطان (I Saw the Devil)",
+   "الأم (Mother)"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "الظلام (Dark)",
+  "image": "movie-posters/14.jpg",
+  "options": [
+   "1899",
+   "خلف عينيها (Behind Her Eyes)",
+   "المسافرون (Travelers)",
+   "الظلام (Dark)"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "الانفصال (Severance)",
+  "image": "movie-posters/15.jpg",
+  "options": [
+   "الانفصال (Severance)",
+   "سايلو (Silo)",
+   "مؤسسة (Foundation)",
+   "من أجل كل البشرية (For All Mankind)"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "السجناء (Prisoners)",
+  "image": "movie-posters/16.jpg",
+  "options": [
+   "زودياك (Zodiac)",
+   "نهر غامض (Mystic River)",
+   "السجناء (Prisoners)",
+   "الطفلة المفقودة (Gone Baby Gone)"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "ذكريات جريمة قتل (Memories of Murder)",
+  "image": "movie-posters/17.jpg",
+  "options": [
+   "حرق (Burning)",
+   "ذكريات جريمة قتل (Memories of Murder)",
+   "المطارد (The Chaser)",
+   "الخادمة (The Handmaiden)"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "حرائق (Incendies)",
+  "image": "movie-posters/18.jpg",
+  "options": [
+   "وجدة (Wadjda)",
+   "كفرناحوم (Capernaum)",
+   "قضية رقم 23 (The Insult)",
+   "حرائق (Incendies)"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "الخيميائي المعدني الكامل: الأخوّة (Fullmetal Alchemist: Brotherhood)",
+  "image": "anime-posters/1.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "القناص (Hunter × Hunter)",
+  "image": "anime-posters/2.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "ملحمة فينلاند (Vinland Saga)",
+  "image": "anime-posters/3.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "موب سايكو 100 (Mob Psycho 100)",
+  "image": "anime-posters/4.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "بوابة شتاينز (Steins;Gate)",
+  "image": "anime-posters/5.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "كود غياس (Code Geass)",
+  "image": "anime-posters/6.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "الوحش (Monster)",
+  "image": "anime-posters/7.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "بيرسيرك (Berserk)",
+  "image": "anime-posters/8.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "نيون جينيسيس إيفانجيليون (Neon Genesis Evangelion)",
+  "image": "anime-posters/9.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "غينتاما (Gintama)",
+  "image": "anime-posters/10.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "هاجيمي نو إيبو (Hajime no Ippo)",
+  "image": "anime-posters/11.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "بينغ بونغ: الأنيميشن (Ping Pong the Animation)",
+  "image": "anime-posters/12.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "تيكنولايز (Texhnolyze)",
+  "image": "anime-posters/13.jpg",
+  "options": [
+   "إرغو بروكسي (Ergo Proxy)",
+   "تيكنولايز (Texhnolyze)",
+   "الشبح في الصدفة (Ghost in the Shell)",
+   "سايكو-باس (Psycho-Pass)"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "تجارب لاين التسلسلية (Serial Experiments Lain)",
+  "image": "anime-posters/14.jpg",
+  "options": [
+   "بوغي بوب فانتوم (Boogiepop Phantom)",
+   "بارانويا أيجنت (Paranoia Agent)",
+   "هيغوراشي (Higurashi)",
+   "تجارب لاين التسلسلية (Serial Experiments Lain)"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "كايبا (Kaiba)",
+  "image": "anime-posters/15.jpg",
+  "options": [
+   "كايبا (Kaiba)",
+   "ميند غيم (Mind Game)",
+   "كاتاناغاتاري (Katanagatari)",
+   "ماوارو بينغويندرام (Mawaru Penguindrum)"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "مجرة التاتامي (The Tatami Galaxy)",
+  "image": "anime-posters/16.jpg",
+  "options": [
+   "نيتشيجو (Nichijou)",
+   "سايونارا زيتسوبو سينسي (Sayonara Zetsubou Sensei)",
+   "مجرة التاتامي (The Tatami Galaxy)",
+   "باكيمونوغاتاري (Bakemonogatari)"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "شوا غينروكو راكوغو شينجو (Shouwa Genroku Rakugo Shinjuu)",
+  "image": "anime-posters/17.jpg",
+  "options": [
+   "تشيهايافورو (Chihayafuru)",
+   "هيوغي مونو (Hyouge Mono)",
+   "ساكاميتشي نو أبولون (Kids on the Slope)",
+   "شوا غينروكو راكوغو شينجو (Shouwa Genroku Rakugo Shinjuu)"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا الأنمي؟",
+  "answer": "موشيشي (Mushishi)",
+  "image": "anime-posters/18.jpg",
+  "options": [
+   "ناتسومي وكتاب الأصدقاء (Natsume's Book of Friends)",
+   "موشيشي (Mushishi)",
+   "دورورو (Dororo)",
+   "رحلة كينو (Kino's Journey)"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "The Witcher 3: Wild Hunt",
+  "image": "game-posters/1.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Red Dead Redemption 2",
+  "image": "game-posters/2.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "God of War Ragnarök",
+  "image": "game-posters/3.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Elden Ring",
+  "image": "game-posters/4.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Cyberpunk 2077",
+  "image": "game-posters/5.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "The Legend of Zelda: Breath of the Wild",
+  "image": "game-posters/6.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Hollow Knight",
+  "image": "game-posters/7.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Persona 5 Royal",
+  "image": "game-posters/8.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Death Stranding",
+  "image": "game-posters/9.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Bloodborne",
+  "image": "game-posters/10.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Sekiro: Shadows Die Twice",
+  "image": "game-posters/11.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Hades",
+  "image": "game-posters/12.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Outer Wilds",
+  "image": "game-posters/13.jpg",
+  "options": [
+   "Outer Wilds",
+   "The Outer Worlds",
+   "No Man's Sky",
+   "Subnautica"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Disco Elysium",
+  "image": "game-posters/14.jpg",
+  "options": [
+   "Kentucky Route Zero",
+   "Disco Elysium",
+   "NORCO",
+   "Citizen Sleeper"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Return of the Obra Dinn",
+  "image": "game-posters/15.jpg",
+  "options": [
+   "Papers, Please",
+   "The Case of the Golden Idol",
+   "Return of the Obra Dinn",
+   "Strange Horticulture"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Tunic",
+  "image": "game-posters/16.jpg",
+  "options": [
+   "Death's Door",
+   "Hyper Light Drifter",
+   "Unsighted",
+   "Tunic"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Pathologic 2",
+  "image": "game-posters/17.jpg",
+  "options": [
+   "Pathologic 2",
+   "Darkwood",
+   "The Void",
+   "Knock-Knock"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذه اللعبة؟",
+  "answer": "Rain World",
+  "image": "game-posters/18.jpg",
+  "options": [
+   "Axiom Verge",
+   "Rain World",
+   "Environmental Station Alpha",
+   "Animal Well"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Jaws",
+  "image": "movie-posters/19.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Attack on Titan",
+  "image": "anime-posters/19.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "My Hero Academia",
+  "image": "anime-posters/20.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "My Hero Academia Season 2",
+  "image": "anime-posters/21.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "One Punch Man",
+  "image": "anime-posters/22.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "My Hero Academia Season 3",
+  "image": "anime-posters/23.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Death Note",
+  "image": "anime-posters/24.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fullmetal Alchemist: Brotherhood",
+  "image": "anime-posters/25.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Your Name.",
+  "image": "anime-posters/26.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hunter x Hunter (2011)",
+  "image": "anime-posters/27.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Demon Slayer: Kimetsu no Yaiba",
+  "image": "anime-posters/28.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Seven Deadly Sins",
+  "image": "anime-posters/29.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "A Silent Voice",
+  "image": "anime-posters/30.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Attack on Titan Season 2",
+  "image": "anime-posters/31.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "One Piece",
+  "image": "anime-posters/32.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Attack on Titan Season 3",
+  "image": "anime-posters/33.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Spirited Away",
+  "image": "anime-posters/34.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Attack on Titan Season 3 Part 2",
+  "image": "anime-posters/35.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Assassination Classroom Second Season",
+  "image": "anime-posters/36.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Haikyu!!",
+  "image": "anime-posters/37.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Assassination Classroom",
+  "image": "anime-posters/38.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Seven Deadly Sins: Revival of the Commandments",
+  "image": "anime-posters/39.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "No Game, No Life",
+  "image": "anime-posters/40.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+  "image": "anime-posters/41.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Steins;Gate",
+  "image": "anime-posters/42.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Jujutsu Kaisen",
+  "image": "anime-posters/43.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Your Lie in April",
+  "image": "anime-posters/44.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Attack on Titan: The Final Season",
+  "image": "anime-posters/45.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Naruto: Shippuden",
+  "image": "anime-posters/46.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Promised Neverland",
+  "image": "anime-posters/47.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Toradora!",
+  "image": "anime-posters/48.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Haikyu!! 2nd Season",
+  "image": "anime-posters/49.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Sword Art Online",
+  "image": "anime-posters/50.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Code Geass: Lelouch of the Rebellion",
+  "image": "anime-posters/51.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Tokyo Ghoul",
+  "image": "anime-posters/52.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Noragami",
+  "image": "anime-posters/53.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Howl's Moving Castle",
+  "image": "anime-posters/54.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Food Wars! Shokugeki no Soma",
+  "image": "anime-posters/55.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "ERASED",
+  "image": "anime-posters/56.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Noragami Aragoto",
+  "image": "anime-posters/57.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Naruto",
+  "image": "anime-posters/58.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Haikyu!! 3rd Season",
+  "image": "anime-posters/59.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Parasyte -the maxim-",
+  "image": "anime-posters/60.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Mob Psycho 100",
+  "image": "anime-posters/61.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Cowboy Bebop",
+  "image": "anime-posters/62.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "My Hero Academia Season 5",
+  "image": "anime-posters/63.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Re:ZERO -Starting Life in Another World-",
+  "image": "anime-posters/64.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Code Geass: Lelouch of the Rebellion R2",
+  "image": "anime-posters/65.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Violet Evergarden",
+  "image": "anime-posters/66.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fullmetal Alchemist",
+  "image": "anime-posters/67.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fate/Zero",
+  "image": "anime-posters/68.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Princess Mononoke",
+  "image": "anime-posters/69.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Angel Beats!",
+  "image": "anime-posters/70.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Gurren Lagann",
+  "image": "anime-posters/71.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avatar: The Last Airbender Book 3: Fire",
+  "image": "anime-posters/72.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "anohana: The Flower We Saw That Day",
+  "image": "anime-posters/73.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "My Neighbor Totoro",
+  "image": "anime-posters/74.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Psycho-Pass",
+  "image": "anime-posters/75.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "One-Punch Man 2",
+  "image": "anime-posters/76.jpg"
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Death Parade",
+  "image": "anime-posters/77.jpg",
+  "options": [
+   "Death Parade",
+   "Demon Slayer: Kimetsu no Yaiba - Entertainment District Arc",
+   "anohana: The Flower We Saw That Day",
+   "Fairy Tail Final Season"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fairy Tail Final Season",
+  "image": "anime-posters/78.jpg",
+  "options": [
+   "Fairy Tail Final Season",
+   "My Neighbor Totoro",
+   "Gurren Lagann",
+   "Kill la Kill"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Future Diary",
+  "image": "anime-posters/79.jpg",
+  "options": [
+   "One-Punch Man 2",
+   "Gurren Lagann",
+   "The Future Diary",
+   "Psycho-Pass"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Kill la Kill",
+  "image": "anime-posters/80.jpg",
+  "options": [
+   "Fate/Zero Season 2",
+   "Kill la Kill",
+   "KonoSuba: God's Blessing on This Wonderful World!",
+   "One-Punch Man 2"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Demon Slayer: Kimetsu no Yaiba - Entertainment District Arc",
+  "image": "anime-posters/81.jpg",
+  "options": [
+   "Wolf Children",
+   "Demon Slayer: Kimetsu no Yaiba - Entertainment District Arc",
+   "Bakemonogatari",
+   "Death Parade"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Wolf Children",
+  "image": "anime-posters/82.jpg",
+  "options": [
+   "Wolf Children",
+   "The Future Diary",
+   "Kill la Kill",
+   "Ansatsu Kyoushitsu 2nd Season: Kagaijugyou-hen"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Blue Exorcist",
+  "image": "anime-posters/83.jpg",
+  "options": [
+   "Blue Exorcist",
+   "Fairy Tail Final Season",
+   "Psycho-Pass",
+   "Demon Slayer: Kimetsu no Yaiba - Entertainment District Arc"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Dr. STONE",
+  "image": "anime-posters/84.jpg",
+  "options": [
+   "Dr. STONE",
+   "The Future Diary",
+   "Kill la Kill",
+   "KonoSuba: God's Blessing on This Wonderful World!"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "KonoSuba: God's Blessing on This Wonderful World!",
+  "image": "anime-posters/85.jpg",
+  "options": [
+   "Fate/Zero Season 2",
+   "KonoSuba: God's Blessing on This Wonderful World!",
+   "Death Parade",
+   "Fairy Tail Final Season"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fate/Zero Season 2",
+  "image": "anime-posters/86.jpg",
+  "options": [
+   "Fairy Tail Final Season",
+   "Avatar: The Last Airbender Book 2: Earth",
+   "KonoSuba: God's Blessing on This Wonderful World!",
+   "Fate/Zero Season 2"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Bakemonogatari",
+  "image": "anime-posters/87.jpg",
+  "options": [
+   "Dr. STONE",
+   "Bakemonogatari",
+   "Food Wars! The Second Plate",
+   "Sword Art Online II"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Ouran High School Host Club",
+  "image": "anime-posters/88.jpg",
+  "options": [
+   "Ouran High School Host Club",
+   "Dr. STONE",
+   "Ansatsu Kyoushitsu 2nd Season: Kagaijugyou-hen",
+   "Clannad ~After Story~"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Ansatsu Kyoushitsu 2nd Season: Kagaijugyou-hen",
+  "image": "anime-posters/89.jpg",
+  "options": [
+   "Blue Exorcist",
+   "Ansatsu Kyoushitsu 2nd Season: Kagaijugyou-hen",
+   "Avatar: The Last Airbender Book 2: Earth",
+   "Ouran High School Host Club"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Clannad ~After Story~",
+  "image": "anime-posters/90.jpg",
+  "options": [
+   "Clannad ~After Story~",
+   "The Devil is a Part-Timer!",
+   "KonoSuba: God's Blessing on This Wonderful World!",
+   "Wolf Children"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Neon Genesis Evangelion",
+  "image": "anime-posters/91.jpg",
+  "options": [
+   "Fate/Zero Season 2",
+   "Clannad ~After Story~",
+   "The Devil is a Part-Timer!",
+   "Neon Genesis Evangelion"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "KonoSuba: God's Blessing on This Wonderful World! 2",
+  "image": "anime-posters/92.jpg",
+  "options": [
+   "Bakemonogatari",
+   "Ouran High School Host Club",
+   "Dr. STONE",
+   "KonoSuba: God's Blessing on This Wonderful World! 2"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avatar: The Last Airbender Book 2: Earth",
+  "image": "anime-posters/93.jpg",
+  "options": [
+   "Avatar: The Last Airbender Book 2: Earth",
+   "Sword Art Online II",
+   "Ouran High School Host Club",
+   "Neon Genesis Evangelion"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Sword Art Online II",
+  "image": "anime-posters/94.jpg",
+  "options": [
+   "Durarara!!",
+   "Sword Art Online II",
+   "Neon Genesis Evangelion",
+   "Clannad ~After Story~"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Food Wars! The Second Plate",
+  "image": "anime-posters/95.jpg",
+  "options": [
+   "Food Wars! The Second Plate",
+   "KonoSuba: God's Blessing on This Wonderful World! 2",
+   "Ansatsu Kyoushitsu 2nd Season: Kagaijugyou-hen",
+   "Soul Eater"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fairy Tail",
+  "image": "anime-posters/96.jpg",
+  "options": [
+   "Clannad ~After Story~",
+   "Fairy Tail",
+   "Demon Slayer: Kimetsu no Yaiba - Mt. Natagumo Arc",
+   "Hunter x Hunter"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Kaguya-sama: Love is War",
+  "image": "anime-posters/97.jpg",
+  "options": [
+   "Soul Eater",
+   "KonoSuba: God's Blessing on This Wonderful World! 2",
+   "Kaguya-sama: Love is War",
+   "Akame ga Kill!"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Devil is a Part-Timer!",
+  "image": "anime-posters/98.jpg",
+  "options": [
+   "Akame ga Kill!",
+   "Rascal Does Not Dream of Bunny Girl Senpai",
+   "Fairy Tail",
+   "The Devil is a Part-Timer!"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Demon Slayer: Kimetsu no Yaiba - Mt. Natagumo Arc",
+  "image": "anime-posters/99.jpg",
+  "options": [
+   "Akame ga Kill!",
+   "The Devil is a Part-Timer!",
+   "Demon Slayer: Kimetsu no Yaiba - Mt. Natagumo Arc",
+   "Durarara!!"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Soul Eater",
+  "image": "anime-posters/100.jpg",
+  "options": [
+   "Soul Eater",
+   "KonoSuba: God's Blessing on This Wonderful World! 2",
+   "Another",
+   "Fairy Tail"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Akame ga Kill!",
+  "image": "anime-posters/101.jpg",
+  "options": [
+   "Food Wars! The Second Plate",
+   "Demon Slayer: Kimetsu no Yaiba - Mt. Natagumo Arc",
+   "Akame ga Kill!",
+   "Another"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Durarara!!",
+  "image": "anime-posters/102.jpg",
+  "options": [
+   "Fairy Tail",
+   "Durarara!!",
+   "The Devil is a Part-Timer!",
+   "Food Wars! The Second Plate"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Rascal Does Not Dream of Bunny Girl Senpai",
+  "image": "anime-posters/103.jpg",
+  "options": [
+   "Rascal Does Not Dream of Bunny Girl Senpai",
+   "Fairy Tail",
+   "Demon Slayer: Kimetsu no Yaiba - Mt. Natagumo Arc",
+   "Akame ga Kill!"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hunter x Hunter",
+  "image": "anime-posters/104.jpg",
+  "options": [
+   "Hunter x Hunter",
+   "Demon Slayer: Kimetsu no Yaiba - Mt. Natagumo Arc",
+   "Durarara!!",
+   "Another"
+  ]
+ },
+ {
+  "category": "anime-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Another",
+  "image": "anime-posters/105.jpg",
+  "options": [
+   "Durarara!!",
+   "The Devil is a Part-Timer!",
+   "Demon Slayer: Kimetsu no Yaiba - Mt. Natagumo Arc",
+   "Another"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Dota 2",
+  "image": "game-posters/19.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Counter-Strike 2",
+  "image": "game-posters/20.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Team Fortress 2",
+  "image": "game-posters/21.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Tetris",
+  "image": "game-posters/22.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "PUBG: BATTLEGROUNDS",
+  "image": "game-posters/23.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Apex Legends",
+  "image": "game-posters/24.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Palworld",
+  "image": "game-posters/25.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Overwatch",
+  "image": "game-posters/26.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Marvel Rivals",
+  "image": "game-posters/27.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Black Myth: Wukong",
+  "image": "game-posters/28.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Rust",
+  "image": "game-posters/29.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Warframe",
+  "image": "game-posters/30.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Lost Ark",
+  "image": "game-posters/31.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Unturned",
+  "image": "game-posters/32.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "War Thunder",
+  "image": "game-posters/33.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Monster Hunter Wilds",
+  "image": "game-posters/34.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "HELLDIVERS 2",
+  "image": "game-posters/35.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Terraria",
+  "image": "game-posters/36.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "World of Warships",
+  "image": "game-posters/37.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Brawlhalla",
+  "image": "game-posters/38.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Left 4 Dead 2",
+  "image": "game-posters/39.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Baldur's Gate 3",
+  "image": "game-posters/40.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Destiny 2",
+  "image": "game-posters/41.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "ARC Raiders",
+  "image": "game-posters/42.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Path of Exile 2",
+  "image": "game-posters/43.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Garry's Mod",
+  "image": "game-posters/44.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Yu-Gi-Oh! Master Duel",
+  "image": "game-posters/45.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Path of Exile",
+  "image": "game-posters/46.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Among Us",
+  "image": "game-posters/47.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Valheim",
+  "image": "game-posters/48.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Forest",
+  "image": "game-posters/49.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Counter-Strike",
+  "image": "game-posters/50.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Witcher 3: Wild Hunt — Remastered",
+  "image": "game-posters/51.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Last Epoch",
+  "image": "game-posters/52.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Goose Goose Duck",
+  "image": "game-posters/53.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Tom Clancy's Rainbow Six Siege",
+  "image": "game-posters/54.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Stardew Valley",
+  "image": "game-posters/55.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "VRChat",
+  "image": "game-posters/56.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Euro Truck Simulator 2",
+  "image": "game-posters/57.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hogwarts Legacy",
+  "image": "game-posters/58.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Phasmophobia",
+  "image": "game-posters/59.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "PAYDAY 2",
+  "image": "game-posters/60.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Schedule I",
+  "image": "game-posters/61.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Borderlands 2",
+  "image": "game-posters/62.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "NARAKA: BLADEPOINT",
+  "image": "game-posters/63.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Sims 4",
+  "image": "game-posters/64.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Project Zomboid",
+  "image": "game-posters/65.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Lethal Company",
+  "image": "game-posters/66.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Monster Hunter: World",
+  "image": "game-posters/67.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "R.E.P.O.",
+  "image": "game-posters/68.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Halo Infinite",
+  "image": "game-posters/69.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Portal 2",
+  "image": "game-posters/70.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Dota Underlords",
+  "image": "game-posters/71.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "ELDEN RING NIGHTREIGN",
+  "image": "game-posters/72.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Raft",
+  "image": "game-posters/73.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "eFootball",
+  "image": "game-posters/74.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Counter-Strike: Condition Zero",
+  "image": "game-posters/75.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hollow Knight: Silksong",
+  "image": "game-posters/76.jpg"
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Battlefield 2042",
+  "image": "game-posters/77.jpg",
+  "options": [
+   "Half-Life 2",
+   "The Binding of Isaac: Rebirth",
+   "Battlefield 2042",
+   "STALZONE"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Black Squad",
+  "image": "game-posters/78.jpg",
+  "options": [
+   "Counter-Strike: Condition Zero",
+   "STALZONE",
+   "Portal 2",
+   "Black Squad"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Deep Rock Galactic",
+  "image": "game-posters/79.jpg",
+  "options": [
+   "Half-Life 2",
+   "ELDEN RING NIGHTREIGN",
+   "Deep Rock Galactic",
+   "Sons Of The Forest"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Half-Life 2",
+  "image": "game-posters/80.jpg",
+  "options": [
+   "Half-Life 2",
+   "ELDEN RING NIGHTREIGN",
+   "Hollow Knight: Silksong",
+   "The Binding of Isaac: Rebirth"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Half-Life",
+  "image": "game-posters/81.jpg",
+  "options": [
+   "Half-Life",
+   "Raft",
+   "Dying Light",
+   "Hollow Knight: Silksong"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "STALZONE",
+  "image": "game-posters/82.jpg",
+  "options": [
+   "Satisfactory",
+   "eFootball",
+   "STALZONE",
+   "Half-Life 2"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Binding of Isaac: Rebirth",
+  "image": "game-posters/83.jpg",
+  "options": [
+   "Trove",
+   "Satisfactory",
+   "Black Squad",
+   "The Binding of Isaac: Rebirth"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Trove",
+  "image": "game-posters/84.jpg",
+  "options": [
+   "Trove",
+   "Deep Rock Galactic",
+   "War Robots",
+   "Sons Of The Forest"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Dying Light",
+  "image": "game-posters/85.jpg",
+  "options": [
+   "Deep Rock Galactic",
+   "Subnautica 2",
+   "Dying Light",
+   "Half-Life"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Sons Of The Forest",
+  "image": "game-posters/86.jpg",
+  "options": [
+   "Half-Life",
+   "Mount & Blade II: Bannerlord",
+   "Sons Of The Forest",
+   "BeamNG.drive"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "BeamNG.drive",
+  "image": "game-posters/87.jpg",
+  "options": [
+   "BeamNG.drive",
+   "Trove",
+   "Sekiro: Shadows Die Twice - GOTY Edition",
+   "Grim Dawn"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Mount & Blade II: Bannerlord",
+  "image": "game-posters/88.jpg",
+  "options": [
+   "STALZONE",
+   "Mount & Blade II: Bannerlord",
+   "Trove",
+   "Half-Life 2"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Satisfactory",
+  "image": "game-posters/89.jpg",
+  "options": [
+   "STALZONE",
+   "Grim Dawn",
+   "Mount & Blade II: Bannerlord",
+   "Satisfactory"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "War Robots",
+  "image": "game-posters/90.jpg",
+  "options": [
+   "War Robots",
+   "Subnautica 2",
+   "The Elder Scrolls V: Skyrim",
+   "Castle Crashers"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Subnautica 2",
+  "image": "game-posters/91.jpg",
+  "options": [
+   "War Robots",
+   "Subnautica 2",
+   "Sekiro: Shadows Die Twice - GOTY Edition",
+   "Mount & Blade II: Bannerlord"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Grim Dawn",
+  "image": "game-posters/92.jpg",
+  "options": [
+   "Life is Strange 2",
+   "Grim Dawn",
+   "Subnautica 2",
+   "Dying Light"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Life is Strange 2",
+  "image": "game-posters/93.jpg",
+  "options": [
+   "Life is Strange 2",
+   "Sons Of The Forest",
+   "Grim Dawn",
+   "Dying Light"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Castle Crashers",
+  "image": "game-posters/94.jpg",
+  "options": [
+   "Grand Theft Auto V Enhanced",
+   "BeamNG.drive",
+   "War Robots",
+   "Castle Crashers"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Sekiro: Shadows Die Twice - GOTY Edition",
+  "image": "game-posters/95.jpg",
+  "options": [
+   "Sekiro: Shadows Die Twice - GOTY Edition",
+   "Grand Theft Auto V Enhanced",
+   "World of Tanks",
+   "Satisfactory"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Counter-Strike: Source",
+  "image": "game-posters/96.jpg",
+  "options": [
+   "Sekiro: Shadows Die Twice - GOTY Edition",
+   "ARK: Survival Evolved",
+   "Subnautica 2",
+   "Counter-Strike: Source"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Resident Evil 4",
+  "image": "game-posters/97.jpg",
+  "options": [
+   "Resident Evil 4",
+   "Counter-Strike: Source",
+   "ARK: Survival Evolved",
+   "Grand Theft Auto V Enhanced"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Elder Scrolls V: Skyrim",
+  "image": "game-posters/98.jpg",
+  "options": [
+   "Castle Crashers",
+   "Subnautica 2",
+   "Life is Strange 2",
+   "The Elder Scrolls V: Skyrim"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "World of Tanks",
+  "image": "game-posters/99.jpg",
+  "options": [
+   "World of Tanks",
+   "Don't Starve Together",
+   "DayZ",
+   "ARK: Survival Evolved"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "DayZ",
+  "image": "game-posters/100.jpg",
+  "options": [
+   "Grand Theft Auto V Enhanced",
+   "Counter-Strike: Source",
+   "DayZ",
+   "Paladins"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "It Takes Two",
+  "image": "game-posters/101.jpg",
+  "options": [
+   "It Takes Two",
+   "Life is Strange 2",
+   "Don't Starve Together",
+   "World of Tanks"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Grand Theft Auto V Enhanced",
+  "image": "game-posters/102.jpg",
+  "options": [
+   "Sekiro: Shadows Die Twice - GOTY Edition",
+   "Grand Theft Auto V Enhanced",
+   "Castle Crashers",
+   "It Takes Two"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Paladins",
+  "image": "game-posters/103.jpg",
+  "options": [
+   "Sekiro: Shadows Die Twice - GOTY Edition",
+   "Paladins",
+   "It Takes Two",
+   "Resident Evil 4"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "ARK: Survival Evolved",
+  "image": "game-posters/104.jpg",
+  "options": [
+   "ARK: Survival Evolved",
+   "World of Tanks",
+   "Don't Starve Together",
+   "The Elder Scrolls V: Skyrim"
+  ]
+ },
+ {
+  "category": "game-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Don't Starve Together",
+  "image": "game-posters/105.jpg",
+  "options": [
+   "Don't Starve Together",
+   "ARK: Survival Evolved",
+   "The Elder Scrolls V: Skyrim",
+   "Resident Evil 4"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avengers: Endgame",
+  "image": "movie-posters/20.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Ne Zha 2",
+  "image": "movie-posters/21.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Furious 7",
+  "image": "movie-posters/22.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Barbie",
+  "image": "movie-posters/23.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avatar",
+  "image": "movie-posters/24.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Zootopia 2",
+  "image": "movie-posters/25.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Spider-Man: Brand New Day",
+  "image": "movie-posters/26.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Sixth Sense",
+  "image": "movie-posters/27.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Top Gun: Maverick",
+  "image": "movie-posters/28.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Deadpool & Wolverine",
+  "image": "movie-posters/29.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Inside Out 2",
+  "image": "movie-posters/30.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avengers: Infinity War",
+  "image": "movie-posters/31.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "I Am Legend",
+  "image": "movie-posters/32.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Aladdin",
+  "image": "movie-posters/33.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Lion King",
+  "image": "movie-posters/34.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Spider-Man: No Way Home",
+  "image": "movie-posters/35.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "World War Z",
+  "image": "movie-posters/36.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Skyfall",
+  "image": "movie-posters/37.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Jumanji: Welcome to the Jungle",
+  "image": "movie-posters/38.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Titanic",
+  "image": "movie-posters/39.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Frozen II",
+  "image": "movie-posters/40.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avengers: Doomsday",
+  "image": "movie-posters/41.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Obsession",
+  "image": "movie-posters/42.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Battle at Lake Changjin",
+  "image": "movie-posters/43.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "A Minecraft Movie",
+  "image": "movie-posters/44.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Super Mario Bros. Movie",
+  "image": "movie-posters/45.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Avengers",
+  "image": "movie-posters/46.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Conjuring: Last Rites",
+  "image": "movie-posters/47.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Spectre",
+  "image": "movie-posters/48.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hi, Mom",
+  "image": "movie-posters/49.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Star Wars: The Force Awakens",
+  "image": "movie-posters/50.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Frozen",
+  "image": "movie-posters/51.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avengers: Age of Ultron",
+  "image": "movie-posters/52.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Wolf Warrior 2",
+  "image": "movie-posters/53.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Jumanji: The Next Level",
+  "image": "movie-posters/54.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Incredibles 2",
+  "image": "movie-posters/55.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Black Panther",
+  "image": "movie-posters/56.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Mission: Impossible – Fallout",
+  "image": "movie-posters/57.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Deadpool 2",
+  "image": "movie-posters/58.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Exorcist",
+  "image": "movie-posters/59.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fast & Furious 6",
+  "image": "movie-posters/60.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Deadpool",
+  "image": "movie-posters/61.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Toy Story 5",
+  "image": "movie-posters/62.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Resident Evil",
+  "image": "movie-posters/63.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Indiana Jones and the Kingdom of the Crystal Skull",
+  "image": "movie-posters/64.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hobbs & Shaw",
+  "image": "movie-posters/65.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Odyssey",
+  "image": "movie-posters/66.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Toy Story 4",
+  "image": "movie-posters/67.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Iron Man 3",
+  "image": "movie-posters/68.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Signs",
+  "image": "movie-posters/69.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "No Time to Die",
+  "image": "movie-posters/70.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Devil Wears Prada 2",
+  "image": "movie-posters/71.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Toy Story 3",
+  "image": "movie-posters/72.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Captain America: Civil War",
+  "image": "movie-posters/73.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Prometheus",
+  "image": "movie-posters/74.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Detective Chinatown 3",
+  "image": "movie-posters/75.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Jurassic World",
+  "image": "movie-posters/76.jpg"
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Aquaman",
+  "image": "movie-posters/77.jpg",
+  "options": [
+   "Aquaman",
+   "Spider-Man: Far From Home",
+   "Captain America: Civil War",
+   "F9"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "F9",
+  "image": "movie-posters/78.jpg",
+  "options": [
+   "F9",
+   "Prometheus",
+   "The Devil Wears Prada 2",
+   "Despicable Me 3"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Men in Black 3",
+  "image": "movie-posters/79.jpg",
+  "options": [
+   "Jurassic World",
+   "The Devil Wears Prada 2",
+   "Men in Black 3",
+   "Detective Chinatown 3"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Despicable Me 3",
+  "image": "movie-posters/80.jpg",
+  "options": [
+   "Captain Marvel",
+   "Despicable Me 3",
+   "Finding Dory",
+   "Jurassic World"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Spider-Man: Far From Home",
+  "image": "movie-posters/81.jpg",
+  "options": [
+   "Sinners",
+   "Spider-Man: Far From Home",
+   "The Nun",
+   "Aquaman"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Sinners",
+  "image": "movie-posters/82.jpg",
+  "options": [
+   "Sinners",
+   "Men in Black 3",
+   "Despicable Me 3",
+   "Mamma Mia!"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Fast X",
+  "image": "movie-posters/83.jpg",
+  "options": [
+   "Fast X",
+   "F9",
+   "Detective Chinatown 3",
+   "Spider-Man: Far From Home"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hancock",
+  "image": "movie-posters/84.jpg",
+  "options": [
+   "Hancock",
+   "Men in Black 3",
+   "Despicable Me 3",
+   "Finding Dory"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Finding Dory",
+  "image": "movie-posters/85.jpg",
+  "options": [
+   "Captain Marvel",
+   "Finding Dory",
+   "Aquaman",
+   "F9"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Captain Marvel",
+  "image": "movie-posters/86.jpg",
+  "options": [
+   "F9",
+   "Mission: Impossible – Rogue Nation",
+   "Finding Dory",
+   "Captain Marvel"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Nun",
+  "image": "movie-posters/87.jpg",
+  "options": [
+   "Hancock",
+   "The Nun",
+   "The Super Mario Galaxy Movie",
+   "Men in Black"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Mission: Impossible – Ghost Protocol",
+  "image": "movie-posters/88.jpg",
+  "options": [
+   "Mission: Impossible – Ghost Protocol",
+   "Hancock",
+   "Mamma Mia!",
+   "Zootopia"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Mamma Mia!",
+  "image": "movie-posters/89.jpg",
+  "options": [
+   "Fast X",
+   "Mamma Mia!",
+   "Mission: Impossible – Rogue Nation",
+   "Mission: Impossible – Ghost Protocol"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Zootopia",
+  "image": "movie-posters/90.jpg",
+  "options": [
+   "Zootopia",
+   "F1",
+   "Finding Dory",
+   "Sinners"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Dark Knight Rises",
+  "image": "movie-posters/91.jpg",
+  "options": [
+   "Captain Marvel",
+   "Zootopia",
+   "F1",
+   "The Dark Knight Rises"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Hannibal",
+  "image": "movie-posters/92.jpg",
+  "options": [
+   "The Nun",
+   "Mission: Impossible – Ghost Protocol",
+   "Hancock",
+   "Hannibal"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Mission: Impossible – Rogue Nation",
+  "image": "movie-posters/93.jpg",
+  "options": [
+   "Mission: Impossible – Rogue Nation",
+   "Men in Black",
+   "Mission: Impossible – Ghost Protocol",
+   "The Dark Knight Rises"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Men in Black",
+  "image": "movie-posters/94.jpg",
+  "options": [
+   "A Quiet Place",
+   "Men in Black",
+   "The Dark Knight Rises",
+   "Zootopia"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Super Mario Galaxy Movie",
+  "image": "movie-posters/95.jpg",
+  "options": [
+   "The Super Mario Galaxy Movie",
+   "Hannibal",
+   "Mamma Mia!",
+   "Despicable Me 4"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Joker",
+  "image": "movie-posters/96.jpg",
+  "options": [
+   "Zootopia",
+   "Joker",
+   "The Hangover Part II",
+   "Night at the Museum"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Alien: Romulus",
+  "image": "movie-posters/97.jpg",
+  "options": [
+   "Despicable Me 4",
+   "Hannibal",
+   "Alien: Romulus",
+   "The Dark Knight"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "F1",
+  "image": "movie-posters/98.jpg",
+  "options": [
+   "The Dark Knight",
+   "The Battle at Lake Changjin II",
+   "Joker",
+   "F1"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Hangover Part II",
+  "image": "movie-posters/99.jpg",
+  "options": [
+   "The Dark Knight",
+   "F1",
+   "The Hangover Part II",
+   "A Quiet Place"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Despicable Me 4",
+  "image": "movie-posters/100.jpg",
+  "options": [
+   "Despicable Me 4",
+   "Hannibal",
+   "Avatar: Fire and Ash",
+   "Joker"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Dark Knight",
+  "image": "movie-posters/101.jpg",
+  "options": [
+   "The Super Mario Galaxy Movie",
+   "The Hangover Part II",
+   "The Dark Knight",
+   "Avatar: Fire and Ash"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "A Quiet Place",
+  "image": "movie-posters/102.jpg",
+  "options": [
+   "Joker",
+   "A Quiet Place",
+   "F1",
+   "The Super Mario Galaxy Movie"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "The Battle at Lake Changjin II",
+  "image": "movie-posters/103.jpg",
+  "options": [
+   "The Battle at Lake Changjin II",
+   "Joker",
+   "The Hangover Part II",
+   "The Dark Knight"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Night at the Museum",
+  "image": "movie-posters/104.jpg",
+  "options": [
+   "Night at the Museum",
+   "The Hangover Part II",
+   "A Quiet Place",
+   "Avatar: Fire and Ash"
+  ]
+ },
+ {
+  "category": "movie-posters",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا العمل؟",
+  "answer": "Avatar: Fire and Ash",
+  "image": "movie-posters/105.jpg",
+  "options": [
+   "A Quiet Place",
+   "F1",
+   "The Hangover Part II",
+   "Avatar: Fire and Ash"
+  ]
+ }
+]

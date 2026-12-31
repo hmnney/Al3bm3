@@ -5,9 +5,18 @@ import { VideoOff, Play } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 interface VideoPlayerProps {
-  /** Video URL — absolute (https://) or root-relative (/video/foo.mp4). */
+  /** Video URL — absolute (https://), root-relative (/video/foo.mp4),
+   *  or a YouTube clip encoded as `youtube:<id>:<startSec>:<endSec>`. */
   src: string;
   className?: string;
+  /** Blur the picture (voice-guessing questions: listen, don't look). */
+  blur?: boolean;
+}
+
+function parseYouTube(src: string): { id: string; start: number; end: number } | null {
+  const m = src.match(/^youtube:([\w-]{6,}):(\d+):(\d+)$/);
+  if (!m) return null;
+  return { id: m[1], start: Number(m[2]), end: Number(m[3]) };
 }
 
 /**
@@ -19,10 +28,11 @@ interface VideoPlayerProps {
  *   onLoadedData, so the spinner clears as soon as metadata arrives.
  * - Logs real errors to console instead of silently showing "unavailable".
  */
-export function VideoPlayer({ src, className }: VideoPlayerProps) {
+export function VideoPlayer({ src, className, blur }: VideoPlayerProps) {
   const [status, setStatus] = useState<'idle' | 'loading' | 'ready' | 'error'>(
     'idle'
   );
+  const yt = parseYouTube(src);
 
   useEffect(() => {
     setStatus('idle');
@@ -77,6 +87,16 @@ export function VideoPlayer({ src, className }: VideoPlayerProps) {
           <span className="h-10 w-10 animate-spin rounded-full border-2 border-white/40 border-t-white" />
         </div>
       )}
+      {yt ? (
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${yt.id}?autoplay=1&start=${yt.start}&end=${yt.end}&rel=0&modestbranding=1&playsinline=1`}
+          title="مقطع السؤال"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowFullScreen
+          onLoad={() => setStatus('ready')}
+          className={cn('h-full w-full', blur && 'scale-110 blur-2xl')}
+        />
+      ) : (
       <video
         src={src}
         controls
@@ -89,8 +109,9 @@ export function VideoPlayer({ src, className }: VideoPlayerProps) {
           console.error('[VideoPlayer] error loading:', src, e);
           setStatus('error');
         }}
-        className="h-full w-full"
+        className={cn('h-full w-full', blur && 'scale-110 blur-2xl')}
       />
+      )}
     </div>
   );
 }

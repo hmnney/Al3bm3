@@ -314,6 +314,7 @@ export function QuestionModal({
                     <div className="w-full max-w-2xl shrink-0">
                       <VideoPlayer
                         src={questionVideoUrl(question.question.video)}
+                        blur={question.question.categoryId === 'guess-voice'}
                       />
                     </div>
                   )}
@@ -434,6 +435,7 @@ export function QuestionModal({
                   <div className="w-full max-w-2xl">
                     <VideoPlayer
                       src={questionVideoUrl(question.question.video)}
+                      blur={question.question.categoryId === 'guess-voice'}
                     />
                   </div>
                 )}

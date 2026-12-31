@@ -49,7 +49,7 @@ export function questionAudioUrl(path: string): string {
 
 /** Resolve a question video URL. Same rules as questionImageUrl. */
 export function questionVideoUrl(path: string): string {
-  if (/^(https?:|data:|blob:)/i.test(path)) return path;
+  if (/^(https?:|data:|blob:|youtube:)/i.test(path)) return path;
   return path.startsWith('/') ? path : `/video/${path}`;
 }
 

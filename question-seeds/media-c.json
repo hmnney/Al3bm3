@@ -1,0 +1,3194 @@
+[
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "الخزنة في البتراء",
+  "image": "guess-image/1.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المعلم؟",
+  "answer": "كنيسة ساغرادا فاميليا في برشلونة",
+  "image": "guess-image/2.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذه القلعة؟",
+  "answer": "قلعة نويشفانشتاين",
+  "image": "guess-image/3.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا الجبل؟",
+  "answer": "جبل فوجي",
+  "image": "guess-image/4.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المبنى؟",
+  "answer": "دار أوبرا سيدني",
+  "image": "guess-image/5.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما المعلم الظاهر في الصورة؟",
+  "answer": "سور الصين العظيم",
+  "image": "guess-image/6.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما المكان الظاهر في الصورة؟",
+  "answer": "قصر الحمراء",
+  "image": "guess-image/7.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما المعلم الذي تراه في الصورة؟",
+  "answer": "معبد أنغكور وات",
+  "image": "guess-image/8.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما المبنى الظاهر في الصورة؟",
+  "answer": "جامع الشيخ زايد الكبير",
+  "image": "guess-image/9.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "أي مكان تاريخي يظهر في الصورة؟",
+  "answer": "ماتشو بيتشو",
+  "image": "guess-image/10.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما المبنى الذي تراه في الصورة؟",
+  "answer": "آيا صوفيا",
+  "image": "guess-image/11.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذه التماثيل؟",
+  "answer": "تماثيل مواي في جزيرة القيامة",
+  "image": "guess-image/12.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما المعلم الذي يظهر جزء منه في الصورة؟",
+  "answer": "برج إيفل",
+  "image": "guess-image/13.jpg",
+  "options": [
+   "برج طوكيو",
+   "برج إيفل",
+   "برج بلاكبول",
+   "برج لاتيسيو"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما المكان الذي يظهر جزء منه في الصورة؟",
+  "answer": "الكولوسيوم",
+  "image": "guess-image/14.jpg",
+  "options": [
+   "مدرج نيم",
+   "مدرج بولا",
+   "مدرج فيرونا",
+   "الكولوسيوم"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما المبنى الذي يظهر جزء منه في الصورة؟",
+  "answer": "تاج محل",
+  "image": "guess-image/15.jpg",
+  "options": [
+   "مقبرة همايون",
+   "مسجد بادشاهي",
+   "تاج محل",
+   "ضريح بيبي كا مقبرة"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا التمثال؟",
+  "answer": "تمثال الحرية",
+  "image": "guess-image/16.jpg",
+  "options": [
+   "تمثال الحرية",
+   "تمثال الوحدة",
+   "تمثال المسيح الفادي",
+   "تمثال الوطن الأم"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا الجسر؟",
+  "answer": "جسر البوابة الذهبية",
+  "image": "guess-image/17.jpg",
+  "options": [
+   "جسر بروكلين",
+   "جسر أكاشي كايكيو",
+   "جسر 25 أبريل",
+   "جسر البوابة الذهبية"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا البرج؟",
+  "answer": "برج إليزابيث (بيغ بن)",
+  "image": "guess-image/18.jpg",
+  "options": [
+   "برج ساعة راجاباي",
+   "برج إليزابيث (بيغ بن)",
+   "أبراج البيت",
+   "برج ساعة براغ"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "آسر ياسين",
+  "image": "who-celebrity/1.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "فلورنس بيو",
+  "image": "who-celebrity/2.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "هند صبري",
+  "image": "who-celebrity/3.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "بيدرو باسكال",
+  "image": "who-celebrity/4.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "نيللي كريم",
+  "image": "who-celebrity/5.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "أنيا تايلور جوي",
+  "image": "who-celebrity/6.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "بول ميسكال",
+  "image": "who-celebrity/7.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "دينا الشربيني",
+  "image": "who-celebrity/8.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "أوسكار إسحاق",
+  "image": "who-celebrity/9.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "لوبيتا نيونغو",
+  "image": "who-celebrity/10.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "محمد فراج",
+  "image": "who-celebrity/11.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "آنا دي أرماس",
+  "image": "who-celebrity/12.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "باري كيوغان",
+  "image": "who-celebrity/13.jpg",
+  "options": [
+   "بول ميسكال",
+   "باري كيوغان",
+   "كيليان مورفي",
+   "أندرو سكوت"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "سيرشا رونان",
+  "image": "who-celebrity/14.jpg",
+  "options": [
+   "فلورنس بيو",
+   "أنيا تايلور جوي",
+   "سيرشا رونان",
+   "إيما ماكي"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "ريز أحمد",
+  "image": "who-celebrity/15.jpg",
+  "options": [
+   "رامي مالك",
+   "عزيز أنصاري",
+   "كوميل نانجياني",
+   "ريز أحمد"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "جينا أورتيغا",
+  "image": "who-celebrity/16.jpg",
+  "options": [
+   "جينا أورتيغا",
+   "إيزابيلا ميرسيد",
+   "راشيل زيغلر",
+   "ميليسا باريرا"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "ديف باتيل",
+  "image": "who-celebrity/17.jpg",
+  "options": [
+   "حاميش باتيل",
+   "سوراج شارما",
+   "ديف باتيل",
+   "نافين أندروز"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "أوستن بتلر",
+  "image": "who-celebrity/18.jpg",
+  "options": [
+   "جاكوب إلوردي",
+   "أوستن بتلر",
+   "تيموثي شالاميه",
+   "بول ميسكال"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "لوكا مودريتش",
+  "image": "guess-player/1.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "كيفين دي بروين",
+  "image": "guess-player/2.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "محمد صلاح",
+  "image": "guess-player/3.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "سون هيونغ مين",
+  "image": "guess-player/4.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "هاري كين",
+  "image": "guess-player/5.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "فينيسيوس جونيور",
+  "image": "guess-player/6.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "رودري",
+  "image": "guess-player/7.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "برناردو سيلفا",
+  "image": "guess-player/8.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "أنطوان غريزمان",
+  "image": "guess-player/9.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "جمال موسيالا",
+  "image": "guess-player/10.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "بوكايو ساكا",
+  "image": "guess-player/11.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "فيديريكو فالفيردي",
+  "image": "guess-player/12.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "توني كروس",
+  "image": "guess-player/13.jpg",
+  "options": [
+   "إيلكاي غوندوغان",
+   "توني كروس",
+   "يوشوا كيميش",
+   "ليون غوريتسكا"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "إيلكاي غوندوغان",
+  "image": "guess-player/14.jpg",
+  "options": [
+   "ماتيو كوفاتشيتش",
+   "فيل فودين",
+   "إيلكاي غوندوغان",
+   "جاك غريليش"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "ترينت ألكسندر أرنولد",
+  "image": "guess-player/15.jpg",
+  "options": [
+   "ترينت ألكسندر أرنولد",
+   "ريس جيمس",
+   "كايل ووكر",
+   "بن وايت"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "ديكلان رايس",
+  "image": "guess-player/16.jpg",
+  "options": [
+   "جود بيلينغهام",
+   "كوبي ماينو",
+   "آدم وارتون",
+   "ديكلان رايس"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "بيدري",
+  "image": "guess-player/17.jpg",
+  "options": [
+   "غافي",
+   "بيدري",
+   "فرينكي دي يونغ",
+   "داني أولمو"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "فلوريان فيرتز",
+  "image": "guess-player/18.jpg",
+  "options": [
+   "دومينيك سوبوسلاي",
+   "كودي غاكبو",
+   "فلوريان فيرتز",
+   "أليكسيس ماك أليستر"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "كنيسة ساغرادا فاميليا",
+  "image": "guess-image/101.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "كاتدرائية نوتردام في باريس",
+  "image": "guess-image/102.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قوس النصر",
+  "image": "guess-image/103.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "جسر البرج في لندن",
+  "image": "guess-image/104.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قصر باكنغهام",
+  "image": "guess-image/105.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "كاتدرائية القديس باسيل",
+  "image": "guess-image/106.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "بوابة براندنبورغ",
+  "image": "guess-image/107.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "معبد البارثينون",
+  "image": "guess-image/109.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "تشيتشن إيتزا",
+  "image": "guess-image/110.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "المدينة المحرمة",
+  "image": "guess-image/114.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "معبد السماء",
+  "image": "guess-image/115.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "جبل راشمور",
+  "image": "guess-image/116.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "برج إبرة الفضاء",
+  "image": "guess-image/117.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "برج سي إن",
+  "image": "guess-image/118.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "برجا بتروناس التوأم",
+  "image": "guess-image/119.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "مارينا باي ساندز",
+  "image": "guess-image/120.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "برج طوكيو",
+  "image": "guess-image/121.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قلعة أوساكا",
+  "image": "guess-image/122.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "ضريح فوشيمي إيناري",
+  "image": "guess-image/123.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "برج المملكة",
+  "image": "guess-image/125.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "مدائن صالح (الحِجر)",
+  "image": "guess-image/126.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قبة الصخرة",
+  "image": "guess-image/127.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "الجامع الأزرق",
+  "image": "guess-image/128.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "كاتدرائية القديس بطرس",
+  "image": "guess-image/129.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "نافورة تريفي",
+  "image": "guess-image/130.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "جامع قرطبة الكبير",
+  "image": "guess-image/132.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "حديقة غويل",
+  "image": "guess-image/133.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "جبل القديس ميشيل",
+  "image": "guess-image/134.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قصر فرساي",
+  "image": "guess-image/135.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "كنيسة القلب المقدس",
+  "image": "guess-image/136.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "كنيسة وستمنستر",
+  "image": "guess-image/137.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "ستونهنج",
+  "image": "guess-image/138.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قلعة إدنبرة",
+  "image": "guess-image/139.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "منحدرات موهير",
+  "image": "guess-image/140.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "ممر العمالقة",
+  "image": "guess-image/141.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "طواحين كيندردايك",
+  "image": "guess-image/142.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "كاتدرائية كولونيا",
+  "image": "guess-image/143.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قرية هالشتات",
+  "image": "guess-image/144.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قصر شونبرون",
+  "image": "guess-image/145.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "مبنى البرلمان المجري",
+  "image": "guess-image/146.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قلعة بران",
+  "image": "guess-image/147.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قصر بينا",
+  "image": "guess-image/148.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "برج بيليم",
+  "image": "guess-image/149.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "بحيرات بليتفيتش",
+  "image": "guess-image/150.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "الجسر القديم في موستار",
+  "image": "guess-image/151.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "بحيرة بليد",
+  "image": "guess-image/152.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "أديرة ميتيورا",
+  "image": "guess-image/153.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "كاتدرائية ميلانو",
+  "image": "guess-image/154.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "جسر تشارلز",
+  "image": "guess-image/155.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "حصن الصيادين",
+  "image": "guess-image/156.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "برج غلطة",
+  "image": "guess-image/157.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "الأتوميوم",
+  "image": "guess-image/158.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما هذا المكان؟",
+  "answer": "قصر بوتالا",
+  "image": "guess-image/159.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قلعة هيميجي",
+  "image": "guess-image/160.jpg"
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "قلعة شقوبية",
+  "image": "guess-image/161.jpg",
+  "options": [
+   "قلعة شقوبية",
+   "قصر شامبور",
+   "مدينة كاركاسون المحصنة",
+   "قلعة إيلين دونان"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قصر شامبور",
+  "image": "guess-image/162.jpg",
+  "options": [
+   "مدينة كاركاسون المحصنة",
+   "قلعة إيلين دونان",
+   "قلعة إلتز",
+   "قصر شامبور"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "مدينة كاركاسون المحصنة",
+  "image": "guess-image/163.jpg",
+  "options": [
+   "قلعة إيلين دونان",
+   "قلعة إلتز",
+   "مدينة كاركاسون المحصنة",
+   "قلعة مالبورك"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قلعة إيلين دونان",
+  "image": "guess-image/164.jpg",
+  "options": [
+   "قلعة إلتز",
+   "قلعة إيلين دونان",
+   "قلعة مالبورك",
+   "قلعة كورفين"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "قلعة إلتز",
+  "image": "guess-image/165.jpg",
+  "options": [
+   "قلعة إلتز",
+   "قلعة مالبورك",
+   "قلعة كورفين",
+   "قصر بيليش"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قلعة مالبورك",
+  "image": "guess-image/166.jpg",
+  "options": [
+   "قلعة كورفين",
+   "قصر بيليش",
+   "قلعة شقوبية",
+   "قلعة مالبورك"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "قلعة كورفين",
+  "image": "guess-image/167.jpg",
+  "options": [
+   "قصر بيليش",
+   "قلعة شقوبية",
+   "قلعة كورفين",
+   "قصر شامبور"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قصر بيليش",
+  "image": "guess-image/168.jpg",
+  "options": [
+   "قلعة شقوبية",
+   "قصر بيليش",
+   "قصر شامبور",
+   "مدينة كاركاسون المحصنة"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "صخرة سيغيريا",
+  "image": "guess-image/169.jpg",
+  "options": [
+   "صخرة سيغيريا",
+   "معبد بوروبودور",
+   "معبد برامبانان",
+   "باغودة شويداغون"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "معبد بوروبودور",
+  "image": "guess-image/170.jpg",
+  "options": [
+   "معبد برامبانان",
+   "باغودة شويداغون",
+   "معبد وات آرون",
+   "معبد بوروبودور"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "معبد برامبانان",
+  "image": "guess-image/171.jpg",
+  "options": [
+   "باغودة شويداغون",
+   "معبد وات آرون",
+   "معبد برامبانان",
+   "كهوف باتو"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "باغودة شويداغون",
+  "image": "guess-image/172.jpg",
+  "options": [
+   "معبد وات آرون",
+   "باغودة شويداغون",
+   "كهوف باتو",
+   "دير عش النمر"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "معبد وات آرون",
+  "image": "guess-image/173.jpg",
+  "options": [
+   "معبد وات آرون",
+   "كهوف باتو",
+   "دير عش النمر",
+   "ضريح إتسوكوشيما"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "كهوف باتو",
+  "image": "guess-image/174.jpg",
+  "options": [
+   "دير عش النمر",
+   "ضريح إتسوكوشيما",
+   "صخرة سيغيريا",
+   "كهوف باتو"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "دير عش النمر",
+  "image": "guess-image/175.jpg",
+  "options": [
+   "ضريح إتسوكوشيما",
+   "صخرة سيغيريا",
+   "دير عش النمر",
+   "معبد بوروبودور"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "ضريح إتسوكوشيما",
+  "image": "guess-image/176.jpg",
+  "options": [
+   "صخرة سيغيريا",
+   "ضريح إتسوكوشيما",
+   "معبد بوروبودور",
+   "معبد برامبانان"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "جامع جينيه الكبير",
+  "image": "guess-image/177.jpg",
+  "options": [
+   "جامع جينيه الكبير",
+   "كنيسة القديس جورج في لاليبيلا",
+   "آيت بن حدو",
+   "مدرج الجم"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "كنيسة القديس جورج في لاليبيلا",
+  "image": "guess-image/178.jpg",
+  "options": [
+   "آيت بن حدو",
+   "مدرج الجم",
+   "لبدة الكبرى",
+   "كنيسة القديس جورج في لاليبيلا"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "آيت بن حدو",
+  "image": "guess-image/179.jpg",
+  "options": [
+   "مدرج الجم",
+   "لبدة الكبرى",
+   "آيت بن حدو",
+   "معابد بعلبك"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "مدرج الجم",
+  "image": "guess-image/180.jpg",
+  "options": [
+   "لبدة الكبرى",
+   "مدرج الجم",
+   "معابد بعلبك",
+   "حي الطريف في الدرعية"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "لبدة الكبرى",
+  "image": "guess-image/181.jpg",
+  "options": [
+   "لبدة الكبرى",
+   "معابد بعلبك",
+   "حي الطريف في الدرعية",
+   "قصر المصمك"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "معابد بعلبك",
+  "image": "guess-image/182.jpg",
+  "options": [
+   "حي الطريف في الدرعية",
+   "قصر المصمك",
+   "جامع جينيه الكبير",
+   "معابد بعلبك"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "حي الطريف في الدرعية",
+  "image": "guess-image/183.jpg",
+  "options": [
+   "قصر المصمك",
+   "جامع جينيه الكبير",
+   "حي الطريف في الدرعية",
+   "كنيسة القديس جورج في لاليبيلا"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "قصر المصمك",
+  "image": "guess-image/184.jpg",
+  "options": [
+   "جامع جينيه الكبير",
+   "قصر المصمك",
+   "كنيسة القديس جورج في لاليبيلا",
+   "آيت بن حدو"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "خليج ها لونغ",
+  "image": "guess-image/185.jpg",
+  "options": [
+   "خليج ها لونغ",
+   "وادي جيوتشايقو",
+   "جبل هوانغشان",
+   "مسطحات أويوني الملحية"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "وادي جيوتشايقو",
+  "image": "guess-image/186.jpg",
+  "options": [
+   "جبل هوانغشان",
+   "مسطحات أويوني الملحية",
+   "حديقة توريس ديل باينه",
+   "وادي جيوتشايقو"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "جبل هوانغشان",
+  "image": "guess-image/187.jpg",
+  "options": [
+   "مسطحات أويوني الملحية",
+   "حديقة توريس ديل باينه",
+   "جبل هوانغشان",
+   "بحيرة مورين"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "مسطحات أويوني الملحية",
+  "image": "guess-image/188.jpg",
+  "options": [
+   "حديقة توريس ديل باينه",
+   "مسطحات أويوني الملحية",
+   "بحيرة مورين",
+   "خليج ها لونغ"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما هذا المكان؟",
+  "answer": "حديقة توريس ديل باينه",
+  "image": "guess-image/189.jpg",
+  "options": [
+   "حديقة توريس ديل باينه",
+   "بحيرة مورين",
+   "خليج ها لونغ",
+   "وادي جيوتشايقو"
+  ]
+ },
+ {
+  "category": "guess-image",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "ما اسم هذا المعلم؟",
+  "answer": "بحيرة مورين",
+  "image": "guess-image/190.jpg",
+  "options": [
+   "خليج ها لونغ",
+   "وادي جيوتشايقو",
+   "جبل هوانغشان",
+   "بحيرة مورين"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "توم كروز",
+  "image": "who-celebrity/101.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "براد بيت",
+  "image": "who-celebrity/102.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "ليوناردو دي كابريو",
+  "image": "who-celebrity/103.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "ويل سميث",
+  "image": "who-celebrity/104.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "أنجلينا جولي",
+  "image": "who-celebrity/105.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "جوني ديب",
+  "image": "who-celebrity/106.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "روبرت داوني جونيور",
+  "image": "who-celebrity/107.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "دوين جونسون",
+  "image": "who-celebrity/108.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "توم هانكس",
+  "image": "who-celebrity/109.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "مورغان فريمان",
+  "image": "who-celebrity/110.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "كيانو ريفز",
+  "image": "who-celebrity/111.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "إيما واتسون",
+  "image": "who-celebrity/112.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "سكارليت جوهانسون",
+  "image": "who-celebrity/113.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "بيونسيه",
+  "image": "who-celebrity/114.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "تايلور سويفت",
+  "image": "who-celebrity/115.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "إيمينيم",
+  "image": "who-celebrity/116.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "مايكل جاكسون",
+  "image": "who-celebrity/117.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "أديل",
+  "image": "who-celebrity/118.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "شاكيرا",
+  "image": "who-celebrity/119.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "عمرو دياب",
+  "image": "who-celebrity/120.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "نانسي عجرم",
+  "image": "who-celebrity/121.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "كاظم الساهر",
+  "image": "who-celebrity/122.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "تامر حسني",
+  "image": "who-celebrity/123.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "عادل إمام",
+  "image": "who-celebrity/124.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "أحمد حلمي",
+  "image": "who-celebrity/125.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "ليبرون جيمس",
+  "image": "who-celebrity/126.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "سيرينا ويليامز",
+  "image": "who-celebrity/127.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "سيلينا غوميز",
+  "image": "who-celebrity/128.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "كريس هيمسورث",
+  "image": "who-celebrity/129.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "جاكي شان",
+  "image": "who-celebrity/130.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "كريس إيفانز",
+  "image": "who-celebrity/131.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "مارك رافالو",
+  "image": "who-celebrity/132.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "بنديكت كامبرباتش",
+  "image": "who-celebrity/133.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "توم هولاند",
+  "image": "who-celebrity/134.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "زندايا",
+  "image": "who-celebrity/135.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "تيموثي شالاميه",
+  "image": "who-celebrity/136.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "آن هاثاواي",
+  "image": "who-celebrity/137.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "ميريل ستريب",
+  "image": "who-celebrity/138.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "دنزل واشنطن",
+  "image": "who-celebrity/139.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "هيو جاكمان",
+  "image": "who-celebrity/140.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "رايان رينولدز",
+  "image": "who-celebrity/141.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "إيما ستون",
+  "image": "who-celebrity/142.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "مارغو روبي",
+  "image": "who-celebrity/143.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "ريهانا",
+  "image": "who-celebrity/144.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "إد شيران",
+  "image": "who-celebrity/145.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "برونو مارس",
+  "image": "who-celebrity/146.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "دوا ليبا",
+  "image": "who-celebrity/147.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "بيلي إيليش",
+  "image": "who-celebrity/148.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "ذا ويكند",
+  "image": "who-celebrity/149.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "أصالة نصري",
+  "image": "who-celebrity/150.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "شيرين عبد الوهاب",
+  "image": "who-celebrity/151.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "أنغام",
+  "image": "who-celebrity/152.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "جورج وسوف",
+  "image": "who-celebrity/153.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "وائل كفوري",
+  "image": "who-celebrity/154.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "يسرا",
+  "image": "who-celebrity/155.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "كريم عبد العزيز",
+  "image": "who-celebrity/156.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "منى زكي",
+  "image": "who-celebrity/157.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "روجر فيدرر",
+  "image": "who-celebrity/158.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "رافائيل نادال",
+  "image": "who-celebrity/159.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا المشهور؟",
+  "answer": "كيليان مورفي",
+  "image": "who-celebrity/160.jpg"
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "جيك جيلنهال",
+  "image": "who-celebrity/161.jpg",
+  "options": [
+   "توم هولاند",
+   "جيك جيلنهال",
+   "آدم درايفر",
+   "أوسكار آيزاك"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "ماجد المهندس",
+  "image": "who-celebrity/162.jpg",
+  "options": [
+   "عبد المجيد عبدالله",
+   "راشد الماجد",
+   "ماجد المهندس",
+   "أحمد سعد"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "أنتوني جوشوا",
+  "image": "who-celebrity/163.jpg",
+  "options": [
+   "ديونتاي وايلدر",
+   "أولكسندر أوسيك",
+   "تايسون فيوري",
+   "أنتوني جوشوا"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "لانا ديل راي",
+  "image": "who-celebrity/164.jpg",
+  "options": [
+   "لانا ديل راي",
+   "أوليفيا رودريغو",
+   "بيلي إيليش",
+   "دوا ليبا"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "نوال الكويتية",
+  "image": "who-celebrity/165.jpg",
+  "options": [
+   "روبي",
+   "نوال الكويتية",
+   "أصالة نصري",
+   "أنغام"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "شون مينديز",
+  "image": "who-celebrity/166.jpg",
+  "options": [
+   "ذا ويكند",
+   "جاستن بيبر",
+   "شون مينديز",
+   "تشارلي بوث"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "آدم درايفر",
+  "image": "who-celebrity/167.jpg",
+  "options": [
+   "باري كيوغان",
+   "ديف باتيل",
+   "تيموثي شالاميه",
+   "آدم درايفر"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "كارلوس ألكاراز",
+  "image": "who-celebrity/168.jpg",
+  "options": [
+   "كارلوس ألكاراز",
+   "يانيك سينر",
+   "دانييل ميدفيديف",
+   "ألكسندر زفيريف"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "أحلام",
+  "image": "who-celebrity/169.jpg",
+  "options": [
+   "ميريام فارس",
+   "أحلام",
+   "كارول سماحة",
+   "مايا دياب"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "أوسكار آيزاك",
+  "image": "who-celebrity/170.jpg",
+  "options": [
+   "توم هولاند",
+   "جيك جيلنهال",
+   "أوسكار آيزاك",
+   "آدم درايفر"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "عبد المجيد عبدالله",
+  "image": "who-celebrity/171.jpg",
+  "options": [
+   "أحمد سعد",
+   "محمد منير",
+   "محمد حماقي",
+   "عبد المجيد عبدالله"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "إيغا شفيونتيك",
+  "image": "who-celebrity/172.jpg",
+  "options": [
+   "إيغا شفيونتيك",
+   "أرينا سابالينكا",
+   "إيلينا ريباكينا",
+   "كوكو غوف"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "كاميلا كابيو",
+  "image": "who-celebrity/173.jpg",
+  "options": [
+   "سيلينا غوميز",
+   "كاميلا كابيو",
+   "لانا ديل راي",
+   "هالسي"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "بول دانو",
+  "image": "who-celebrity/174.jpg",
+  "options": [
+   "أوستن باتلر",
+   "بول ميسكال",
+   "بول دانو",
+   "باري كيوغان"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "ميريام فارس",
+  "image": "who-celebrity/175.jpg",
+  "options": [
+   "نوال الكويتية",
+   "أحلام",
+   "كارول سماحة",
+   "ميريام فارس"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "تشارلي بوث",
+  "image": "who-celebrity/176.jpg",
+  "options": [
+   "تشارلي بوث",
+   "إد شيران",
+   "برونو مارس",
+   "ذا ويكند"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "نيكولا يوكيتش",
+  "image": "who-celebrity/177.jpg",
+  "options": [
+   "كيفن دورانت",
+   "نيكولا يوكيتش",
+   "لوكا دونتشيتش",
+   "جويل إمبيد"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "أوستن باتلر",
+  "image": "who-celebrity/178.jpg",
+  "options": [
+   "تيموثي شالاميه",
+   "توم هولاند",
+   "أوستن باتلر",
+   "جيك جيلنهال"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "راشد الماجد",
+  "image": "who-celebrity/179.jpg",
+  "options": [
+   "محمد منير",
+   "محمد حماقي",
+   "وائل كفوري",
+   "راشد الماجد"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "أوليفيا رودريغو",
+  "image": "who-celebrity/180.jpg",
+  "options": [
+   "أوليفيا رودريغو",
+   "لانا ديل راي",
+   "هالسي",
+   "كاميلا كابيو"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "تايسون فيوري",
+  "image": "who-celebrity/181.jpg",
+  "options": [
+   "ديونتاي وايلدر",
+   "تايسون فيوري",
+   "أولكسندر أوسيك",
+   "أنتوني جوشوا"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "كارول سماحة",
+  "image": "who-celebrity/182.jpg",
+  "options": [
+   "نوال الكويتية",
+   "أحلام",
+   "كارول سماحة",
+   "ميريام فارس"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "رايتشل زيغلر",
+  "image": "who-celebrity/183.jpg",
+  "options": [
+   "أنيا تايلور جوي",
+   "سيدني سويني",
+   "جينا أورتيغا",
+   "رايتشل زيغلر"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "يانيس أنتيتوكونمبو",
+  "image": "who-celebrity/184.jpg",
+  "options": [
+   "يانيس أنتيتوكونمبو",
+   "نيكولا يوكيتش",
+   "كيفن دورانت",
+   "لوكا دونتشيتش"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "مايا دياب",
+  "image": "who-celebrity/185.jpg",
+  "options": [
+   "كارول سماحة",
+   "مايا دياب",
+   "روبي",
+   "أصالة نصري"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "محمد إمام",
+  "image": "who-celebrity/186.jpg",
+  "options": [
+   "أمير كرارة",
+   "طارق لطفي",
+   "محمد إمام",
+   "كريم عبد العزيز"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "هاري ستايلز",
+  "image": "who-celebrity/187.jpg",
+  "options": [
+   "تشارلي بوث",
+   "إد شيران",
+   "برونو مارس",
+   "هاري ستايلز"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "غادة عبد الرازق",
+  "image": "who-celebrity/188.jpg",
+  "options": [
+   "غادة عبد الرازق",
+   "ياسمين صبري",
+   "منة شلبي",
+   "هند صبري"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "محمد منير",
+  "image": "who-celebrity/189.jpg",
+  "options": [
+   "ماجد المهندس",
+   "محمد منير",
+   "حسين الجسمي",
+   "عبد المجيد عبدالله"
+  ]
+ },
+ {
+  "category": "who-celebrity",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا المشهور؟",
+  "answer": "سيدني سويني",
+  "image": "who-celebrity/190.jpg",
+  "options": [
+   "أنيا تايلور جوي",
+   "رايتشل زيغلر",
+   "سيدني سويني",
+   "جينا أورتيغا"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "كريستيانو رونالدو",
+  "image": "guess-player/101.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "ليونيل ميسي",
+  "image": "guess-player/102.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "نيمار",
+  "image": "guess-player/103.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "كيليان مبابي",
+  "image": "guess-player/104.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "إيرلينغ هالاند",
+  "image": "guess-player/105.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "روبرت ليفاندوفسكي",
+  "image": "guess-player/106.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "جود بيلينغهام",
+  "image": "guess-player/107.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "لامين يمال",
+  "image": "guess-player/108.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "كريم بنزيما",
+  "image": "guess-player/109.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "ساديو ماني",
+  "image": "guess-player/110.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "رياض محرز",
+  "image": "guess-player/111.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "سالم الدوسري",
+  "image": "guess-player/112.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "سامي الجابر",
+  "image": "guess-player/113.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "ماجد عبد الله",
+  "image": "guess-player/114.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "زين الدين زيدان",
+  "image": "guess-player/115.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "رونالدو نازاريو",
+  "image": "guess-player/116.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "رونالدينيو",
+  "image": "guess-player/117.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "بيليه",
+  "image": "guess-player/118.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "دييغو مارادونا",
+  "image": "guess-player/119.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "ديفيد بيكهام",
+  "image": "guess-player/120.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "زلاتان إبراهيموفيتش",
+  "image": "guess-player/121.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "سيرخيو راموس",
+  "image": "guess-player/122.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "مانويل نوير",
+  "image": "guess-player/123.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "فيرجيل فان دايك",
+  "image": "guess-player/124.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "أليسون بيكر",
+  "image": "guess-player/125.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "أشرف حكيمي",
+  "image": "guess-player/126.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "رافينيا",
+  "image": "guess-player/127.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "عثمان ديمبيلي",
+  "image": "guess-player/128.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "كول بالمر",
+  "image": "guess-player/129.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 250,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "فيل فودين",
+  "image": "guess-player/130.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "برونو فرنانديز",
+  "image": "guess-player/131.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "لاوتارو مارتينيز",
+  "image": "guess-player/132.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "كاسيميرو",
+  "image": "guess-player/133.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "تيبو كورتوا",
+  "image": "guess-player/134.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "ياسين بونو",
+  "image": "guess-player/135.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "فيكتور أوسيمين",
+  "image": "guess-player/136.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "خفيتشا كفاراتسخيليا",
+  "image": "guess-player/137.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "رافائيل لياو",
+  "image": "guess-player/138.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "بول بوغبا",
+  "image": "guess-player/139.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "نغولو كانتي",
+  "image": "guess-player/140.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "إيدن هازارد",
+  "image": "guess-player/141.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "غاريث بيل",
+  "image": "guess-player/142.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "أندريا بيرلو",
+  "image": "guess-player/143.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "تشافي هيرنانديز",
+  "image": "guess-player/144.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "أندريس إنييستا",
+  "image": "guess-player/145.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "إيكر كاسياس",
+  "image": "guess-player/146.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "كارليس بويول",
+  "image": "guess-player/147.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "مارسيلو",
+  "image": "guess-player/148.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "داني ألفيس",
+  "image": "guess-player/149.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "محمد الدعيع",
+  "image": "guess-player/150.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "ياسر القحطاني",
+  "image": "guess-player/151.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "فراس البريكان",
+  "image": "guess-player/152.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "سعود عبد الحميد",
+  "image": "guess-player/153.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "محمد أبو تريكة",
+  "image": "guess-player/154.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "حكيم زياش",
+  "image": "guess-player/155.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "عمر مرموش",
+  "image": "guess-player/156.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "ألكسندر ميتروفيتش",
+  "image": "guess-player/157.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "تياغو سيلفا",
+  "image": "guess-player/158.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "جيرارد بيكيه",
+  "image": "guess-player/159.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 500,
+  "difficulty": "medium",
+  "question": "من هذا اللاعب؟",
+  "answer": "بغداد بونجاح",
+  "image": "guess-player/160.jpg"
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "يوهان كرويف",
+  "image": "guess-player/161.jpg",
+  "options": [
+   "يوهان كرويف",
+   "ماركو فان باستن",
+   "رود غوليت",
+   "دينيس بيركامب"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "فرانز بيكنباور",
+  "image": "guess-player/162.jpg",
+  "options": [
+   "لوتار ماتيوس",
+   "باولو مالديني",
+   "فرانكو باريزي",
+   "فرانز بيكنباور"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "ميشيل بلاتيني",
+  "image": "guess-player/163.jpg",
+  "options": [
+   "ريمون كوبا",
+   "جان بيير بابان",
+   "ميشيل بلاتيني",
+   "إريك كانتونا"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "ماركو فان باستن",
+  "image": "guess-player/164.jpg",
+  "options": [
+   "يوهان كرويف",
+   "ماركو فان باستن",
+   "رود فان نيستلروي",
+   "دينيس بيركامب"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "باولو مالديني",
+  "image": "guess-player/165.jpg",
+  "options": [
+   "باولو مالديني",
+   "فرانكو باريزي",
+   "أليساندرو نيستا",
+   "فابيو كانافارو"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "روبرتو باجيو",
+  "image": "guess-player/166.jpg",
+  "options": [
+   "أليساندرو ديل بييرو",
+   "فرانشيسكو توتي",
+   "جيانفرانكو زولا",
+   "روبرتو باجيو"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "راؤول غونزاليس",
+  "image": "guess-player/167.jpg",
+  "options": [
+   "فرناندو توريس",
+   "دافيد فيا",
+   "راؤول غونزاليس",
+   "فرناندو مورينتس"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "ريفالدو",
+  "image": "guess-player/168.jpg",
+  "options": [
+   "روماريو",
+   "ريفالدو",
+   "رونالدينيو",
+   "كاكا"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "كافو",
+  "image": "guess-player/169.jpg",
+  "options": [
+   "كافو",
+   "روبرتو كارلوس",
+   "داني ألفيس",
+   "مايكون"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "ستيفن جيرارد",
+  "image": "guess-player/170.jpg",
+  "options": [
+   "فرانك لامبارد",
+   "بول سكولز",
+   "مايكل كاريك",
+   "ستيفن جيرارد"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "تييري هنري",
+  "image": "guess-player/171.jpg",
+  "options": [
+   "ديدييه دروغبا",
+   "نيكولا أنيلكا",
+   "تييري هنري",
+   "دافيد تريزيغيه"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "جورج بست",
+  "image": "guess-player/172.jpg",
+  "options": [
+   "إريك كانتونا",
+   "جورج بست",
+   "رايان غيغز",
+   "بوبي تشارلتون"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "ليف ياشين",
+  "image": "guess-player/173.jpg",
+  "options": [
+   "ليف ياشين",
+   "دينو زوف",
+   "أوليفر كان",
+   "بيتر شمايكل"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "أوليفر كان",
+  "image": "guess-player/174.jpg",
+  "options": [
+   "ينس ليمان",
+   "مانويل نوير",
+   "بيتر شمايكل",
+   "أوليفر كان"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "كاكا",
+  "image": "guess-player/175.jpg",
+  "options": [
+   "رونالدينيو",
+   "ريفالدو",
+   "كاكا",
+   "روبينيو"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "سيرخيو أغويرو",
+  "image": "guess-player/176.jpg",
+  "options": [
+   "كارلوس تيفيز",
+   "سيرخيو أغويرو",
+   "غونزالو هيغواين",
+   "باولو ديبالا"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "واين روني",
+  "image": "guess-player/177.jpg",
+  "options": [
+   "واين روني",
+   "مايكل أوين",
+   "هاري كين",
+   "جيمي فاردي"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "لويس سواريز",
+  "image": "guess-player/178.jpg",
+  "options": [
+   "إدينسون كافاني",
+   "دييغو فورلان",
+   "داروين نونيز",
+   "لويس سواريز"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "رابح ماجر",
+  "image": "guess-player/179.jpg",
+  "options": [
+   "لخضر بلومي",
+   "جمال مناد",
+   "رابح ماجر",
+   "رياض محرز"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "لخضر بلومي",
+  "image": "guess-player/180.jpg",
+  "options": [
+   "رابح ماجر",
+   "لخضر بلومي",
+   "صالح عصاد",
+   "موسى صايب"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "حسام حسن",
+  "image": "guess-player/181.jpg",
+  "options": [
+   "حسام حسن",
+   "عماد متعب",
+   "محمد زيدان",
+   "أحمد حسام ميدو"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "نور الدين نايبت",
+  "image": "guess-player/182.jpg",
+  "options": [
+   "مهدي بن عطية",
+   "رومان سايس",
+   "أشرف حكيمي",
+   "نور الدين نايبت"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "سعيد العويران",
+  "image": "guess-player/183.jpg",
+  "options": [
+   "سامي الجابر",
+   "فهد الهريفي",
+   "سعيد العويران",
+   "يوسف الثنيان"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "محمد الشلهوب",
+  "image": "guess-player/184.jpg",
+  "options": [
+   "نواف العابد",
+   "محمد الشلهوب",
+   "سالم الدوسري",
+   "ياسر القحطاني"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "حسين عبد الغني",
+  "image": "guess-player/185.jpg",
+  "options": [
+   "حسين عبد الغني",
+   "محمد الشلهوب",
+   "أسامة هوساوي",
+   "حسن معاذ"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "غيرد مولر",
+  "image": "guess-player/186.jpg",
+  "options": [
+   "ميروسلاف كلوزه",
+   "رودي فولر",
+   "يورغن كلينسمان",
+   "غيرد مولر"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "لوتار ماتيوس",
+  "image": "guess-player/187.jpg",
+  "options": [
+   "فرانز بيكنباور",
+   "ميشائيل بالاك",
+   "لوتار ماتيوس",
+   "باستيان شفاينشتايغر"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "روماريو",
+  "image": "guess-player/188.jpg",
+  "options": [
+   "ريفالدو",
+   "روماريو",
+   "رونالدو نازاريو",
+   "بيبيتو"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "روبرتو كارلوس",
+  "image": "guess-player/189.jpg",
+  "options": [
+   "روبرتو كارلوس",
+   "كافو",
+   "مارسيلو",
+   "مايكون"
+  ]
+ },
+ {
+  "category": "guess-player",
+  "points": 750,
+  "difficulty": "hard",
+  "question": "من هذا اللاعب؟",
+  "answer": "فرانك لامبارد",
+  "image": "guess-player/190.jpg",
+  "options": [
+   "ستيفن جيرارد",
+   "بول سكولز",
+   "مايكل كاريك",
+   "فرانك لامبارد"
+  ]
+ }
+]
