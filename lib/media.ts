@@ -19,8 +19,15 @@ import type { CategoryId, Question } from '@/lib/types';
  * placeholder UI.
  */
 
-/** Resolve the category image URL from a category id. */
+/** Resolve the category image URL from a category id.
+ *  Real cover images live in the public Supabase Storage bucket
+ *  `question-media` under `category-images/<id>.jpg`. Falls back to the
+ *  local /public path when Supabase env is not configured. */
 export function categoryImageUrl(categoryId: CategoryId): string {
+  const base = process.env.NEXT_PUBLIC_SUPABASE_URL?.replace(/\/$/, '');
+  if (base) {
+    return `${base}/storage/v1/object/public/question-media/category-images/${categoryId}.jpg`;
+  }
   return `/category-images/${categoryId}.jpg`;
 }
 
