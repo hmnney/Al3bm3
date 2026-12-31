@@ -62,9 +62,7 @@ export interface QRSettingsData {
 
 /** Security settings for the admin panel. */
 export interface SecuritySettingsData {
-  /** Admin password (stored locally; future: hashed in DB). */
-  adminPassword: string;
-  /** Session timeout in minutes before auto-logout. */
+  /** Session timeout in minutes before auto-logout. Admin credentials live in Supabase Auth, never in settings. */
   sessionTimeout: number;
   /** Whether auto-logout on inactivity is enabled. */
   autoLogout: boolean;

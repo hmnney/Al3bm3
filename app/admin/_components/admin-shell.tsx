@@ -32,6 +32,7 @@ import {
   checkSessionExpiry,
   isAdminAuthenticated,
   logoutAdmin,
+  onAdminAuthStateChange,
   touchSession,
 } from '../_lib/auth';
 import { QuickActions } from './quick-actions';
@@ -42,7 +43,7 @@ import { QuickActions } from './quick-actions';
  *  - a responsive RTL sidebar (collapses to a drawer on tablet/mobile)
  *  - the admin navigation
  *
- * The shell is a client component because it reads auth state from localStorage
+ * The shell is a client component because it checks the Supabase Auth session
  * and handles redirects. It does not render any game UI.
  */
 
@@ -87,13 +88,31 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   const [authed, setAuthed] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
 
-  // Auth gate — check on mount and whenever the route changes.
+  // Auth gate — verify the Supabase session and admin membership, and react
+  // immediately if the session ends in another tab.
   useEffect(() => {
-    if (!isAdminAuthenticated()) {
-      router.replace('/admin/login');
-      return;
-    }
-    setAuthed(true);
+    let cancelled = false;
+
+    const verify = async () => {
+      const ok = await isAdminAuthenticated();
+      if (cancelled) return;
+      if (!ok) {
+        setAuthed(false);
+        router.replace('/admin/login');
+        return;
+      }
+      setAuthed(true);
+    };
+
+    void verify();
+    const unsubscribe = onAdminAuthStateChange(() => {
+      void verify();
+    });
+
+    return () => {
+      cancelled = true;
+      unsubscribe();
+    };
   }, [router]);
 
   // Close the drawer on route change.
@@ -110,7 +129,9 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
     window.addEventListener('keydown', handleActivity);
     window.addEventListener('click', handleActivity);
     const interval = window.setInterval(() => {
-      if (checkSessionExpiry()) router.replace('/admin/login');
+      if (checkSessionExpiry()) {
+        void logoutAdmin().then(() => router.replace('/admin/login'));
+      }
     }, 15000);
     return () => {
       window.removeEventListener('mousemove', handleActivity);
@@ -128,8 +149,8 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
     );
   }
 
-  const handleLogout = () => {
-    logoutAdmin();
+  const handleLogout = async () => {
+    await logoutAdmin();
     router.replace('/admin/login');
   };
 

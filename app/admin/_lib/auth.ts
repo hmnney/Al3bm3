@@ -1,82 +1,163 @@
 'use client';
 
+import { supabase, hasSupabaseConfig } from '@/lib/supabase-client';
 import { loadSecuritySettings } from './settings-store';
 
 /**
- * Minimal admin auth gate. The admin panel is "protected" by a password that
- * is now configurable from the Security settings page (persisted locally).
+ * Real admin authentication backed by Supabase Auth.
  *
- * This is NOT real security — it is a lightweight client-side gate to keep the
- * panel out of casual reach. Future work can swap this for Supabase auth
- * without touching the panel UI.
+ * Signing in is not enough on its own: the account must also exist in the
+ * `admin_users` table. Row Level Security uses that same table (through the
+ * `public.is_admin()` database function) to decide who may write data, so a
+ * random authenticated account cannot modify the question bank.
  *
- * Session timeout + auto-logout are driven by the Security settings and
- * enforced here via an inactivity timer.
+ * There is intentionally no password, default credential, or client-side
+ * password comparison anywhere in this file.
  */
 
-const AUTH_KEY = 'admin-auth-v1';
 const LAST_ACTIVE_KEY = 'admin-auth-last-active-v1';
+const LEGACY_AUTH_KEY = 'admin-auth-v1';
 
-/** Backwards-compatible default password (matches the original constant). */
-export const ADMIN_PASSWORD = 'admin123';
+export interface AdminAuthResult {
+  ok: boolean;
+  error?: string;
+}
 
-/** Read the configured admin password from settings, with a safe fallback. */
-export function getConfiguredPassword(): string {
-  try {
-    return loadSecuritySettings().adminPassword || ADMIN_PASSWORD;
-  } catch {
-    return ADMIN_PASSWORD;
+export interface AdminUser {
+  id: string;
+  email: string | null;
+}
+
+async function verifyAdminMembership(userId: string): Promise<boolean> {
+  const { data, error } = await supabase
+    .from('admin_users')
+    .select('user_id')
+    .eq('user_id', userId)
+    .maybeSingle();
+
+  if (error) return false;
+  return Boolean(data);
+}
+
+export async function signInAdmin(
+  email: string,
+  password: string
+): Promise<AdminAuthResult> {
+  if (!hasSupabaseConfig) {
+    return {
+      ok: false,
+      error: 'Supabase غير مهيأ. تحقق من متغيرات البيئة أولاً.',
+    };
+  }
+
+  const { data, error } = await supabase.auth.signInWithPassword({
+    email: email.trim(),
+    password,
+  });
+
+  if (error || !data.user) {
+    return { ok: false, error: 'البريد الإلكتروني أو كلمة المرور غير صحيحة.' };
+  }
+
+  const isAdmin = await verifyAdminMembership(data.user.id);
+  if (!isAdmin) {
+    await supabase.auth.signOut();
+    return {
+      ok: false,
+      error: 'هذا الحساب غير مصرّح له بدخول لوحة الإدارة.',
+    };
+  }
+
+  touchSession();
+  return { ok: true };
+}
+
+export async function getAdminUser(): Promise<AdminUser | null> {
+  if (!hasSupabaseConfig) return null;
+
+  const {
+    data: { session },
+    error,
+  } = await supabase.auth.getSession();
+
+  if (error || !session?.user) return null;
+
+  const isAdmin = await verifyAdminMembership(session.user.id);
+  if (!isAdmin) {
+    await supabase.auth.signOut();
+    return null;
+  }
+
+  return { id: session.user.id, email: session.user.email ?? null };
+}
+
+export async function isAdminAuthenticated(): Promise<boolean> {
+  return Boolean(await getAdminUser());
+}
+
+export async function logoutAdmin(): Promise<void> {
+  if (typeof window !== 'undefined') {
+    window.localStorage.removeItem(LAST_ACTIVE_KEY);
+    window.localStorage.removeItem(LEGACY_AUTH_KEY);
+  }
+  if (hasSupabaseConfig) {
+    await supabase.auth.signOut();
   }
 }
 
-export function isAdminAuthenticated(): boolean {
-  if (typeof window === 'undefined') return false;
-  return window.localStorage.getItem(AUTH_KEY) === 'true';
-}
-
-export function authenticateAdmin(password: string): boolean {
-  if (typeof window === 'undefined') return false;
-  if (password === getConfiguredPassword()) {
-    window.localStorage.setItem(AUTH_KEY, 'true');
-    window.localStorage.setItem(LAST_ACTIVE_KEY, Date.now().toString());
-    return true;
+export async function changeAdminPassword(
+  password: string
+): Promise<AdminAuthResult> {
+  if (!hasSupabaseConfig) {
+    return { ok: false, error: 'Supabase غير مهيأ.' };
   }
-  return false;
+  if (password.length < 12) {
+    return { ok: false, error: 'استخدم كلمة مرور من 12 حرفاً على الأقل.' };
+  }
+
+  const { error } = await supabase.auth.updateUser({ password });
+  if (error) {
+    return {
+      ok: false,
+      error: 'تعذر تغيير كلمة المرور. سجّل الدخول من جديد وحاول مرة أخرى.',
+    };
+  }
+  return { ok: true };
 }
 
-export function logoutAdmin(): void {
-  if (typeof window === 'undefined') return;
-  window.localStorage.removeItem(AUTH_KEY);
-  window.localStorage.removeItem(LAST_ACTIVE_KEY);
+export function onAdminAuthStateChange(callback: () => void): () => void {
+  if (!hasSupabaseConfig) return () => undefined;
+  const {
+    data: { subscription },
+  } = supabase.auth.onAuthStateChange(() => callback());
+  return () => subscription.unsubscribe();
 }
 
 /** Record the current time as the last activity moment. */
 export function touchSession(): void {
   if (typeof window === 'undefined') return;
-  if (!isAdminAuthenticated()) return;
   window.localStorage.setItem(LAST_ACTIVE_KEY, Date.now().toString());
 }
 
 /**
- * If auto-logout is enabled and the inactivity window has elapsed, clear the
- * session and return true so callers can redirect to the login page.
- * Returns false otherwise.
+ * Return true when the configured inactivity timeout has elapsed. The caller
+ * is responsible for awaiting logoutAdmin() and redirecting to the login page.
  */
 export function checkSessionExpiry(): boolean {
   if (typeof window === 'undefined') return false;
-  if (!isAdminAuthenticated()) return false;
   try {
-    const sec = loadSecuritySettings();
-    if (!sec.autoLogout || sec.sessionTimeout <= 0) return false;
+    const security = loadSecuritySettings();
+    if (!security.autoLogout || security.sessionTimeout <= 0) return false;
+
     const last = Number(window.localStorage.getItem(LAST_ACTIVE_KEY) || 0);
-    if (!last) return false;
-    const elapsedMin = (Date.now() - last) / 60000;
-    if (elapsedMin >= sec.sessionTimeout) {
-      logoutAdmin();
-      return true;
+    if (!last) {
+      touchSession();
+      return false;
     }
+
+    const elapsedMinutes = (Date.now() - last) / 60000;
+    return elapsedMinutes >= security.sessionTimeout;
   } catch {
-    /* ignore */
+    return false;
   }
-  return false;
 }

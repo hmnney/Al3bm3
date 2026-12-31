@@ -49,7 +49,6 @@ export function defaultSettings(): AllSettings {
       singleUse: true,
     },
     security: {
-      adminPassword: 'admin123',
       sessionTimeout: 30,
       autoLogout: false,
     },
@@ -67,13 +66,17 @@ export function defaultSettings(): AllSettings {
 /** Deep-merge persisted settings over defaults so new fields always have a value. */
 function mergeSettings(saved: Partial<AllSettings>): AllSettings {
   const defaults = defaultSettings();
+  // Drop legacy secrets that older builds persisted in settings. Admin
+  // credentials belong to Supabase Auth; AI keys stay local to this browser.
+  const savedSecurity = { ...(saved.security ?? {}) } as Record<string, unknown>;
+  delete savedSecurity.adminPassword;
   return {
     game: { ...defaults.game, ...saved.game },
     timer: { ...defaults.timer, ...saved.timer },
     teams: { ...defaults.teams, ...saved.teams },
     categories: { ...defaults.categories, ...saved.categories },
     qr: { ...defaults.qr, ...saved.qr },
-    security: { ...defaults.security, ...saved.security },
+    security: { ...defaults.security, ...savedSecurity },
     ai: { ...defaults.ai, ...saved.ai },
   };
 }
@@ -82,7 +85,12 @@ function mergeSettings(saved: Partial<AllSettings>): AllSettings {
 export function loadSettings(): AllSettings {
   if (typeof window === 'undefined') return defaultSettings();
   const cached = readCache<AllSettings>(STORAGE_KEY);
-  if (cached) return mergeSettings(cached);
+  if (cached) {
+    const merged = mergeSettings(cached);
+    // Rewrite the cache so any legacy admin password is purged from storage.
+    writeCache(STORAGE_KEY, merged);
+    return merged;
+  }
   const initial = defaultSettings();
   writeCache(STORAGE_KEY, initial);
   return initial;
@@ -109,7 +117,13 @@ export function saveSettings(settings: AllSettings): void {
 
 /** Persist to Supabase Storage (durable). Returns detailed result. */
 export async function saveSettingsRemote(settings: AllSettings): Promise<StorageResult> {
-  return putState(REMOTE_KEY, settings);
+  // Never sync secrets to Supabase: the AI key remains only in this browser's
+  // local cache, and admin credentials are managed by Supabase Auth.
+  const remoteSettings: AllSettings = {
+    ...settings,
+    ai: { ...settings.ai, apiKey: '' },
+  };
+  return putState(REMOTE_KEY, remoteSettings);
 }
 
 /** Wipe persisted settings and restore defaults. */
@@ -120,7 +134,7 @@ export function resetSettings(): AllSettings {
   return fresh;
 }
 
-/** Read ONLY the security settings synchronously (used by auth.ts). */
+/** Read ONLY the session settings synchronously (used by auth.ts). */
 export function loadSecuritySettings() {
   return loadSettings().security;
 }

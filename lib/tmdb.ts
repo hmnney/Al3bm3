@@ -1,8 +1,10 @@
 /**
  * TMDB (The Movie Database) API client.
  *
- * All functions run in the browser. The API key is public (NEXT_PUBLIC_) and
- * safe to expose — TMDB's v3 API uses it for rate-limiting, not authentication.
+ * All functions run in the browser. Configure the key through the
+ * NEXT_PUBLIC_TMDB_API_KEY environment variable; never hard-code it here.
+ * Because it is sent from the browser it is visible to visitors, so use a
+ * dedicated, rotated key and monitor its usage.
  */
 
 const TMDB_API_KEY = process.env.NEXT_PUBLIC_TMDB_API_KEY ?? '';

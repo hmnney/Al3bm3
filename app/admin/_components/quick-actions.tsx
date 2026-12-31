@@ -137,7 +137,7 @@ export function QuickActions() {
     } else if (e.key === 'Enter') {
       e.preventDefault();
       const action = flat[activeIndex];
-      if (action) executeAction(action);
+      if (action) void executeAction(action);
     }
   };
 
@@ -147,9 +147,9 @@ export function QuickActions() {
     el?.scrollIntoView({ block: 'nearest' });
   }, [activeIndex]);
 
-  const executeAction = (action: QuickAction) => {
+  const executeAction = async (action: QuickAction) => {
     if (action.action === 'logout') {
-      logoutAdmin();
+      await logoutAdmin();
       router.replace('/admin/login');
       return;
     }
