@@ -1,0 +1,650 @@
+[
+  {
+    "category": "capitals",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة أستراليا؟",
+    "answer": "كانبرا"
+  },
+  {
+    "category": "capitals",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة كندا؟",
+    "answer": "أوتاوا"
+  },
+  {
+    "category": "capitals",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما المدينة التي تُعد العاصمة الفعلية لسويسرا ومقر حكومتها؟",
+    "answer": "برن"
+  },
+  {
+    "category": "capitals",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة نيوزيلندا؟",
+    "answer": "ويلينغتون"
+  },
+  {
+    "category": "capitals",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة كازاخستان؟",
+    "answer": "أستانا"
+  },
+  {
+    "category": "capitals",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما العاصمة الدستورية لبوليفيا؟",
+    "answer": "سوكري"
+  },
+  {
+    "category": "capitals",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة ميانمار؟",
+    "answer": "نايبيداو"
+  },
+  {
+    "category": "capitals",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة بوتان؟",
+    "answer": "تيمفو"
+  },
+  {
+    "category": "capitals",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة سورينام؟",
+    "answer": "باراماريبو"
+  },
+  {
+    "category": "capitals",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة قرغيزستان؟",
+    "answer": "بيشكيك"
+  },
+  {
+    "category": "capitals",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما العاصمة الإدارية لإسواتيني؟",
+    "answer": "مباباني"
+  },
+  {
+    "category": "capitals",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة غيانا؟",
+    "answer": "جورجتاون"
+  },
+  {
+    "category": "capitals",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة بالاو؟",
+    "answer": "نغيرولمود",
+    "options": [
+      "كورور",
+      "نغيرولمود",
+      "ماجورو",
+      "باليكير"
+    ]
+  },
+  {
+    "category": "capitals",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة ولايات ميكرونيسيا المتحدة؟",
+    "answer": "باليكير",
+    "options": [
+      "باليكير",
+      "يارين",
+      "فونافوتي",
+      "تاراوا"
+    ]
+  },
+  {
+    "category": "capitals",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة جزر مارشال؟",
+    "answer": "ماجورو",
+    "options": [
+      "نغيرولمود",
+      "باليكير",
+      "ماجورو",
+      "كورور"
+    ]
+  },
+  {
+    "category": "capitals",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة سانت لوسيا؟",
+    "answer": "كاستريس",
+    "options": [
+      "كينغستاون",
+      "سانت جورج",
+      "روسو",
+      "كاستريس"
+    ]
+  },
+  {
+    "category": "capitals",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة دومينيكا؟",
+    "answer": "روسو",
+    "options": [
+      "روسو",
+      "كاستريس",
+      "باسيتير",
+      "سانت جونز"
+    ]
+  },
+  {
+    "category": "capitals",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة فانواتو؟",
+    "answer": "بورت فيلا",
+    "options": [
+      "نوميا",
+      "سوفا",
+      "بورت فيلا",
+      "هونيارا"
+    ]
+  },
+  {
+    "category": "flags",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "علم أحمر يحمل خمس نجوم صفراء في زاويته العلوية، فما الدولة؟",
+    "answer": "الصين"
+  },
+  {
+    "category": "flags",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "علم أخضر فيه شريط أبيض عمودي وهلال ونجمة بيضاء، فما الدولة؟",
+    "answer": "باكستان"
+  },
+  {
+    "category": "flags",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "علم من ثلاثة أشرطة أفقية: أسود ثم أحمر ثم ذهبي، فما الدولة؟",
+    "answer": "ألمانيا"
+  },
+  {
+    "category": "flags",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "علم أبيض يتوسطه ورقة قيقب حمراء بين شريطين أحمرين، فما الدولة؟",
+    "answer": "كندا"
+  },
+  {
+    "category": "flags",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "علم فيه دائرة نصفها أحمر ونصفها أزرق تحيط بها أربع مجموعات من الخطوط السوداء، فما الدولة؟",
+    "answer": "كوريا الجنوبية"
+  },
+  {
+    "category": "flags",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "علم يتوسطه حرف Y أخضر يفصل بين ألوان الأحمر والأزرق والأسود والذهبي والأبيض، فما الدولة؟",
+    "answer": "جنوب أفريقيا"
+  },
+  {
+    "category": "flags",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "علم يحمل في شعاره كتاباً وبندقية كلاشنيكوف ومعولاً، فما الدولة؟",
+    "answer": "موزمبيق"
+  },
+  {
+    "category": "flags",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "علم أبيض تتوسطه خريطة الجزيرة بلون نحاسي فوق غصني زيتون، فما الدولة؟",
+    "answer": "قبرص"
+  },
+  {
+    "category": "flags",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "علم أزرق يتوسطه قرص أبيض فيه رجلان وشجرة ماهوغاني، فما الدولة؟",
+    "answer": "بليز"
+  },
+  {
+    "category": "flags",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "علم أحمر فيه شمس ذهبية وطائر فرقاطة فوق أمواج زرقاء وبيضاء، فما الدولة؟",
+    "answer": "كيريباتي"
+  },
+  {
+    "category": "flags",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "علم غير مستطيل يتكون من مثلثين متراكبين فيهما الشمس والقمر، فما الدولة؟",
+    "answer": "نيبال"
+  },
+  {
+    "category": "flags",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "علم فيه درع تقليدي ورماح على أشرطة زرقاء وصفراء وحمراء، فما الدولة؟",
+    "answer": "إسواتيني"
+  },
+  {
+    "category": "flags",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "علم برتقالي وأصفر يتوسطه تنين أبيض يمسك جواهر، فما الدولة؟",
+    "answer": "بوتان",
+    "options": [
+      "مالطا",
+      "بوتان",
+      "سريلانكا",
+      "منغوليا"
+    ]
+  },
+  {
+    "category": "flags",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "علم يختلف شعار وجهه الأمامي عن شعار وجهه الخلفي، فما الدولة؟",
+    "answer": "باراغواي",
+    "options": [
+      "بوليفيا",
+      "مولدوفا",
+      "باراغواي",
+      "أندورا"
+    ]
+  },
+  {
+    "category": "flags",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "علم أحمر يتوسطه نسر أسود ذو رأسين، فما الدولة؟",
+    "answer": "ألبانيا",
+    "options": [
+      "صربيا",
+      "الجبل الأسود",
+      "مولدوفا",
+      "ألبانيا"
+    ]
+  },
+  {
+    "category": "flags",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "علم سماوي فيه شمس ونسر ذهبيان وشريط زخرفي عمودي، فما الدولة؟",
+    "answer": "كازاخستان",
+    "options": [
+      "كازاخستان",
+      "قرغيزستان",
+      "منغوليا",
+      "أوزبكستان"
+    ]
+  },
+  {
+    "category": "flags",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "علم فيه أسد ذهبي يحمل سيفاً وأربع أوراق بو في الزوايا، فما الدولة؟",
+    "answer": "سريلانكا",
+    "options": [
+      "الهند",
+      "نيبال",
+      "سريلانكا",
+      "ميانمار"
+    ]
+  },
+  {
+    "category": "flags",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "علم فيه ببغاء داخل قرص أحمر تحيط به عشر نجوم خضراء، فما الدولة؟",
+    "answer": "دومينيكا",
+    "options": [
+      "غرينادا",
+      "دومينيكا",
+      "سانت لوسيا",
+      "أنتيغوا وباربودا"
+    ]
+  },
+  {
+    "category": "geography",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما أطول نهر في آسيا؟",
+    "answer": "نهر اليانغتسي"
+  },
+  {
+    "category": "geography",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما أكبر صحراء حارة في العالم؟",
+    "answer": "الصحراء الكبرى"
+  },
+  {
+    "category": "geography",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما أعمق بحيرة في العالم؟",
+    "answer": "بحيرة بايكال"
+  },
+  {
+    "category": "geography",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "في أي دولة يقع جبل كليمنجارو؟",
+    "answer": "تنزانيا"
+  },
+  {
+    "category": "geography",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما النهر الذي يمر بفيينا وبودابست وبلغراد؟",
+    "answer": "نهر الدانوب"
+  },
+  {
+    "category": "geography",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما المضيق الذي يفصل بين إسبانيا والمغرب؟",
+    "answer": "مضيق جبل طارق"
+  },
+  {
+    "category": "geography",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما أكبر جزيرة في البحر المتوسط؟",
+    "answer": "صقلية"
+  },
+  {
+    "category": "geography",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما أخفض نقطة على اليابسة في العالم؟",
+    "answer": "شاطئ البحر الميت"
+  },
+  {
+    "category": "geography",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما الدولة التي يمر بها خط الاستواء ومدار الجدي معاً؟",
+    "answer": "البرازيل"
+  },
+  {
+    "category": "geography",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "في أي دولة تقع صحراء أتاكاما؟",
+    "answer": "تشيلي"
+  },
+  {
+    "category": "geography",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما أكبر بحيرة في أفريقيا من حيث المساحة؟",
+    "answer": "بحيرة فيكتوريا"
+  },
+  {
+    "category": "geography",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما المضيق الذي يصل البحر الأحمر بخليج عدن؟",
+    "answer": "باب المندب"
+  },
+  {
+    "category": "geography",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أطول سلسلة جبال في العالم؟",
+    "answer": "ظهر وسط المحيط",
+    "options": [
+      "جبال الأنديز",
+      "ظهر وسط المحيط",
+      "جبال الهيمالايا",
+      "جبال الأطلس"
+    ]
+  },
+  {
+    "category": "geography",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما الدولة صاحبة أطول ساحل بحري في العالم؟",
+    "answer": "كندا",
+    "options": [
+      "روسيا",
+      "إندونيسيا",
+      "كندا",
+      "أستراليا"
+    ]
+  },
+  {
+    "category": "geography",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أعمق خندق محيطي في العالم؟",
+    "answer": "خندق ماريانا",
+    "options": [
+      "خندق تونغا",
+      "خندق ماريانا",
+      "خندق بورتوريكو",
+      "خندق جاوة"
+    ]
+  },
+  {
+    "category": "geography",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أكبر دلتا نهرية في العالم؟",
+    "answer": "دلتا الغانج وبراهمابوترا",
+    "options": [
+      "دلتا النيل",
+      "دلتا المسيسيبي",
+      "دلتا الميكونغ",
+      "دلتا الغانج وبراهمابوترا"
+    ]
+  },
+  {
+    "category": "geography",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أكبر دولة غير ساحلية في العالم؟",
+    "answer": "كازاخستان",
+    "options": [
+      "منغوليا",
+      "تشاد",
+      "كازاخستان",
+      "النيجر"
+    ]
+  },
+  {
+    "category": "geography",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما المضيق الذي يفصل بين روسيا وألاسكا؟",
+    "answer": "مضيق بيرينغ",
+    "options": [
+      "مضيق بيرينغ",
+      "مضيق هرمز",
+      "مضيق ملقا",
+      "مضيق الدردنيل"
+    ]
+  },
+  {
+    "category": "history",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أول أوروبي وصل إلى الهند بحراً؟",
+    "answer": "فاسكو دا غاما"
+  },
+  {
+    "category": "history",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من السلطان المملوكي الذي انتصر على المغول في عين جالوت؟",
+    "answer": "المظفر قطز"
+  },
+  {
+    "category": "history",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من مؤسس الدولة الأموية؟",
+    "answer": "معاوية بن أبي سفيان"
+  },
+  {
+    "category": "history",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "بين أي دولتين دارت حرب المئة عام؟",
+    "answer": "إنجلترا وفرنسا"
+  },
+  {
+    "category": "history",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أول إمبراطور روماني؟",
+    "answer": "أغسطس"
+  },
+  {
+    "category": "history",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "في أي عام سقطت القسطنطينية بيد العثمانيين؟",
+    "answer": "1453"
+  },
+  {
+    "category": "history",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "في أي عام وُقّعت معاهدة وستفاليا التي أنهت حرب الثلاثين عاماً؟",
+    "answer": "1648"
+  },
+  {
+    "category": "history",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "في أي عام وقعت معركة حطين؟",
+    "answer": "1187"
+  },
+  {
+    "category": "history",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما أول دولة منحت المرأة حق التصويت في الانتخابات الوطنية؟",
+    "answer": "نيوزيلندا"
+  },
+  {
+    "category": "history",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من قائد ثورة العبيد التي أدت إلى استقلال هايتي؟",
+    "answer": "توسان لوفرتور"
+  },
+  {
+    "category": "history",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة إمبراطورية سونغاي؟",
+    "answer": "غاو"
+  },
+  {
+    "category": "history",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "في أي عام وقعت معركة ليبانتو البحرية؟",
+    "answer": "1571"
+  },
+  {
+    "category": "history",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أقدم جامعة ما تزال تعمل باستمرار في العالم؟",
+    "answer": "جامعة القرويين",
+    "options": [
+      "جامعة الأزهر",
+      "جامعة بولونيا",
+      "جامعة القرويين",
+      "جامعة أكسفورد"
+    ]
+  },
+  {
+    "category": "history",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "في أي عام قسمت معاهدة تورديسياس مناطق النفوذ بين إسبانيا والبرتغال؟",
+    "answer": "1494",
+    "options": [
+      "1492",
+      "1494",
+      "1500",
+      "1519"
+    ]
+  },
+  {
+    "category": "history",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من الفرعون الذي وقّع معاهدة سلام مكتوبة مع الحيثيين بعد معركة قادش؟",
+    "answer": "رمسيس الثاني",
+    "options": [
+      "تحتمس الثالث",
+      "أمنحتب الثالث",
+      "سيتي الأول",
+      "رمسيس الثاني"
+    ]
+  },
+  {
+    "category": "history",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من ملك مالي الشهير بحجته الثرية إلى مكة عام 1324؟",
+    "answer": "منسا موسى",
+    "options": [
+      "سوندياتا كيتا",
+      "منسا موسى",
+      "أسكيا محمد",
+      "سوني علي"
+    ]
+  },
+  {
+    "category": "history",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما المعاهدة التي أنهت حرب الأفيون الأولى؟",
+    "answer": "معاهدة نانكينغ",
+    "options": [
+      "معاهدة تيانجين",
+      "معاهدة بكين",
+      "معاهدة نانكينغ",
+      "اتفاقية وامبوا"
+    ]
+  },
+  {
+    "category": "history",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أول جمهورية مستقلة في أفريقيا جنوب الصحراء أُعلنت عام 1847؟",
+    "answer": "ليبيريا",
+    "options": [
+      "غانا",
+      "إثيوبيا",
+      "سيراليون",
+      "ليبيريا"
+    ]
+  }
+]

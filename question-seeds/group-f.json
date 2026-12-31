@@ -1,0 +1,1136 @@
+[
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما أول منتخب فاز بكأس العالم مرتين متتاليتين؟",
+    "answer": "إيطاليا"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من صاحب أول هدف في تاريخ كأس العالم؟",
+    "answer": "لوسيان لوران"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما المنتخب الذي وصل إلى نهائي كأس العالم ثلاث مرات دون أن يفوز باللقب؟",
+    "answer": "هولندا"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أول لاعب سجل هاتريك في نهائي كأس العالم؟",
+    "answer": "جيف هيرست"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما الدولة التي استضافت كأس العالم عامي 1970 و1986؟",
+    "answer": "المكسيك"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من الهداف التاريخي لكأس العالم برصيد 16 هدفاً؟",
+    "answer": "ميروسلاف كلوزه"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أول لاعب سجل هدفاً في خمس نسخ مختلفة من كأس العالم؟",
+    "answer": "كريستيانو رونالدو"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أول شخص فاز بكأس العالم لاعباً ثم مدرباً؟",
+    "answer": "ماريو زاغالو"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما المنتخب الوحيد الذي خرج من كأس العالم 2010 دون أي هزيمة رغم عدم تجاوزه دور المجموعات؟",
+    "answer": "نيوزيلندا"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من صاحب أسرع طرد في تاريخ كأس العالم بعد 56 ثانية؟",
+    "answer": "خوسيه باتيستا"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "في أي نسخة من كأس العالم استُخدمت تقنية حكم الفيديو المساعد لأول مرة؟",
+    "answer": "روسيا 2018"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من اللاعب الذي سجل 13 هدفاً في نسخة واحدة من كأس العالم عام 1958؟",
+    "answer": "جوست فونتين"
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أول لاعب شارك في خمس نسخ من كأس العالم؟",
+    "answer": "أنطونيو كارباخال",
+    "options": [
+      "لوثار ماتيوس",
+      "أنطونيو كارباخال",
+      "بيليه",
+      "دينو زوف"
+    ]
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أول منتخب أفريقي وصل إلى ربع نهائي كأس العالم؟",
+    "answer": "الكاميرون",
+    "options": [
+      "نيجيريا",
+      "السنغال",
+      "الكاميرون",
+      "غانا"
+    ]
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أصغر مدرب قاد منتخباً للفوز بكأس العالم؟",
+    "answer": "ألبرتو سوبيتشي",
+    "options": [
+      "فيسنتي فيولا",
+      "هيلموت شون",
+      "ألبرتو سوبيتشي",
+      "ليونيل سكالوني"
+    ]
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أول منتخب مستضيف خرج من دور المجموعات في كأس العالم؟",
+    "answer": "جنوب أفريقيا",
+    "options": [
+      "المكسيك",
+      "جنوب أفريقيا",
+      "الولايات المتحدة",
+      "كوريا الجنوبية"
+    ]
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "كم هدفاً سجل منتخب المجر في كأس العالم 1954، وهو الرقم الأعلى لمنتخب في نسخة واحدة؟",
+    "answer": "27 هدفاً",
+    "options": [
+      "24 هدفاً",
+      "25 هدفاً",
+      "26 هدفاً",
+      "27 هدفاً"
+    ]
+  },
+  {
+    "category": "cat-ms99l7gk-z00pa",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أول لاعب نال جائزة الكرة الذهبية لأفضل لاعب في كأس العالم عند استحداثها عام 1982؟",
+    "answer": "باولو روسي",
+    "options": [
+      "دييغو مارادونا",
+      "باولو روسي",
+      "كارل هاينز رومينيغه",
+      "زيكو"
+    ]
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما النادي الأكثر تتويجاً بدوري أبطال أوروبا؟",
+    "answer": "ريال مدريد"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما أول نادٍ إنجليزي فاز بكأس أوروبا؟",
+    "answer": "مانشستر يونايتد"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من الهداف التاريخي لدوري أبطال أوروبا؟",
+    "answer": "كريستيانو رونالدو"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما النادي الذي عاد من التأخر 3-0 في نهائي إسطنبول 2005 وفاز باللقب؟",
+    "answer": "ليفربول"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما النادي الوحيد الذي فاز بدوري الأبطال ثلاث مرات متتالية في العصر الحديث؟",
+    "answer": "ريال مدريد"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من المدرب الذي قاد بورتو للفوز بدوري الأبطال عام 2004؟",
+    "answer": "جوزيه مورينيو"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من سجل هدف فوز أياكس في نهائي دوري الأبطال 1995 ضد ميلان؟",
+    "answer": "باتريك كلويفرت"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من صاحب أسرع هدف في تاريخ دوري أبطال أوروبا بعد نحو 10 ثوانٍ؟",
+    "answer": "روي ماكاي"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "كم هدفاً سجل كريستيانو رونالدو في موسم 2013-2014، وهو الرقم القياسي لموسم واحد؟",
+    "answer": "17 هدفاً"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما النادي الذي فاز بأول خمس نسخ من كأس أوروبا؟",
+    "answer": "ريال مدريد"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما النادي الذي فاز بدوري الأبطال عام 1999 بهدفين في الوقت بدل الضائع؟",
+    "answer": "مانشستر يونايتد"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من سجل هدف الفوز لريال مدريد في نهائي دوري الأبطال 2014 في الوقت الإضافي؟",
+    "answer": "غاريث بيل"
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من اللاعب الوحيد الذي فاز بدوري أبطال أوروبا مع ثلاثة أندية مختلفة؟",
+    "answer": "كلارنس سيدورف",
+    "options": [
+      "زلاتان إبراهيموفيتش",
+      "كلارنس سيدورف",
+      "صامويل إيتو",
+      "أنجيل دي ماريا"
+    ]
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أصغر لاعب سجل هدفاً في دوري أبطال أوروبا؟",
+    "answer": "أنسو فاتي",
+    "options": [
+      "لامين يامال",
+      "بوخان كركيتش",
+      "أنسو فاتي",
+      "جود بيلينغهام"
+    ]
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أكبر لاعب سناً سجل هدفاً في دوري أبطال أوروبا؟",
+    "answer": "بيبي",
+    "options": [
+      "فرانشيسكو توتي",
+      "بيبي",
+      "رايان غيغز",
+      "زلاتان إبراهيموفيتش"
+    ]
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أول لاعب وصل إلى 100 هدف في دوري أبطال أوروبا؟",
+    "answer": "كريستيانو رونالدو",
+    "options": [
+      "ليونيل ميسي",
+      "راؤول غونزاليس",
+      "كريستيانو رونالدو",
+      "روبرت ليفاندوفسكي"
+    ]
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما النادي الذي وصل إلى نهائي كأس أوروبا عام 1979 وفاز به في أول مشاركة له بالبطولة؟",
+    "answer": "نوتنغهام فورست",
+    "options": [
+      "أستون فيلا",
+      "نوتنغهام فورست",
+      "هامبورغ",
+      "ستيوا بوخارست"
+    ]
+  },
+  {
+    "category": "cat-ms99llbz-iv7i8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من اللاعب الأكثر مشاركة في نهائيات كأس أوروبا ودوري الأبطال برصيد ثمانية نهائيات؟",
+    "answer": "فرانسيسكو خينتو",
+    "options": [
+      "باولو مالديني",
+      "فرانسيسكو خينتو",
+      "كريستيانو رونالدو",
+      "توني كروس"
+    ]
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من الأكثر فوزاً بالكرة الذهبية بين رونالدو وميسي، وكم مرة؟",
+    "answer": "ميسي، 8 مرات"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من فاز بكأس العالم بين رونالدو وميسي؟",
+    "answer": "ليونيل ميسي"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من فاز ببطولة أمم أوروبا بين اللاعبين؟",
+    "answer": "كريستيانو رونالدو"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من الهداف التاريخي لدوري أبطال أوروبا بينهما؟",
+    "answer": "كريستيانو رونالدو"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من الهداف التاريخي للدوري الإسباني؟",
+    "answer": "ليونيل ميسي"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "مع أي نادٍ فاز رونالدو بأول دوري أبطال أوروبا في مسيرته؟",
+    "answer": "مانشستر يونايتد"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "كم هدفاً سجل ميسي في عام 2012، وهو الرقم القياسي لأهداف لاعب في سنة ميلادية؟",
+    "answer": "91 هدفاً"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من سجل أهدافاً أكثر في مباريات الكلاسيكو بين ريال مدريد وبرشلونة؟",
+    "answer": "ليونيل ميسي"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أول لاعب سجل في خمس نسخ مختلفة من كأس العالم؟",
+    "answer": "كريستيانو رونالدو"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "كم هدفاً سجل ميسي في الدوري الإسباني خلال مسيرته مع برشلونة؟",
+    "answer": "474 هدفاً"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من صاحب أكبر عدد من الهاتريك في الدوري الإسباني؟",
+    "answer": "ليونيل ميسي"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "في أي عام فاز رونالدو بأول كرة ذهبية له؟",
+    "answer": "2008"
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من صاحب أكبر عدد من الأهداف في الأدوار الإقصائية لدوري أبطال أوروبا؟",
+    "answer": "كريستيانو رونالدو",
+    "options": [
+      "ليونيل ميسي",
+      "روبرت ليفاندوفسكي",
+      "كريستيانو رونالدو",
+      "كريم بنزيما"
+    ]
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "كم تمريرة حاسمة قدم ميسي في تاريخ كأس العالم، وهو الرقم القياسي؟",
+    "answer": "8 تمريرات حاسمة",
+    "options": [
+      "6 تمريرات حاسمة",
+      "7 تمريرات حاسمة",
+      "8 تمريرات حاسمة",
+      "9 تمريرات حاسمة"
+    ]
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من اللاعب الذي سجل أكبر عدد من الأهداف الدولية في كرة القدم للرجال؟",
+    "answer": "كريستيانو رونالدو",
+    "options": [
+      "علي دائي",
+      "ليونيل ميسي",
+      "كريستيانو رونالدو",
+      "روماريو"
+    ]
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "في أي مباراة سجل رونالدو هدفه رقم 100 في دوري أبطال أوروبا؟",
+    "answer": "ضد بايرن ميونخ عام 2017",
+    "options": [
+      "ضد أتلتيكو مدريد عام 2017",
+      "ضد بايرن ميونخ عام 2017",
+      "ضد يوفنتوس عام 2018",
+      "ضد باريس سان جيرمان عام 2018"
+    ]
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "كم مرة فاز ميسي بجائزة الحذاء الذهبي الأوروبي؟",
+    "answer": "6 مرات",
+    "options": [
+      "4 مرات",
+      "5 مرات",
+      "6 مرات",
+      "7 مرات"
+    ]
+  },
+  {
+    "category": "cat-ms99m2ir-3mih8",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أول لاعب وصل إلى 100 هدف مع منتخب بلاده في أوروبا؟",
+    "answer": "كريستيانو رونالدو",
+    "options": [
+      "فيرينتس بوشكاش",
+      "كريستيانو رونالدو",
+      "روبرت ليفاندوفسكي",
+      "ميروسلاف كلوزه"
+    ]
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما أول فيلم في عالم مارفل السينمائي؟",
+    "answer": "آيرون مان"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما الاسم الحقيقي لكابتن أمريكا؟",
+    "answer": "ستيف روجرز"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم مطرقة ثور؟",
+    "answer": "ميولنير"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما الدولة الخيالية التي يحكمها النمر الأسود؟",
+    "answer": "واكاندا"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أول ممثل جسد سبايدر مان في عالم مارفل السينمائي؟",
+    "answer": "توم هولاند"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما الاسم الحقيقي لهالك؟",
+    "answer": "بروس بانر"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من كان حارس حجر الروح على كوكب فورمير في فيلم حرب اللانهاية؟",
+    "answer": "الجمجمة الحمراء"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من مخرج فيلم المنتقمون الأول عام 2012؟",
+    "answer": "جوس ويدون"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من معلم دكتور سترينج في كامار تاج؟",
+    "answer": "القديمة"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما المعدن الذي صُنع منه درع كابتن أمريكا؟",
+    "answer": "الفايبرانيوم"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أول شخصية ظهرت في مشهد ما بعد نهاية فيلم آيرون مان الأول؟",
+    "answer": "نيك فيوري"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما الاسم الحقيقي لشخصية وينتر سولجر؟",
+    "answer": "باكي بارنز"
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "في أي عدد قصص مصورة ظهر سبايدر مان لأول مرة؟",
+    "answer": "Amazing Fantasy #15",
+    "options": [
+      "The Amazing Spider-Man #1",
+      "Amazing Fantasy #15",
+      "Fantastic Four #1",
+      "Tales of Suspense #39"
+    ]
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من الممثل الذي لعب دور جوني ستورم في أفلام فانتاستك فور القديمة ثم كابتن أمريكا في عالم مارفل؟",
+    "answer": "كريس إيفانز",
+    "options": [
+      "رايان رينولدز",
+      "كريس إيفانز",
+      "مايكل بي جوردان",
+      "كريس برات"
+    ]
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما أول فيلم في المرحلة الثانية من عالم مارفل السينمائي؟",
+    "answer": "آيرون مان 3",
+    "options": [
+      "ثور: العالم المظلم",
+      "آيرون مان 3",
+      "كابتن أمريكا: جندي الشتاء",
+      "حراس المجرة"
+    ]
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من الممثلة التي لعبت دور هيلا في فيلم ثور: راغناروك؟",
+    "answer": "كيت بلانشيت",
+    "options": [
+      "تيلدا سوينتون",
+      "كيت بلانشيت",
+      "إيفا غرين",
+      "ريبيكا فيرغسون"
+    ]
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما الاسم الحقيقي لشخصية ستار لورد؟",
+    "answer": "بيتر كويل",
+    "options": [
+      "بيتر باركر",
+      "بيتر كويل",
+      "بيتر راسل",
+      "بيتر ستار"
+    ]
+  },
+  {
+    "category": "cat-ms99muqd-tssnr",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أول ممثل لعب دور هالك في فيلم مستقل قبل عالم مارفل السينمائي عام 2003؟",
+    "answer": "إريك بانا",
+    "options": [
+      "إدوارد نورتون",
+      "مارك رافالو",
+      "إريك بانا",
+      "لو فيريغنو"
+    ]
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة أستراليا؟",
+    "answer": "كانبرا"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة كندا؟",
+    "answer": "أوتاوا"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما العاصمة الفعلية لسويسرا ومقر حكومتها؟",
+    "answer": "برن"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة تركيا؟",
+    "answer": "أنقرة"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة المغرب؟",
+    "answer": "الرباط"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما عاصمة نيوزيلندا؟",
+    "answer": "ويلينغتون"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة كازاخستان الحالية؟",
+    "answer": "أستانا"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما عاصمة ميانمار؟",
+    "answer": "نايبيداو"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما العاصمة الدستورية لبوليفيا؟",
+    "answer": "سوكري"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما العاصمة الإدارية لجنوب أفريقيا؟",
+    "answer": "بريتوريا"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما العاصمة التشريعية لسريلانكا؟",
+    "answer": "سري جاياواردنابورا كوتي"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما العاصمة الرسمية لبنين؟",
+    "answer": "بورتو نوفو"
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما العاصمة الإدارية لإسواتيني؟",
+    "answer": "مباباني",
+    "options": [
+      "لوبامبا",
+      "مباباني",
+      "مانزيني",
+      "بيغ بيند"
+    ]
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة الجبل الأسود؟",
+    "answer": "بودغوريتسا",
+    "options": [
+      "تسيتينيي",
+      "بودغوريتسا",
+      "بار",
+      "نيكشيتش"
+    ]
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة قيرغيزستان؟",
+    "answer": "بيشكيك",
+    "options": [
+      "أوش",
+      "بيشكيك",
+      "طالاس",
+      "نارين"
+    ]
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة بوركينا فاسو؟",
+    "answer": "واغادوغو",
+    "options": [
+      "بوبو ديولاسو",
+      "واغادوغو",
+      "كودوغو",
+      "بانفورا"
+    ]
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة موريتانيا؟",
+    "answer": "نواكشوط",
+    "options": [
+      "نواذيبو",
+      "روصو",
+      "نواكشوط",
+      "كيهيدي"
+    ]
+  },
+  {
+    "category": "cat-ms99nanr-lq659",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما عاصمة طاجيكستان؟",
+    "answer": "دوشنبه",
+    "options": [
+      "خوجند",
+      "دوشنبه",
+      "كولاب",
+      "بختار"
+    ]
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «May the Force be with you»؟",
+    "answer": "حرب النجوم"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «I'll be back»؟",
+    "answer": "المدمر"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «Life is like a box of chocolates»؟",
+    "answer": "فورست غامب"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «Why so serious?»؟",
+    "answer": "فارس الظلام"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «To infinity and beyond»؟",
+    "answer": "حكاية لعبة"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «I'm the king of the world»؟",
+    "answer": "تايتانيك"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «You can't handle the truth»؟",
+    "answer": "رجال شرفاء قليلون"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «Here's looking at you, kid»؟",
+    "answer": "كازابلانكا"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «Houston, we have a problem»؟",
+    "answer": "أبولو 13"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «Say hello to my little friend»؟",
+    "answer": "الوجه ذو الندبة"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «You talkin' to me?»؟",
+    "answer": "سائق التاكسي"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من أي فيلم اقتباس: «I see dead people»؟",
+    "answer": "الحاسة السادسة"
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أي فيلم اقتباس: «Frankly, my dear, I don't give a damn»؟",
+    "answer": "ذهب مع الريح",
+    "options": [
+      "كازابلانكا",
+      "ذهب مع الريح",
+      "المواطن كين",
+      "شوارع الغروب"
+    ]
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "في أي فيلم قال جيمس بوند عبارته الشهيرة «Bond, James Bond» لأول مرة؟",
+    "answer": "دكتور نو",
+    "options": [
+      "من روسيا مع الحب",
+      "دكتور نو",
+      "غولدفينغر",
+      "كرة الرعد"
+    ]
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أي فيلم اقتباس: «Of all the gin joints in all the towns in all the world, she walks into mine»؟",
+    "answer": "كازابلانكا",
+    "options": [
+      "مالطا الصقر",
+      "كازابلانكا",
+      "الخندق العميق",
+      "الممر المظلم"
+    ]
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أي فيلم اقتباس: «Roads? Where we're going, we don't need roads»؟",
+    "answer": "العودة إلى المستقبل",
+    "options": [
+      "العودة إلى المستقبل",
+      "حرب النجوم",
+      "صائد الأشباح",
+      "المدمر"
+    ]
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أي فيلم اقتباس: «They may take our lives, but they'll never take our freedom»؟",
+    "answer": "القلب الشجاع",
+    "options": [
+      "غلادييتر",
+      "القلب الشجاع",
+      "روبن هود",
+      "ملك اسكتلندا"
+    ]
+  },
+  {
+    "category": "cat-ms99nv07-nli8j",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أي فيلم اقتباس: «Keep your friends close, but your enemies closer»؟",
+    "answer": "العراب الجزء الثاني",
+    "options": [
+      "العراب",
+      "العراب الجزء الثاني",
+      "الأصدقاء الطيبون",
+      "وجه ذو ندبة"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من لعب دور جاك داوسون في فيلم تايتانيك؟",
+    "answer": "ليوناردو دي كابريو"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من لعبت دور هيرميون غرينجر في سلسلة هاري بوتر؟",
+    "answer": "إيما واتسون"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من لعب دور آيرون مان في عالم مارفل السينمائي؟",
+    "answer": "روبرت داوني جونيور"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من لعب دور الجوكر في فيلم فارس الظلام؟",
+    "answer": "هيث ليدجر"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من لعب دور فورست غامب؟",
+    "answer": "توم هانكس"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من لعب دور نيو في سلسلة ماتريكس؟",
+    "answer": "كيانو ريفز"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من لعب دور هانيبال ليكتر في فيلم صمت الحملان؟",
+    "answer": "أنتوني هوبكنز"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من لعبت دور أميلي في الفيلم الفرنسي الشهير عام 2001؟",
+    "answer": "أودري تاتو"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من لعب دور ترافيس بيكل في فيلم سائق التاكسي؟",
+    "answer": "روبرت دي نيرو"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من لعبت دور إلين ريبلي في سلسلة فضائي؟",
+    "answer": "سيغورني ويفر"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من لعب دور تايلر ديردن في فيلم نادي القتال؟",
+    "answer": "براد بيت"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من لعبت دور كلاريس ستارلينغ في فيلم صمت الحملان؟",
+    "answer": "جودي فوستر"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من لعب دور أنطون تشيغور في فيلم لا بلد للعجائز؟",
+    "answer": "خافيير بارديم",
+    "options": [
+      "بينيسيو ديل تورو",
+      "خافيير بارديم",
+      "جوش برولين",
+      "تومي لي جونز"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من لعبت دور الممرضة راتشيد في فيلم أحدهم طار فوق عش الوقواق؟",
+    "answer": "لويز فليتشر",
+    "options": [
+      "سالي فيلد",
+      "لويز فليتشر",
+      "جيسيكا لانغ",
+      "فاي دوناواي"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من أدى صوت الحاسوب هال 9000 في فيلم 2001: أوديسا الفضاء؟",
+    "answer": "دوغلاس رين",
+    "options": [
+      "جيمس إيرل جونز",
+      "دوغلاس رين",
+      "مورغان فريمان",
+      "ليونارد نيموي"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من لعبت دور السيدة روبنسون في فيلم الخريج؟",
+    "answer": "آن بانكروفت",
+    "options": [
+      "كاثرين روس",
+      "آن بانكروفت",
+      "فاي دوناواي",
+      "جين فوندا"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من لعب دور ريك بلين في فيلم كازابلانكا؟",
+    "answer": "همفري بوغارت",
+    "options": [
+      "كلارك غيبل",
+      "همفري بوغارت",
+      "كاري غرانت",
+      "جيمس ستيوارت"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من لعب دور أنطونيو سالييري في فيلم أماديوس؟",
+    "answer": "ف. موراي أبراهام",
+    "options": [
+      "توم هولس",
+      "ف. موراي أبراهام",
+      "جيفري جونز",
+      "روي دوتريس"
+    ]
+  }
+]
