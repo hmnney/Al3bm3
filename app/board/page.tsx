@@ -401,7 +401,7 @@ function BoardPageInner() {
         </div>
       )}
 
-      {!hasAnyQuestions && (
+      {adminReady && !hasAnyQuestions && (
         <div className="mb-6 flex flex-col items-center gap-3 rounded-2xl border-2 border-amber-500/40 bg-amber-500/10 px-6 py-8 text-center">
           <AlertCircle className="h-10 w-10 text-amber-500" />
           <p className="text-xl font-black text-foreground">
