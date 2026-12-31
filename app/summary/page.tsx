@@ -54,6 +54,13 @@ export default function SummaryPage() {
     <PageShell>
       <SectionHeader title="ملخص المباراة" subtitle="إليكم نتيجة الجلسة" />
 
+      <div className="mt-6 flex justify-center">
+        <GameButton size="lg" onClick={handleHome} className="w-full max-w-md">
+          <Home className="h-5 w-5" />
+          العودة للرئيسية
+        </GameButton>
+      </div>
+
       {/* Winner banner */}
       <div className="mx-auto mt-10 w-full max-w-3xl">
         {winner ? (

@@ -61,10 +61,10 @@ export function BoardCategoryCard({
         <CategoryArt
           category={category}
           large
-          className="h-28 w-full rounded-none sm:h-32"
+          className="h-20 w-full rounded-none sm:h-24"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-card via-card/40 to-transparent" />
-        <h3 className="absolute bottom-3 right-4 left-4 text-center text-xl font-black text-white drop-shadow-lg sm:text-2xl">
+        <h3 className="absolute bottom-3 right-4 left-4 text-center text-lg font-black text-white drop-shadow-lg sm:text-xl">
           {category.name}
         </h3>
         {allDone && (

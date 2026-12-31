@@ -41,7 +41,7 @@ export function CategoryCard({
       )}
     >
       {/* Art */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden">
+      <div className="relative aspect-[16/10] w-full overflow-hidden">
         <CategoryArt
           category={category}
           className="h-full w-full transition-transform duration-500 group-hover:scale-105"
@@ -50,8 +50,8 @@ export function CategoryCard({
         {/* Selected overlay + number badge */}
         {selected && (
           <div className="absolute inset-0 flex items-center justify-center bg-primary/30 backdrop-blur-[2px]">
-            <div className="flex h-14 w-14 items-center justify-center rounded-full bg-brand-gradient text-2xl font-black text-white shadow-lg animate-count-pop">
-              {typeof selectionIndex === 'number' ? selectionIndex + 1 : <Check className="h-7 w-7" />}
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-gradient text-lg font-black text-white shadow-lg animate-count-pop">
+              {typeof selectionIndex === 'number' ? selectionIndex + 1 : <Check className="h-5 w-5" />}
             </div>
           </div>
         )}
@@ -65,8 +65,8 @@ export function CategoryCard({
       </div>
 
       {/* Body */}
-      <div className="flex flex-1 flex-col gap-1 p-4">
-        <h3 className="text-lg font-bold leading-snug text-foreground">
+      <div className="flex flex-1 flex-col gap-1 p-3">
+        <h3 className="text-base font-bold leading-snug text-foreground">
           {category.name}
         </h3>
         <p className="text-sm text-muted-foreground">{category.description}</p>

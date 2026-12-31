@@ -530,10 +530,10 @@ function InteractiveBoardCard({
           : 'border-primary/40 hover:border-primary/60'
       )}
     >
-      <div className="relative flex h-28 items-center justify-center bg-primary/10 sm:h-32">
-        <span className="text-5xl">{glyph}</span>
+      <div className="relative flex h-20 items-center justify-center bg-primary/10 sm:h-24">
+        <span className="text-3xl">{glyph}</span>
         <div className="absolute inset-0 bg-gradient-to-t from-card via-card/40 to-transparent" />
-        <h3 className="absolute bottom-3 right-4 left-4 text-center text-xl font-black text-foreground drop-shadow-lg sm:text-2xl">
+        <h3 className="absolute bottom-3 right-4 left-4 text-center text-lg font-black text-foreground drop-shadow-lg sm:text-xl">
           {category.name}
         </h3>
         <div className="absolute right-3 top-3 rounded-full bg-primary/20 px-2.5 py-0.5 text-[10px] font-black text-primary">

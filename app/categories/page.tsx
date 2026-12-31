@@ -242,7 +242,7 @@ function InteractiveCategoryChip({
       onClick={onToggle}
       disabled={disabled}
       className={cn(
-        'relative flex flex-col gap-3 rounded-2xl border-2 p-5 text-right transition-all duration-200',
+        'relative flex flex-col gap-2 rounded-2xl border-2 p-4 text-right transition-all duration-200',
         selected
           ? 'border-primary bg-primary/15 shadow-lg'
           : 'border-border/50 bg-card/40 hover:border-primary/40',
@@ -262,8 +262,8 @@ function InteractiveCategoryChip({
       )}
 
       {/* Glyph */}
-      <div className="flex h-20 items-center justify-center">
-        <span className="text-5xl">{glyph}</span>
+      <div className="flex h-14 items-center justify-center">
+        <span className="text-3xl">{glyph}</span>
       </div>
 
       {/* Name + description */}

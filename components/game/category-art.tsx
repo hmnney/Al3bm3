@@ -73,7 +73,7 @@ export function CategoryArt({ category, className, large }: CategoryArtProps) {
           <span
             className={cn(
               'relative drop-shadow-[0_4px_12px_rgba(0,0,0,0.4)]',
-              large ? 'text-6xl sm:text-7xl' : 'text-5xl'
+              large ? 'text-4xl sm:text-5xl' : 'text-3xl'
             )}
           >
             {category.glyph}
