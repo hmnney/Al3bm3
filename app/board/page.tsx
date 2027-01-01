@@ -22,7 +22,13 @@ import {
 import { useGame } from '@/components/providers/game-provider';
 import { useCountdownTimer } from '@/hooks/use-countdown-timer';
 import { CATEGORY_MAP, TEAM_COLOR_MAP, POINT_VALUES } from '@/lib/constants';
-import { drawQuestionForSlot } from '@/data';
+import { drawQuestionForSlotSeenAware } from '@/data';
+import {
+  clearSeenQuestionIds,
+  getSeenQuestionIds,
+  markQuestionSeen,
+} from '@/lib/seen-questions';
+import { recordQuestionUsage } from '@/lib/question-usage';
 import { AdminProvider, useAdmin } from '@/app/admin/_lib/admin-context';
 import type { AdminQuestion, AdminCategory } from '@/app/admin/_lib/types';
 import { registerAllPlugins } from '@/app/admin/interactive/_lib/plugins';
@@ -225,14 +231,22 @@ function BoardPageInner() {
       return;
     }
 
-    // Standard question — draw from the persisted admin pool ONLY.
-    const question = drawQuestionForSlot(
+    // Standard question — draw from the persisted admin pool ONLY, preferring
+    // questions this device has never seen (anti-repeat across matches).
+    const draw = drawQuestionForSlotSeenAware(
       categoryId,
       points,
       state.usedQuestionIds,
+      getSeenQuestionIds(),
       questionPool
     );
-    if (!question) return;
+    if (!draw) return;
+    const { question } = draw;
+    if (draw.cycleResetIds.length > 0) {
+      clearSeenQuestionIds(draw.cycleResetIds);
+    }
+    markQuestionSeen(question.id);
+    recordQuestionUsage(question.id);
     markQuestionUsed(question.id);
     setActiveQuestion({ question, team });
   };
