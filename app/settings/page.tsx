@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import {
   Volume2,
   VolumeX,
@@ -12,7 +13,24 @@ import {
   Maximize2,
   Minimize2,
   Moon,
+  Eye,
+  RotateCcw,
 } from 'lucide-react';
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from '@/components/ui/alert-dialog';
+import {
+  clearAllSeenQuestions,
+  getSeenQuestionCount,
+} from '@/lib/seen-questions';
 import { PageShell } from '@/components/layout/page-shell';
 import { SectionHeader } from '@/components/layout/section-header';
 import { BackButton } from '@/components/layout/back-button';
@@ -69,6 +87,11 @@ function ToggleRow({
 export default function SettingsPage() {
   const { state, updateSettings } = useGame();
   const { settings } = state;
+  const [seenCount, setSeenCount] = useState(0);
+
+  useEffect(() => {
+    setSeenCount(getSeenQuestionCount());
+  }, []);
 
   return (
     <PageShell>
@@ -207,6 +230,61 @@ export default function SettingsPage() {
             checked={settings.musicEnabled}
             onToggle={(v) => updateSettings({ musicEnabled: v })}
           />
+        </section>
+
+        {/* ---- Seen questions (anti-repeat) ---- */}
+        <section className="flex flex-col gap-4">
+          <h4 className="px-1 text-sm font-bold text-muted-foreground">
+            الأسئلة المشاهدة
+          </h4>
+          <div className="flex items-center justify-between gap-4 rounded-2xl border border-border/60 bg-card/50 p-5 backdrop-blur transition-all hover:border-primary/30">
+            <div className="flex items-center gap-4">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-gradient-soft text-primary">
+                <Eye className="h-5 w-5" />
+              </div>
+              <div>
+                <h3 className="text-base font-bold text-foreground">
+                  منع تكرار الأسئلة
+                </h3>
+                <p className="text-sm text-muted-foreground">
+                  لعبتوا {seenCount} سؤال على هذا الجهاز — اللعبة تفضّل
+                  الأسئلة اللي ما شفتوها قبل
+                </p>
+              </div>
+            </div>
+            <AlertDialog>
+              <AlertDialogTrigger asChild>
+                <button
+                  type="button"
+                  disabled={seenCount === 0}
+                  className="flex shrink-0 items-center gap-2 rounded-xl border-2 border-border/60 bg-background/40 px-4 py-2.5 text-sm font-bold text-muted-foreground transition-all hover:border-destructive/50 hover:text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  <RotateCcw className="h-4 w-4" />
+                  تصفير الأسئلة المشاهدة
+                </button>
+              </AlertDialogTrigger>
+              <AlertDialogContent>
+                <AlertDialogHeader>
+                  <AlertDialogTitle>تصفير الأسئلة المشاهدة؟</AlertDialogTitle>
+                  <AlertDialogDescription>
+                    بترجع كل الأسئلة قابلة للظهور من جديد على هذا الجهاز،
+                    كأنكم ما لعبتوا ولا سؤال. ما يتأثر بنك الأسئلة نفسه.
+                  </AlertDialogDescription>
+                </AlertDialogHeader>
+                <AlertDialogFooter>
+                  <AlertDialogCancel>إلغاء</AlertDialogCancel>
+                  <AlertDialogAction
+                    onClick={() => {
+                      clearAllSeenQuestions();
+                      setSeenCount(0);
+                    }}
+                  >
+                    تصفير
+                  </AlertDialogAction>
+                </AlertDialogFooter>
+              </AlertDialogContent>
+            </AlertDialog>
+          </div>
         </section>
 
         <p className="mt-2 text-center text-xs text-muted-foreground/70">

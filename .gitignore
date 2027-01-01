@@ -35,3 +35,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Thmanyah font files: license forbids redistribution — never commit.
+# Fetched at build time from private storage by scripts/fetch-fonts.mjs.
+/app/fonts/*.woff2
+/app/fonts/*.otf
+/app/fonts/*.ttf

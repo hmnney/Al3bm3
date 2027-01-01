@@ -1,6 +1,8 @@
 'use client';
 
 import { cn } from '@/lib/utils';
+import NumberFlow from '@number-flow/react';
+import { motion, useReducedMotion } from 'motion/react';
 import type { Team, TeamColor } from '@/lib/types';
 import { TEAM_COLOR_MAP } from '@/lib/constants';
 
@@ -30,7 +32,7 @@ export function BoardHeader({
   return (
     <div
       className={cn(
-        'flex flex-col gap-3 rounded-2xl border border-border/60 bg-card/40 p-4 backdrop-blur lg:flex-row lg:items-center lg:justify-between',
+        'flex flex-col gap-3 rounded-2xl border border-border/60 bg-card/85 p-4 lg:flex-row lg:items-center lg:justify-between',
         className
       )}
     >
@@ -62,42 +64,49 @@ function TeamBlock({
   color: TeamColor;
   active?: boolean;
 }) {
+  const reduce = useReducedMotion();
   return (
-    <div
+    <motion.div
+      animate={reduce ? undefined : { scale: active ? 1.03 : 1 }}
+      transition={{ type: 'spring', stiffness: 300, damping: 24 }}
       className={cn(
-        'flex items-center gap-3 rounded-xl border-2 p-2.5 pr-4 transition-all',
-        active ? 'glow-primary' : 'border-transparent opacity-70'
+        'flex items-center gap-4 rounded-2xl border-2 px-4 py-3 transition-colors',
+        active ? 'shadow-lg' : 'border-transparent opacity-60'
       )}
       style={
         active
           ? {
               borderColor: `hsl(${color.hsl})`,
-              backgroundColor: `hsl(${color.hsl} / 0.1)`,
+              backgroundColor: `hsl(${color.hsl} / 0.14)`,
+              boxShadow: `0 0 0 1px hsl(${color.hsl} / 0.5), 0 10px 36px -14px hsl(${color.hsl} / 0.7)`,
             }
           : undefined
       }
     >
-      <div
-        className={cn(
-          'flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br text-base font-black text-white',
-          color.gradient
-        )}
-      >
-        {team.score}
-      </div>
       <div className="flex flex-col">
         <div className="flex items-center gap-2">
-          <span className="text-base font-bold text-foreground">{team.name}</span>
+          <span className="max-w-[12rem] truncate text-lg font-black text-foreground sm:text-xl">
+            {team.name}
+          </span>
           {active && (
-            <span className="rounded-full bg-brand-gradient px-2 py-0.5 text-[10px] font-bold text-white">
+            <span className="rounded-full bg-brand-gradient px-2.5 py-0.5 text-xs font-black text-white">
               الدور الحالي
             </span>
           )}
         </div>
-        <span className="text-xs font-medium" style={{ color: `hsl(${color.hsl})` }}>
+        <span className="text-xs font-bold" style={{ color: `hsl(${color.hsl})` }}>
           {color.name}
         </span>
       </div>
-    </div>
+      <div
+        dir="ltr"
+        className={cn(
+          'ms-auto flex min-w-[5.5rem] items-center justify-center rounded-xl bg-gradient-to-br px-3 py-1.5 text-3xl font-black tabular-nums text-white shadow sm:text-4xl',
+          color.gradient
+        )}
+      >
+        <NumberFlow value={team.score} />
+      </div>
+    </motion.div>
   );
 }

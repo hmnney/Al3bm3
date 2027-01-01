@@ -22,7 +22,13 @@ import {
 import { useGame } from '@/components/providers/game-provider';
 import { useCountdownTimer } from '@/hooks/use-countdown-timer';
 import { CATEGORY_MAP, TEAM_COLOR_MAP, POINT_VALUES } from '@/lib/constants';
-import { drawQuestionForSlot } from '@/data';
+import { drawQuestionForSlotSeenAware } from '@/data';
+import {
+  clearSeenQuestionIds,
+  getSeenQuestionIds,
+  markQuestionSeen,
+} from '@/lib/seen-questions';
+import { recordQuestionUsage } from '@/lib/question-usage';
 import { AdminProvider, useAdmin } from '@/app/admin/_lib/admin-context';
 import type { AdminQuestion, AdminCategory } from '@/app/admin/_lib/types';
 import { registerAllPlugins } from '@/app/admin/interactive/_lib/plugins';
@@ -225,14 +231,22 @@ function BoardPageInner() {
       return;
     }
 
-    // Standard question — draw from the persisted admin pool ONLY.
-    const question = drawQuestionForSlot(
+    // Standard question — draw from the persisted admin pool ONLY, preferring
+    // questions this device has never seen (anti-repeat across matches).
+    const draw = drawQuestionForSlotSeenAware(
       categoryId,
       points,
       state.usedQuestionIds,
+      getSeenQuestionIds(),
       questionPool
     );
-    if (!question) return;
+    if (!draw) return;
+    const { question } = draw;
+    if (draw.cycleResetIds.length > 0) {
+      clearSeenQuestionIds(draw.cycleResetIds);
+    }
+    markQuestionSeen(question.id);
+    recordQuestionUsage(question.id);
     markQuestionUsed(question.id);
     setActiveQuestion({ question, team });
   };
@@ -384,7 +398,7 @@ function BoardPageInner() {
         completedCount={completedSlots}
         totalCount={totalSlots}
         showCounter={settings.showCompletedCounter}
-        className="mb-6"
+        className="sticky top-3 z-30 mb-6 shadow-xl"
       />
 
       {allDone && (
@@ -524,7 +538,7 @@ function InteractiveBoardCard({
   return (
     <div
       className={cn(
-        'flex flex-col overflow-hidden rounded-2xl border-2 bg-card/50 backdrop-blur transition-all',
+        'flex flex-col overflow-hidden rounded-2xl border-2 bg-card/80 transition-all',
         allDone
           ? 'border-border/40 opacity-70'
           : 'border-primary/40 hover:border-primary/60'
@@ -540,7 +554,7 @@ function InteractiveBoardCard({
           تفاعلي
         </div>
         {allDone && (
-          <div className="absolute left-3 top-3 rounded-full bg-background/80 px-3 py-1 text-xs font-bold text-success backdrop-blur">
+          <div className="absolute left-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-bold text-success">
             تم إنهاء التصنيف
           </div>
         )}
@@ -686,8 +700,8 @@ function InteractiveGameModal({
   }, [sessions, category.id]);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-background/70 backdrop-blur-xl p-4 sm:p-8">
-      <div className="mx-auto flex h-full max-h-[90vh] w-full max-w-3xl flex-col overflow-hidden rounded-3xl border-2 bg-card/90 backdrop-blur-xl">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-background/85 p-4 sm:p-8">
+      <div className="mx-auto flex h-full max-h-[90vh] w-full max-w-3xl flex-col overflow-hidden rounded-3xl border-2 bg-card">
         {/* Header — timer + category + close */}
         <div className="flex items-center justify-between gap-4 border-b border-border/60 px-5 py-4 sm:px-8">
           {/* Left: timer */}
