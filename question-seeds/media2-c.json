@@ -1,0 +1,3152 @@
+[
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "تايتانيك (Titanic)",
+    "image": "movie-posters/1.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "أفاتار (Avatar)",
+    "image": "movie-posters/2.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "المنتقمون: نهاية اللعبة (Avengers: Endgame)",
+    "image": "movie-posters/3.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "سبايدر مان: لا عودة إلى الديار (Spider-Man: No Way Home)",
+    "image": "movie-posters/4.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الرجل الحديدي (Iron Man)",
+    "image": "movie-posters/5.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "فارس الظلام (The Dark Knight)",
+    "image": "movie-posters/6.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "البداية (Inception)",
+    "image": "movie-posters/7.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "بين النجوم (Interstellar)",
+    "image": "movie-posters/8.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الجوكر (Joker)",
+    "image": "movie-posters/9.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "هاري بوتر وحجر الفيلسوف (Harry Potter and the Philosopher's Stone)",
+    "image": "movie-posters/10.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "سيد الخواتم: رفقة الخاتم (The Lord of the Rings: The Fellowship of the Ring)",
+    "image": "movie-posters/11.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "حرب النجوم (Star Wars)",
+    "image": "movie-posters/12.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الحديقة الجوراسية (Jurassic Park)",
+    "image": "movie-posters/13.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "وحيد في المنزل (Home Alone)",
+    "image": "movie-posters/14.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ملكة الثلج (Frozen)",
+    "image": "movie-posters/15.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "حكاية لعبة (Toy Story)",
+    "image": "movie-posters/16.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الأسد الملك (The Lion King)",
+    "image": "movie-posters/17.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "البحث عن نيمو (Finding Nemo)",
+    "image": "movie-posters/18.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "شريك (Shrek)",
+    "image": "movie-posters/19.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "أنا الحقير (Despicable Me)",
+    "image": "movie-posters/20.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "جون ويك (John Wick)",
+    "image": "movie-posters/21.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "باربي (Barbie)",
+    "image": "movie-posters/22.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "السرعة والغضب (Fast & Furious)",
+    "image": "movie-posters/23.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "لا كاسا دي بابيل (Money Heist)",
+    "image": "movie-posters/24.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "لعبة الحبار (Squid Game)",
+    "image": "movie-posters/25.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "أشياء غريبة (Stranger Things)",
+    "image": "movie-posters/26.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الموتى السائرون (The Walking Dead)",
+    "image": "movie-posters/27.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "عائلة سمبسون (The Simpsons)",
+    "image": "movie-posters/28.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "قراصنة الكاريبي: لعنة اللؤلؤة السوداء (Pirates of the Caribbean: The Curse of the Black Pearl)",
+    "image": "movie-posters/29.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "المصفوفة (The Matrix)",
+    "image": "movie-posters/30.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ديدبول وولفرين (Deadpool & Wolverine)",
+    "image": "movie-posters/31.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "علاء الدين (Aladdin)",
+    "image": "movie-posters/32.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "فيلم سوبر ماريو بروس (The Super Mario Bros. Movie)",
+    "image": "movie-posters/33.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "المينيونز (Minions)",
+    "image": "movie-posters/34.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "النمر الأسود (Black Panther)",
+    "image": "movie-posters/35.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "طفيلي (Parasite)",
+    "image": "movie-posters/36.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ويبلاش (Whiplash)",
+    "image": "movie-posters/37.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "جزيرة شاتر (Shutter Island)",
+    "image": "movie-posters/38.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "سبعة (Se7en)",
+    "image": "movie-posters/39.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "نادي القتال (Fight Club)",
+    "image": "movie-posters/40.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الخيال الرخيص (Pulp Fiction)",
+    "image": "movie-posters/41.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "العراب (The Godfather)",
+    "image": "movie-posters/42.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الخلاص من شاوشانك (The Shawshank Redemption)",
+    "image": "movie-posters/43.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "فورست غامب (Forrest Gump)",
+    "image": "movie-posters/44.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "المصارع (Gladiator)",
+    "image": "movie-posters/45.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "كثيب (Dune)",
+    "image": "movie-posters/46.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "أوبنهايمر (Oppenheimer)",
+    "image": "movie-posters/47.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ديدبول (Deadpool)",
+    "image": "movie-posters/48.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ماد ماكس: طريق الغضب (Mad Max: Fury Road)",
+    "image": "movie-posters/49.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الفتاة المفقودة (Gone Girl)",
+    "image": "movie-posters/50.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الخدعة (The Prestige)",
+    "image": "movie-posters/51.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "كوكو (Coco)",
+    "image": "movie-posters/52.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "قلبًا وقالبًا (Inside Out)",
+    "image": "movie-posters/53.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "وول-إي (WALL-E)",
+    "image": "movie-posters/54.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "كونغ فو باندا (Kung Fu Panda)",
+    "image": "movie-posters/55.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "مباريات الجوع (The Hunger Games)",
+    "image": "movie-posters/56.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الشعوذة (The Conjuring)",
+    "image": "movie-posters/57.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "إت (It)",
+    "image": "movie-posters/58.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "مكان هادئ (A Quiet Place)",
+    "image": "movie-posters/59.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "اخرج (Get Out)",
+    "image": "movie-posters/60.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "أخرجوا السكاكين (Knives Out)",
+    "image": "movie-posters/61.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "لا لا لاند (La La Land)",
+    "image": "movie-posters/62.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "جانغو الحر (Django Unchained)",
+    "image": "movie-posters/63.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ذئب وول ستريت (The Wolf of Wall Street)",
+    "image": "movie-posters/64.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الوجه ذو الندبة (Scarface)",
+    "image": "movie-posters/65.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "بيكي بلايندرز (Peaky Blinders)",
+    "image": "movie-posters/66.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "تشيرنوبيل (Chernobyl)",
+    "image": "movie-posters/67.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "المرآة السوداء (Black Mirror)",
+    "image": "movie-posters/68.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "فوق (Up)",
+    "image": "movie-posters/69.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "لوغان (Logan)",
+    "image": "movie-posters/70.jpg"
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "أولدبوي (Oldboy)",
+    "image": "movie-posters/71.jpg",
+    "options": [
+      "احتراق (Burning)",
+      "أميلي (Amélie)",
+      "الخادمة (The Handmaiden)",
+      "أولدبوي (Oldboy)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ذكريات القتل (Memories of Murder)",
+    "image": "movie-posters/72.jpg",
+    "options": [
+      "احتراق (Burning)",
+      "الخادمة (The Handmaiden)",
+      "ذكريات القتل (Memories of Murder)",
+      "أبناء الرجال (Children of Men)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "احتراق (Burning)",
+    "image": "movie-posters/73.jpg",
+    "options": [
+      "أولدبوي (Oldboy)",
+      "احتراق (Burning)",
+      "ذكريات القتل (Memories of Murder)",
+      "الساحرة (The Witch)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "قرار الرحيل (Decision to Leave)",
+    "image": "movie-posters/74.jpg",
+    "options": [
+      "إنه يتبعك (It Follows)",
+      "قرار الرحيل (Decision to Leave)",
+      "الخادمة (The Handmaiden)",
+      "احتراق (Burning)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "انفصال (A Separation)",
+    "image": "movie-posters/75.jpg",
+    "options": [
+      "روما (Roma)",
+      "متاهة بان (Pan's Labyrinth)",
+      "حيوات سابقة (Past Lives)",
+      "انفصال (A Separation)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "كفرناحوم (Capernaum)",
+    "image": "movie-posters/76.jpg",
+    "options": [
+      "السر في عيونهم (The Secret in Their Eyes)",
+      "حيوات سابقة (Past Lives)",
+      "كفرناحوم (Capernaum)",
+      "الصيد (The Hunt)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "سارقو المتاجر (Shoplifters)",
+    "image": "movie-posters/77.jpg",
+    "options": [
+      "سارقو المتاجر (Shoplifters)",
+      "حب (Amour)",
+      "حيوات سابقة (Past Lives)",
+      "السر في عيونهم (The Secret in Their Eyes)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "قد سيارتي (Drive My Car)",
+    "image": "movie-posters/78.jpg",
+    "options": [
+      "حب (Amour)",
+      "الصيد (The Hunt)",
+      "قد سيارتي (Drive My Car)",
+      "روما (Roma)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "حيوات سابقة (Past Lives)",
+    "image": "movie-posters/79.jpg",
+    "options": [
+      "حب (Amour)",
+      "حرائق (Incendies)",
+      "صورة سيدة مشتعلة (Portrait of a Lady on Fire)",
+      "حيوات سابقة (Past Lives)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "حب (Amour)",
+    "image": "movie-posters/80.jpg",
+    "options": [
+      "حيوات سابقة (Past Lives)",
+      "السر في عيونهم (The Secret in Their Eyes)",
+      "أميلي (Amélie)",
+      "حب (Amour)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الصيد (The Hunt)",
+    "image": "movie-posters/81.jpg",
+    "options": [
+      "الصيد (The Hunt)",
+      "حب (Amour)",
+      "حرائق (Incendies)",
+      "حيوات سابقة (Past Lives)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "جولة أخرى (Another Round)",
+    "image": "movie-posters/82.jpg",
+    "options": [
+      "جولة أخرى (Another Round)",
+      "حيوات سابقة (Past Lives)",
+      "مدينة الله (City of God)",
+      "حب (Amour)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "السر في عيونهم (The Secret in Their Eyes)",
+    "image": "movie-posters/83.jpg",
+    "options": [
+      "روما (Roma)",
+      "السر في عيونهم (The Secret in Their Eyes)",
+      "أميلي (Amélie)",
+      "قد سيارتي (Drive My Car)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "مدينة الله (City of God)",
+    "image": "movie-posters/84.jpg",
+    "options": [
+      "قد سيارتي (Drive My Car)",
+      "جولة أخرى (Another Round)",
+      "مدينة الله (City of God)",
+      "السر في عيونهم (The Secret in Their Eyes)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "روما (Roma)",
+    "image": "movie-posters/85.jpg",
+    "options": [
+      "سارقو المتاجر (Shoplifters)",
+      "حيوات سابقة (Past Lives)",
+      "صورة سيدة مشتعلة (Portrait of a Lady on Fire)",
+      "روما (Roma)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "متاهة بان (Pan's Labyrinth)",
+    "image": "movie-posters/86.jpg",
+    "options": [
+      "ميدسومار (Midsommar)",
+      "خيط وهمي (Phantom Thread)",
+      "متاهة بان (Pan's Labyrinth)",
+      "روما (Roma)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الساحرة (The Witch)",
+    "image": "movie-posters/87.jpg",
+    "options": [
+      "الكركند (The Lobster)",
+      "وراثي (Hereditary)",
+      "السر في عيونهم (The Secret in Their Eyes)",
+      "الساحرة (The Witch)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ميدسومار (Midsommar)",
+    "image": "movie-posters/88.jpg",
+    "options": [
+      "حب (Amour)",
+      "إكس ماكينا (Ex Machina)",
+      "المعلم (The Master)",
+      "ميدسومار (Midsommar)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "إنه يتبعك (It Follows)",
+    "image": "movie-posters/89.jpg",
+    "options": [
+      "إنه يتبعك (It Follows)",
+      "متاهة بان (Pan's Labyrinth)",
+      "نادني باسمك (Call Me by Your Name)",
+      "احتراق (Burning)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "وراثي (Hereditary)",
+    "image": "movie-posters/90.jpg",
+    "options": [
+      "كفرناحوم (Capernaum)",
+      "المعلم (The Master)",
+      "الصيد (The Hunt)",
+      "وراثي (Hereditary)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "إكس ماكينا (Ex Machina)",
+    "image": "movie-posters/91.jpg",
+    "options": [
+      "كفرناحوم (Capernaum)",
+      "إكس ماكينا (Ex Machina)",
+      "الوصول (Arrival)",
+      "ميدسومار (Midsommar)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الإبادة (Annihilation)",
+    "image": "movie-posters/92.jpg",
+    "options": [
+      "الإبادة (Annihilation)",
+      "وراثي (Hereditary)",
+      "الوصول (Arrival)",
+      "المعلم (The Master)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "أبناء الرجال (Children of Men)",
+    "image": "movie-posters/93.jpg",
+    "options": [
+      "أبناء الرجال (Children of Men)",
+      "الملاحق (Stalker)",
+      "حرائق (Incendies)",
+      "الوصول (Arrival)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "تحت الجلد (Under the Skin)",
+    "image": "movie-posters/94.jpg",
+    "options": [
+      "سيكون هناك دم (There Will Be Blood)",
+      "أبناء الرجال (Children of Men)",
+      "تحت الجلد (Under the Skin)",
+      "متاهة بان (Pan's Labyrinth)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "سيكون هناك دم (There Will Be Blood)",
+    "image": "movie-posters/95.jpg",
+    "options": [
+      "سيكون هناك دم (There Will Be Blood)",
+      "نادني باسمك (Call Me by Your Name)",
+      "المعلم (The Master)",
+      "احتراق (Burning)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "خيط وهمي (Phantom Thread)",
+    "image": "movie-posters/96.jpg",
+    "options": [
+      "المعلم (The Master)",
+      "أولدبوي (Oldboy)",
+      "خيط وهمي (Phantom Thread)",
+      "يي يي (Yi Yi)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "ضوء القمر (Moonlight)",
+    "image": "movie-posters/97.jpg",
+    "options": [
+      "خيط وهمي (Phantom Thread)",
+      "سيكون هناك دم (There Will Be Blood)",
+      "ضوء القمر (Moonlight)",
+      "في مزاج للحب (In the Mood for Love)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "نادني باسمك (Call Me by Your Name)",
+    "image": "movie-posters/98.jpg",
+    "options": [
+      "أبناء الرجال (Children of Men)",
+      "ضوء القمر (Moonlight)",
+      "قبل الشروق (Before Sunrise)",
+      "نادني باسمك (Call Me by Your Name)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "قبل الشروق (Before Sunrise)",
+    "image": "movie-posters/99.jpg",
+    "options": [
+      "حب (Amour)",
+      "ضوء القمر (Moonlight)",
+      "قبل الشروق (Before Sunrise)",
+      "روما (Roma)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "تشونغكينغ إكسبريس (Chungking Express)",
+    "image": "movie-posters/100.jpg",
+    "options": [
+      "في مزاج للحب (In the Mood for Love)",
+      "الملاحق (Stalker)",
+      "انفصال (A Separation)",
+      "تشونغكينغ إكسبريس (Chungking Express)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "في مزاج للحب (In the Mood for Love)",
+    "image": "movie-posters/101.jpg",
+    "options": [
+      "في مزاج للحب (In the Mood for Love)",
+      "سيكون هناك دم (There Will Be Blood)",
+      "مدينة الله (City of God)",
+      "يي يي (Yi Yi)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "يي يي (Yi Yi)",
+    "image": "movie-posters/102.jpg",
+    "options": [
+      "قبل الشروق (Before Sunrise)",
+      "المعلم (The Master)",
+      "سيكون هناك دم (There Will Be Blood)",
+      "يي يي (Yi Yi)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الملاحق (Stalker)",
+    "image": "movie-posters/103.jpg",
+    "options": [
+      "الملاحق (Stalker)",
+      "حب (Amour)",
+      "احتراق (Burning)",
+      "خيط وهمي (Phantom Thread)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "الخادمة (The Handmaiden)",
+    "image": "movie-posters/104.jpg",
+    "options": [
+      "أميلي (Amélie)",
+      "إكس ماكينا (Ex Machina)",
+      "قرار الرحيل (Decision to Leave)",
+      "الخادمة (The Handmaiden)"
+    ]
+  },
+  {
+    "category": "movie-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا العمل؟",
+    "answer": "حرائق (Incendies)",
+    "image": "movie-posters/105.jpg",
+    "options": [
+      "سارقو المتاجر (Shoplifters)",
+      "حرائق (Incendies)",
+      "مدينة الله (City of God)",
+      "أميلي (Amélie)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "هجوم العمالقة (Attack on Titan)",
+    "image": "anime-posters/1.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "مذكرة الموت (Death Note)",
+    "image": "anime-posters/2.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ون بيس (One Piece)",
+    "image": "anime-posters/3.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ناروتو (Naruto)",
+    "image": "anime-posters/4.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "قاتل الشياطين (Demon Slayer: Kimetsu no Yaiba)",
+    "image": "anime-posters/5.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "جوجوتسو كايسن (Jujutsu Kaisen)",
+    "image": "anime-posters/6.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أكاديمية بطلي (My Hero Academia)",
+    "image": "anime-posters/7.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "القناص (Hunter × Hunter)",
+    "image": "anime-posters/8.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "الخيميائي المعدني الكامل: الأخوّة (Fullmetal Alchemist: Brotherhood)",
+    "image": "anime-posters/9.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "دراغون بول زد (Dragon Ball Z)",
+    "image": "anime-posters/10.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بوكيمون (Pokémon)",
+    "image": "anime-posters/11.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "المحقق كونان (Detective Conan)",
+    "image": "anime-posters/12.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بليتش (Bleach)",
+    "image": "anime-posters/13.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "فيري تيل (Fairy Tail)",
+    "image": "anime-posters/14.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ون بانش مان (One Punch Man)",
+    "image": "anime-posters/15.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "هايكيو (Haikyu!!)",
+    "image": "anime-posters/16.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "غول طوكيو (Tokyo Ghoul)",
+    "image": "anime-posters/17.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "سورد آرت أونلاين (Sword Art Online)",
+    "image": "anime-posters/18.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "عائلة الجاسوس (Spy × Family)",
+    "image": "anime-posters/19.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "البرسيم الأسود (Black Clover)",
+    "image": "anime-posters/20.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "يوغي يو (Yu-Gi-Oh!)",
+    "image": "anime-posters/21.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أبطال الديجيتال (Digimon Adventure)",
+    "image": "anime-posters/22.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "الكابتن ماجد (Captain Tsubasa)",
+    "image": "anime-posters/23.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "سلام دانك (Slam Dunk)",
+    "image": "anime-posters/24.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "المخطوفة (Spirited Away)",
+    "image": "anime-posters/25.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "اسمك (Your Name)",
+    "image": "anime-posters/26.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "قلعة هاول المتحركة (Howl's Moving Castle)",
+    "image": "anime-posters/27.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "جاري توتورو (My Neighbor Totoro)",
+    "image": "anime-posters/28.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "فصل الاغتيال (Assassination Classroom)",
+    "image": "anime-posters/29.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "الخطايا السبع المميتة (The Seven Deadly Sins)",
+    "image": "anime-posters/30.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "دورايمون (Doraemon)",
+    "image": "anime-posters/31.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "منتقمو طوكيو (Tokyo Revengers)",
+    "image": "anime-posters/32.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بوروتو (Boruto: Naruto Next Generations)",
+    "image": "anime-posters/33.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "كود غياس (Code Geass: Lelouch of the Rebellion)",
+    "image": "anime-posters/34.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بوابة شتاينز (Steins;Gate)",
+    "image": "anime-posters/35.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "رجل المنشار (Chainsaw Man)",
+    "image": "anime-posters/36.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "سولو ليفلينغ (Solo Leveling)",
+    "image": "anime-posters/37.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "فريرن: ما بعد نهاية الرحلة (Frieren: Beyond Journey's End)",
+    "image": "anime-posters/38.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "كاوبوي بيبوب (Cowboy Bebop)",
+    "image": "anime-posters/39.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "إيفانغيليون (Neon Genesis Evangelion)",
+    "image": "anime-posters/40.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "مغامرة جوجو العجيبة (JoJo's Bizarre Adventure)",
+    "image": "anime-posters/41.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "غينتاما (Gintama)",
+    "image": "anime-posters/42.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "موب سايكو 100 (Mob Psycho 100)",
+    "image": "anime-posters/43.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ملحمة فينلاند (Vinland Saga)",
+    "image": "anime-posters/44.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بيرسيرك (Berserk)",
+    "image": "anime-posters/45.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ري زيرو (Re:Zero − Starting Life in Another World)",
+    "image": "anime-posters/46.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "فايوليت إيفرغاردن (Violet Evergarden)",
+    "image": "anime-posters/47.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "نوراغامي (Noragami)",
+    "image": "anime-posters/48.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "الممحاة (Erased)",
+    "image": "anime-posters/49.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "نيفرلاند الموعودة (The Promised Neverland)",
+    "image": "anime-posters/50.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "طفيلي: المبدأ (Parasyte: The Maxim)",
+    "image": "anime-posters/51.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "تورادورا (Toradora!)",
+    "image": "anime-posters/52.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "كذبتك في أبريل (Your Lie in April)",
+    "image": "anime-posters/53.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أنوهانا (Anohana: The Flower We Saw That Day)",
+    "image": "anime-posters/54.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "سايكو باس (Psycho-Pass)",
+    "image": "anime-posters/55.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "فيت زيرو (Fate/Zero)",
+    "image": "anime-posters/56.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "لا لعبة لا حياة (No Game No Life)",
+    "image": "anime-posters/57.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أوفرلورد (Overlord)",
+    "image": "anime-posters/58.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "تجسدت كسلايم (That Time I Got Reincarnated as a Slime)",
+    "image": "anime-posters/59.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "فصل النخبة (Classroom of the Elite)",
+    "image": "anime-posters/60.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بلو لوك (Blue Lock)",
+    "image": "anime-posters/61.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "دكتور ستون (Dr. Stone)",
+    "image": "anime-posters/62.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "صوت صامت (A Silent Voice)",
+    "image": "anime-posters/63.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "الأميرة مونونوكي (Princess Mononoke)",
+    "image": "anime-posters/64.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "موكب الموت (Death Parade)",
+    "image": "anime-posters/65.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "كاغويا: الحب حرب (Kaguya-sama: Love Is War)",
+    "image": "anime-posters/66.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "كونوسوبا (KonoSuba)",
+    "image": "anime-posters/67.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "صنع في الهاوية (Made in Abyss)",
+    "image": "anime-posters/68.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "داندادان (Dandadan)",
+    "image": "anime-posters/69.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "كايجو رقم 8 (Kaiju No. 8)",
+    "image": "anime-posters/70.jpg"
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "الوحش (Monster)",
+    "image": "anime-posters/71.jpg",
+    "options": [
+      "وكيل البارانويا (Paranoia Agent)",
+      "أرض الجواهر (Land of the Lustrous)",
+      "الوحش (Monster)",
+      "فيفي (Vivy: Fluorite Eye's Song)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "تجارب لاين التسلسلية (Serial Experiments Lain)",
+    "image": "anime-posters/72.jpg",
+    "options": [
+      "تجارب لاين التسلسلية (Serial Experiments Lain)",
+      "بابريكا (Paprika)",
+      "الملعقة الفضية (Silver Spoon)",
+      "بوغي بوب (Boogiepop Phantom)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "تيكنولايز (Texhnolyze)",
+    "image": "anime-posters/73.jpg",
+    "options": [
+      "بوغي بوب (Boogiepop Phantom)",
+      "تجارب لاين التسلسلية (Serial Experiments Lain)",
+      "وكيل البارانويا (Paranoia Agent)",
+      "تيكنولايز (Texhnolyze)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "الأزرق الكامل (Perfect Blue)",
+    "image": "anime-posters/74.jpg",
+    "options": [
+      "أرض الجواهر (Land of the Lustrous)",
+      "الأزرق الكامل (Perfect Blue)",
+      "رحلة كينو (Kino's Journey)",
+      "سوني بوي (Sonny Boy)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بابريكا (Paprika)",
+    "image": "anime-posters/75.jpg",
+    "options": [
+      "الوحش (Monster)",
+      "كايبا (Kaiba)",
+      "بابريكا (Paprika)",
+      "موشيشي (Mushishi)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "وكيل البارانويا (Paranoia Agent)",
+    "image": "anime-posters/76.jpg",
+    "options": [
+      "وهم سماوي (Heavenly Delusion)",
+      "وكيل البارانويا (Paranoia Agent)",
+      "تجارب لاين التسلسلية (Serial Experiments Lain)",
+      "بابريكا (Paprika)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أكيرا (Akira)",
+    "image": "anime-posters/77.jpg",
+    "options": [
+      "لعبة العقل (Mind Game)",
+      "جين روه (Jin-Roh: The Wolf Brigade)",
+      "أكيرا (Akira)",
+      "الوحش (Monster)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "شبح في القوقعة (Ghost in the Shell)",
+    "image": "anime-posters/78.jpg",
+    "options": [
+      "ممثلة الألفية (Millennium Actress)",
+      "مادوكا ماجيكا (Puella Magi Madoka Magica)",
+      "باراكامون (Barakamon)",
+      "شبح في القوقعة (Ghost in the Shell)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بيضة الملاك (Angel's Egg)",
+    "image": "anime-posters/79.jpg",
+    "options": [
+      "هايباني رينمي (Haibane Renmei)",
+      "عرّابو طوكيو (Tokyo Godfathers)",
+      "بيضة الملاك (Angel's Egg)",
+      "ممثلة الألفية (Millennium Actress)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ممثلة الألفية (Millennium Actress)",
+    "image": "anime-posters/80.jpg",
+    "options": [
+      "ممثلة الألفية (Millennium Actress)",
+      "شبح في القوقعة (Ghost in the Shell)",
+      "بوغي بوب (Boogiepop Phantom)",
+      "مارس يأتي كأسد (March Comes In Like a Lion)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "عرّابو طوكيو (Tokyo Godfathers)",
+    "image": "anime-posters/81.jpg",
+    "options": [
+      "ممثلة الألفية (Millennium Actress)",
+      "جولة الفتيات الأخيرة (Girls' Last Tour)",
+      "شبح في القوقعة (Ghost in the Shell)",
+      "عرّابو طوكيو (Tokyo Godfathers)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "جين روه (Jin-Roh: The Wolf Brigade)",
+    "image": "anime-posters/82.jpg",
+    "options": [
+      "عرّابو طوكيو (Tokyo Godfathers)",
+      "الأزرق الكامل (Perfect Blue)",
+      "وكيل البارانويا (Paranoia Agent)",
+      "جين روه (Jin-Roh: The Wolf Brigade)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بينغ بونغ (Ping Pong the Animation)",
+    "image": "anime-posters/83.jpg",
+    "options": [
+      "وكيل البارانويا (Paranoia Agent)",
+      "أوتينا الفتاة الثورية (Revolutionary Girl Utena)",
+      "ماوارو بينغويندرام (Mawaru Penguindrum)",
+      "بينغ بونغ (Ping Pong the Animation)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "مجرة التاتامي (The Tatami Galaxy)",
+    "image": "anime-posters/84.jpg",
+    "options": [
+      "تشيهايافورو (Chihayafuru)",
+      "أوتينا الفتاة الثورية (Revolutionary Girl Utena)",
+      "ماوارو بينغويندرام (Mawaru Penguindrum)",
+      "مجرة التاتامي (The Tatami Galaxy)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "كايبا (Kaiba)",
+    "image": "anime-posters/85.jpg",
+    "options": [
+      "ممثلة الألفية (Millennium Actress)",
+      "كايبا (Kaiba)",
+      "جولة الفتيات الأخيرة (Girls' Last Tour)",
+      "موشيشي (Mushishi)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ماوارو بينغويندرام (Mawaru Penguindrum)",
+    "image": "anime-posters/86.jpg",
+    "options": [
+      "ماوارو بينغويندرام (Mawaru Penguindrum)",
+      "هايباني رينمي (Haibane Renmei)",
+      "موشيشي (Mushishi)",
+      "بوغي بوب (Boogiepop Phantom)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أوتينا الفتاة الثورية (Revolutionary Girl Utena)",
+    "image": "anime-posters/87.jpg",
+    "options": [
+      "الأزرق الكامل (Perfect Blue)",
+      "مجرة التاتامي (The Tatami Galaxy)",
+      "أوتينا الفتاة الثورية (Revolutionary Girl Utena)",
+      "مكان أبعد من الكون (A Place Further Than the Universe)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "هايباني رينمي (Haibane Renmei)",
+    "image": "anime-posters/88.jpg",
+    "options": [
+      "تاكسي غريب (Odd Taxi)",
+      "بينغ بونغ (Ping Pong the Animation)",
+      "كايبا (Kaiba)",
+      "هايباني رينمي (Haibane Renmei)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "موشيشي (Mushishi)",
+    "image": "anime-posters/89.jpg",
+    "options": [
+      "موشيشي (Mushishi)",
+      "رحلة كينو (Kino's Journey)",
+      "الوحش (Monster)",
+      "تجارب لاين التسلسلية (Serial Experiments Lain)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "مارس يأتي كأسد (March Comes In Like a Lion)",
+    "image": "anime-posters/90.jpg",
+    "options": [
+      "مكان أبعد من الكون (A Place Further Than the Universe)",
+      "باراكامون (Barakamon)",
+      "أنوهانا (Anohana: The Flower We Saw That Day)",
+      "مارس يأتي كأسد (March Comes In Like a Lion)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "راكوغو شوا (Showa Genroku Rakugo Shinju)",
+    "image": "anime-posters/91.jpg",
+    "options": [
+      "فايوليت إيفرغاردن (Violet Evergarden)",
+      "إيقاعات الملائكة (Angel Beats!)",
+      "راكوغو شوا (Showa Genroku Rakugo Shinju)",
+      "باراكامون (Barakamon)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "مكان أبعد من الكون (A Place Further Than the Universe)",
+    "image": "anime-posters/92.jpg",
+    "options": [
+      "سوني بوي (Sonny Boy)",
+      "جولة الفتيات الأخيرة (Girls' Last Tour)",
+      "مكان أبعد من الكون (A Place Further Than the Universe)",
+      "أرض الجواهر (Land of the Lustrous)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "جولة الفتيات الأخيرة (Girls' Last Tour)",
+    "image": "anime-posters/93.jpg",
+    "options": [
+      "باراكامون (Barakamon)",
+      "جولة الفتيات الأخيرة (Girls' Last Tour)",
+      "أنوهانا (Anohana: The Flower We Saw That Day)",
+      "الملعقة الفضية (Silver Spoon)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أرض الجواهر (Land of the Lustrous)",
+    "image": "anime-posters/94.jpg",
+    "options": [
+      "أرض الجواهر (Land of the Lustrous)",
+      "وهم سماوي (Heavenly Delusion)",
+      "مارس يأتي كأسد (March Comes In Like a Lion)",
+      "مكان أبعد من الكون (A Place Further Than the Universe)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "تاكسي غريب (Odd Taxi)",
+    "image": "anime-posters/95.jpg",
+    "options": [
+      "تاكسي غريب (Odd Taxi)",
+      "باراكامون (Barakamon)",
+      "كذبتك في أبريل (Your Lie in April)",
+      "فصل النخبة (Classroom of the Elite)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "سوني بوي (Sonny Boy)",
+    "image": "anime-posters/96.jpg",
+    "options": [
+      "فايوليت إيفرغاردن (Violet Evergarden)",
+      "سوني بوي (Sonny Boy)",
+      "باراكامون (Barakamon)",
+      "كذبتك في أبريل (Your Lie in April)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "وهم سماوي (Heavenly Delusion)",
+    "image": "anime-posters/97.jpg",
+    "options": [
+      "وهم سماوي (Heavenly Delusion)",
+      "الملعقة الفضية (Silver Spoon)",
+      "كذبتك في أبريل (Your Lie in April)",
+      "مكان أبعد من الكون (A Place Further Than the Universe)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "بلوتو (Pluto)",
+    "image": "anime-posters/98.jpg",
+    "options": [
+      "بلوتو (Pluto)",
+      "باراكامون (Barakamon)",
+      "مادوكا ماجيكا (Puella Magi Madoka Magica)",
+      "تيكنولايز (Texhnolyze)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "فيفي (Vivy: Fluorite Eye's Song)",
+    "image": "anime-posters/99.jpg",
+    "options": [
+      "فيفي (Vivy: Fluorite Eye's Song)",
+      "مادوكا ماجيكا (Puella Magi Madoka Magica)",
+      "بلوتو (Pluto)",
+      "أهلًا بك في إن إتش كي (Welcome to the N.H.K.)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "مادوكا ماجيكا (Puella Magi Madoka Magica)",
+    "image": "anime-posters/100.jpg",
+    "options": [
+      "فيفي (Vivy: Fluorite Eye's Song)",
+      "تشيهايافورو (Chihayafuru)",
+      "ريد لاين (Redline)",
+      "مادوكا ماجيكا (Puella Magi Madoka Magica)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "أهلًا بك في إن إتش كي (Welcome to the N.H.K.)",
+    "image": "anime-posters/101.jpg",
+    "options": [
+      "باكيمونوغاتاري (Bakemonogatari)",
+      "ريد لاين (Redline)",
+      "بلوتو (Pluto)",
+      "أهلًا بك في إن إتش كي (Welcome to the N.H.K.)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "تشيهايافورو (Chihayafuru)",
+    "image": "anime-posters/102.jpg",
+    "options": [
+      "ريد لاين (Redline)",
+      "وكيل البارانويا (Paranoia Agent)",
+      "هيوكا (Hyouka)",
+      "تشيهايافورو (Chihayafuru)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "هيوكا (Hyouka)",
+    "image": "anime-posters/103.jpg",
+    "options": [
+      "ماوارو بينغويندرام (Mawaru Penguindrum)",
+      "بيضة الملاك (Angel's Egg)",
+      "تجارب لاين التسلسلية (Serial Experiments Lain)",
+      "هيوكا (Hyouka)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "باكيمونوغاتاري (Bakemonogatari)",
+    "image": "anime-posters/104.jpg",
+    "options": [
+      "أهلًا بك في إن إتش كي (Welcome to the N.H.K.)",
+      "ماوارو بينغويندرام (Mawaru Penguindrum)",
+      "باكيمونوغاتاري (Bakemonogatari)",
+      "أوتينا الفتاة الثورية (Revolutionary Girl Utena)"
+    ]
+  },
+  {
+    "category": "anime-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذا الأنمي؟",
+    "answer": "ريد لاين (Redline)",
+    "image": "anime-posters/105.jpg",
+    "options": [
+      "هيوكا (Hyouka)",
+      "86 (86: Eighty Six)",
+      "ريد لاين (Redline)",
+      "مادوكا ماجيكا (Puella Magi Madoka Magica)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ماينكرافت (Minecraft)",
+    "image": "game-posters/1.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "غراند ثفت أوتو 5 (Grand Theft Auto V)",
+    "image": "game-posters/2.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "إي إيه سبورتس إف سي 24 (EA Sports FC 24)",
+    "image": "game-posters/3.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "كول أوف ديوتي: وارزون (Call of Duty: Warzone)",
+    "image": "game-posters/4.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ببجي (PUBG: Battlegrounds)",
+    "image": "game-posters/5.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أبيكس ليجندز (Apex Legends)",
+    "image": "game-posters/6.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فالورانت (Valorant)",
+    "image": "game-posters/7.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "كاونتر سترايك 2 (Counter-Strike 2)",
+    "image": "game-posters/8.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "روكيت ليغ (Rocket League)",
+    "image": "game-posters/9.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أمونغ أس (Among Us)",
+    "image": "game-posters/10.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فول غايز (Fall Guys)",
+    "image": "game-posters/11.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أوفرواتش 2 (Overwatch 2)",
+    "image": "game-posters/12.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ماريو كارت 8 ديلوكس (Mario Kart 8 Deluxe)",
+    "image": "game-posters/13.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "زيلدا: نفس البرية (The Legend of Zelda: Breath of the Wild)",
+    "image": "game-posters/14.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "إله الحرب (God of War)",
+    "image": "game-posters/15.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "سبايدر مان (Marvel's Spider-Man Remastered)",
+    "image": "game-posters/16.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "آخرنا: الجزء الأول (The Last of Us Part I)",
+    "image": "game-posters/17.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ريد ديد ريدمبشن 2 (Red Dead Redemption 2)",
+    "image": "game-posters/18.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "إلدن رينغ (Elden Ring)",
+    "image": "game-posters/19.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "سايبربانك 2077 (Cyberpunk 2077)",
+    "image": "game-posters/20.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ذا ويتشر 3 (The Witcher 3: Wild Hunt)",
+    "image": "game-posters/21.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "سكايرم (The Elder Scrolls V: Skyrim)",
+    "image": "game-posters/22.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "تيراريا (Terraria)",
+    "image": "game-posters/23.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "رينبو سيكس سيج (Tom Clancy's Rainbow Six Siege)",
+    "image": "game-posters/24.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "رست (Rust)",
+    "image": "game-posters/25.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ريزيدنت إيفل 4 (Resident Evil 4)",
+    "image": "game-posters/26.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "تيكن 8 (Tekken 8)",
+    "image": "game-posters/27.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فورزا هورايزن 5 (Forza Horizon 5)",
+    "image": "game-posters/28.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "مورتال كومبات 11 (Mortal Kombat 11)",
+    "image": "game-posters/29.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أساسنز كريد أوديسي (Assassin's Creed Odyssey)",
+    "image": "game-posters/30.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "دوتا 2 (Dota 2)",
+    "image": "game-posters/31.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "جيومتري داش (Geometry Dash)",
+    "image": "game-posters/32.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "آرك: سيرفايفل إيفولفد (ARK: Survival Evolved)",
+    "image": "game-posters/33.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "داي زد (DayZ)",
+    "image": "game-posters/34.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "يورو ترك سيميوليتور 2 (Euro Truck Simulator 2)",
+    "image": "game-posters/35.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "بوابة بالدور 3 (Baldur's Gate 3)",
+    "image": "game-posters/36.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "إرث هوغوورتس (Hogwarts Legacy)",
+    "image": "game-posters/37.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "وادي ستارديو (Stardew Valley)",
+    "image": "game-posters/38.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "الفارس الأجوف (Hollow Knight)",
+    "image": "game-posters/39.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "هاديس (Hades)",
+    "image": "game-posters/40.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "كبهيد (Cuphead)",
+    "image": "game-posters/41.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ديد باي دايلايت (Dead by Daylight)",
+    "image": "game-posters/42.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ديستني 2 (Destiny 2)",
+    "image": "game-posters/43.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "وارفريم (Warframe)",
+    "image": "game-posters/44.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "تيم فورتريس 2 (Team Fortress 2)",
+    "image": "game-posters/45.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "بورتال 2 (Portal 2)",
+    "image": "game-posters/46.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ليفت فور ديد 2 (Left 4 Dead 2)",
+    "image": "game-posters/47.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فازموفوبيا (Phasmophobia)",
+    "image": "game-posters/48.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "الشركة القاتلة (Lethal Company)",
+    "image": "game-posters/49.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "بالوورلد (Palworld)",
+    "image": "game-posters/50.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "هيل دايفرز 2 (Helldivers 2)",
+    "image": "game-posters/51.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "الأسطورة السوداء: ووكونغ (Black Myth: Wukong)",
+    "image": "game-posters/52.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "سيكيرو (Sekiro: Shadows Die Twice)",
+    "image": "game-posters/53.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "دارك سولز 3 (Dark Souls III)",
+    "image": "game-posters/54.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "بلودبورن (Bloodborne)",
+    "image": "game-posters/55.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "شبح تسوشيما (Ghost of Tsushima)",
+    "image": "game-posters/56.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "هورايزن زيرو داون (Horizon Zero Dawn)",
+    "image": "game-posters/57.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "تايتانفول 2 (Titanfall 2)",
+    "image": "game-posters/58.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "دوم الأبدية (Doom Eternal)",
+    "image": "game-posters/59.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "داينغ لايت (Dying Light)",
+    "image": "game-posters/60.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "صبناوتيكا (Subnautica)",
+    "image": "game-posters/61.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "نو مانز سكاي (No Man's Sky)",
+    "image": "game-posters/62.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "مونستر هانتر: وورلد (Monster Hunter: World)",
+    "image": "game-posters/63.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "بيرسونا 5 رويال (Persona 5 Royal)",
+    "image": "game-posters/64.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فاينل فانتسي 7 ريميك (Final Fantasy VII Remake)",
+    "image": "game-posters/65.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "نير: أوتوماتا (NieR: Automata)",
+    "image": "game-posters/66.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ديث ستراندنغ (Death Stranding)",
+    "image": "game-posters/67.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ذا سيمز 4 (The Sims 4)",
+    "image": "game-posters/68.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "كونترول (Control)",
+    "image": "game-posters/69.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فول أوت 4 (Fallout 4)",
+    "image": "game-posters/70.jpg"
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أوتر وايلدز (Outer Wilds)",
+    "image": "game-posters/71.jpg",
+    "options": [
+      "فرقة القسوة (Cruelty Squad)",
+      "فيكتوريا 3 (Victoria 3)",
+      "أوتر وايلدز (Outer Wilds)",
+      "طريق كنتاكي صفر (Kentucky Route Zero)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "عودة أوبرا دين (Return of the Obra Dinn)",
+    "image": "game-posters/72.jpg",
+    "options": [
+      "عودة أوبرا دين (Return of the Obra Dinn)",
+      "الأكسجين غير مشمول (Oxygen Not Included)",
+      "سيغناليس (Signalis)",
+      "تونيك (Tunic)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أوراقك، من فضلك (Papers, Please)",
+    "image": "game-posters/73.jpg",
+    "options": [
+      "أوموري (Omori)",
+      "ليزا المؤلمة (Lisa: The Painful)",
+      "أوراقك، من فضلك (Papers, Please)",
+      "سيغناليس (Signalis)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ديسكو إليسيوم (Disco Elysium)",
+    "image": "game-posters/74.jpg",
+    "options": [
+      "أوروبا يونيفرساليس 4 (Europa Universalis IV)",
+      "ليزا المؤلمة (Lisa: The Painful)",
+      "ديسكو إليسيوم (Disco Elysium)",
+      "أصداء مقيدة (Chained Echoes)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "طريق كنتاكي صفر (Kentucky Route Zero)",
+    "image": "game-posters/75.jpg",
+    "options": [
+      "طريق كنتاكي صفر (Kentucky Route Zero)",
+      "رحلة (Journey)",
+      "ديسكو إليسيوم (Disco Elysium)",
+      "أوكتوباث ترافلر (Octopath Traveler)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "باثولوجيك 2 (Pathologic 2)",
+    "image": "game-posters/76.jpg",
+    "options": [
+      "برنامج كيربال الفضائي (Kerbal Space Program)",
+      "أوتر وايلدز (Outer Wilds)",
+      "باثولوجيك 2 (Pathologic 2)",
+      "سيغناليس (Signalis)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أوموري (Omori)",
+    "image": "game-posters/77.jpg",
+    "options": [
+      "كاتانا زيرو (Katana Zero)",
+      "أوموري (Omori)",
+      "سيليست (Celeste)",
+      "ديسكو إليسيوم (Disco Elysium)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "سيغناليس (Signalis)",
+    "image": "game-posters/78.jpg",
+    "options": [
+      "باثولوجيك 2 (Pathologic 2)",
+      "أوراقك، من فضلك (Papers, Please)",
+      "أوموري (Omori)",
+      "سيغناليس (Signalis)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "سيليست (Celeste)",
+    "image": "game-posters/79.jpg",
+    "options": [
+      "أوراقك، من فضلك (Papers, Please)",
+      "سيليست (Celeste)",
+      "موف لوف ألترنتيف (Muv-Luv Alternative)",
+      "فرقة القسوة (Cruelty Squad)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فرقة القسوة (Cruelty Squad)",
+    "image": "game-posters/80.jpg",
+    "options": [
+      "سيليست (Celeste)",
+      "فرقة القسوة (Cruelty Squad)",
+      "هايبر لايت دريفتر (Hyper Light Drifter)",
+      "تونيك (Tunic)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "دسك (Dusk)",
+    "image": "game-posters/81.jpg",
+    "options": [
+      "دسك (Dusk)",
+      "كاتانا زيرو (Katana Zero)",
+      "نيون وايت (Neon White)",
+      "أوكتوباث ترافلر (Octopath Traveler)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "نيون وايت (Neon White)",
+    "image": "game-posters/82.jpg",
+    "options": [
+      "في الداخل (Inside)",
+      "ليزا المؤلمة (Lisa: The Painful)",
+      "نيون وايت (Neon White)",
+      "13 حارسًا (13 Sentinels: Aegis Rim)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "برج البيتزا (Pizza Tower)",
+    "image": "game-posters/83.jpg",
+    "options": [
+      "الخوف والجوع (Fear & Hunger)",
+      "أوموري (Omori)",
+      "برج البيتزا (Pizza Tower)",
+      "أوكتوباث ترافلر (Octopath Traveler)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "تونيك (Tunic)",
+    "image": "game-posters/84.jpg",
+    "options": [
+      "تونيك (Tunic)",
+      "الخوف والجوع (Fear & Hunger)",
+      "دسك (Dusk)",
+      "كاتانا زيرو (Katana Zero)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "هايبر لايت دريفتر (Hyper Light Drifter)",
+    "image": "game-posters/85.jpg",
+    "options": [
+      "قبعة في الوقت (A Hat in Time)",
+      "هايبر لايت دريفتر (Hyper Light Drifter)",
+      "الخوف والجوع (Fear & Hunger)",
+      "13 حارسًا (13 Sentinels: Aegis Rim)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "قلعة الأقزام (Dwarf Fortress)",
+    "image": "game-posters/86.jpg",
+    "options": [
+      "عودة أوبرا دين (Return of the Obra Dinn)",
+      "قلعة الأقزام (Dwarf Fortress)",
+      "غسول الفم (Mouthwashing)",
+      "بئر الحيوان (Animal Well)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "كنشي (Kenshi)",
+    "image": "game-posters/87.jpg",
+    "options": [
+      "سيغناليس (Signalis)",
+      "كنشي (Kenshi)",
+      "عودة أوبرا دين (Return of the Obra Dinn)",
+      "أوروبا يونيفرساليس 4 (Europa Universalis IV)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أوروبا يونيفرساليس 4 (Europa Universalis IV)",
+    "image": "game-posters/88.jpg",
+    "options": [
+      "عصر الإمبراطوريات 2 (Age of Empires II: Definitive Edition)",
+      "أوروبا يونيفرساليس 4 (Europa Universalis IV)",
+      "كنشي (Kenshi)",
+      "طريق كنتاكي صفر (Kentucky Route Zero)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "فيكتوريا 3 (Victoria 3)",
+    "image": "game-posters/89.jpg",
+    "options": [
+      "فيكتوريا 3 (Victoria 3)",
+      "في الداخل (Inside)",
+      "عصر الإمبراطوريات 2 (Age of Empires II: Definitive Edition)",
+      "أوتر وايلدز (Outer Wilds)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "برنامج كيربال الفضائي (Kerbal Space Program)",
+    "image": "game-posters/90.jpg",
+    "options": [
+      "أوروبا يونيفرساليس 4 (Europa Universalis IV)",
+      "برنامج كيربال الفضائي (Kerbal Space Program)",
+      "تونيك (Tunic)",
+      "فيكتوريا 3 (Victoria 3)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "الأكسجين غير مشمول (Oxygen Not Included)",
+    "image": "game-posters/91.jpg",
+    "options": [
+      "برنامج كيربال الفضائي (Kerbal Space Program)",
+      "غسول الفم (Mouthwashing)",
+      "كنشي (Kenshi)",
+      "الأكسجين غير مشمول (Oxygen Not Included)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ملفات سومنيوم (AI: The Somnium Files)",
+    "image": "game-posters/92.jpg",
+    "options": [
+      "أومينيكو (Umineko When They Cry)",
+      "13 حارسًا (13 Sentinels: Aegis Rim)",
+      "نحو الشرق (Eastward)",
+      "ملفات سومنيوم (AI: The Somnium Files)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أومينيكو (Umineko When They Cry)",
+    "image": "game-posters/93.jpg",
+    "options": [
+      "ملفات سومنيوم (AI: The Somnium Files)",
+      "غرافيتي رش (Gravity Rush Remastered)",
+      "أصداء مقيدة (Chained Echoes)",
+      "أومينيكو (Umineko When They Cry)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "هيغوراشي (Higurashi When They Cry)",
+    "image": "game-posters/94.jpg",
+    "options": [
+      "أومينيكو (Umineko When They Cry)",
+      "نيون وايت (Neon White)",
+      "هيغوراشي (Higurashi When They Cry)",
+      "نحو الشرق (Eastward)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "موف لوف ألترنتيف (Muv-Luv Alternative)",
+    "image": "game-posters/95.jpg",
+    "options": [
+      "موف لوف ألترنتيف (Muv-Luv Alternative)",
+      "أوكتوباث ترافلر (Octopath Traveler)",
+      "أصداء مقيدة (Chained Echoes)",
+      "أوتر وايلدز (Outer Wilds)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "أصداء مقيدة (Chained Echoes)",
+    "image": "game-posters/96.jpg",
+    "options": [
+      "أصداء مقيدة (Chained Echoes)",
+      "قبعة في الوقت (A Hat in Time)",
+      "موف لوف ألترنتيف (Muv-Luv Alternative)",
+      "نحو الشرق (Eastward)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "نحو الشرق (Eastward)",
+    "image": "game-posters/97.jpg",
+    "options": [
+      "نحو الشرق (Eastward)",
+      "في الداخل (Inside)",
+      "سيغناليس (Signalis)",
+      "أوكتوباث ترافلر (Octopath Traveler)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "رحلة (Journey)",
+    "image": "game-posters/98.jpg",
+    "options": [
+      "غرافيتي رش (Gravity Rush Remastered)",
+      "قبعة في الوقت (A Hat in Time)",
+      "برنامج كيربال الفضائي (Kerbal Space Program)",
+      "رحلة (Journey)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "في الداخل (Inside)",
+    "image": "game-posters/99.jpg",
+    "options": [
+      "قبعة في الوقت (A Hat in Time)",
+      "في الداخل (Inside)",
+      "الخوف والجوع (Fear & Hunger)",
+      "ليزا المؤلمة (Lisa: The Painful)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "ظل العمالقة (Shadow of the Colossus)",
+    "image": "game-posters/100.jpg",
+    "options": [
+      "رحلة (Journey)",
+      "أوروبا يونيفرساليس 4 (Europa Universalis IV)",
+      "قبعة في الوقت (A Hat in Time)",
+      "ظل العمالقة (Shadow of the Colossus)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "غرافيتي رش (Gravity Rush Remastered)",
+    "image": "game-posters/101.jpg",
+    "options": [
+      "غرافيتي رش (Gravity Rush Remastered)",
+      "الخوف والجوع (Fear & Hunger)",
+      "كاتانا زيرو (Katana Zero)",
+      "قبعة في الوقت (A Hat in Time)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "بئر الحيوان (Animal Well)",
+    "image": "game-posters/102.jpg",
+    "options": [
+      "قبعة في الوقت (A Hat in Time)",
+      "قلعة الأقزام (Dwarf Fortress)",
+      "فرقة القسوة (Cruelty Squad)",
+      "بئر الحيوان (Animal Well)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "غسول الفم (Mouthwashing)",
+    "image": "game-posters/103.jpg",
+    "options": [
+      "برج البيتزا (Pizza Tower)",
+      "هايبر لايت دريفتر (Hyper Light Drifter)",
+      "غسول الفم (Mouthwashing)",
+      "باثولوجيك 2 (Pathologic 2)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "كاتانا زيرو (Katana Zero)",
+    "image": "game-posters/104.jpg",
+    "options": [
+      "كاتانا زيرو (Katana Zero)",
+      "برج البيتزا (Pizza Tower)",
+      "هايبر لايت دريفتر (Hyper Light Drifter)",
+      "أوراقك، من فضلك (Papers, Please)"
+    ]
+  },
+  {
+    "category": "game-posters",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "ما اسم هذه اللعبة؟",
+    "answer": "قبعة في الوقت (A Hat in Time)",
+    "image": "game-posters/105.jpg",
+    "options": [
+      "أوراقك، من فضلك (Papers, Please)",
+      "قبعة في الوقت (A Hat in Time)",
+      "في الداخل (Inside)",
+      "باثولوجيك 2 (Pathologic 2)"
+    ]
+  }
+]

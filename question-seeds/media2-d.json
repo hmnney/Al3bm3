@@ -1,0 +1,3242 @@
+[
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "إيمي واينهاوس",
+    "image": "who-celebrity/1.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "آنا نيتريبكو",
+    "image": "who-celebrity/2.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "جينيفر لوبيز",
+    "image": "who-celebrity/3.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ناتالي بورتمان",
+    "image": "who-celebrity/4.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بريتني سبيرز",
+    "image": "who-celebrity/5.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "سيلين ديون",
+    "image": "who-celebrity/6.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ريدوان",
+    "image": "who-celebrity/7.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "شاب خالد",
+    "image": "who-celebrity/8.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بول مكارتني",
+    "image": "who-celebrity/9.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بوب ديلن",
+    "image": "who-celebrity/10.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "نورة فتحي",
+    "image": "who-celebrity/11.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بروس لي",
+    "image": "who-celebrity/12.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ميلانيا ترمب",
+    "image": "who-celebrity/13.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "سلمى حايك",
+    "image": "who-celebrity/14.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "آنگون",
+    "image": "who-celebrity/15.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ميكا",
+    "image": "who-celebrity/16.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "فريدا بوكارا",
+    "image": "who-celebrity/17.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بيو دي باي",
+    "image": "who-celebrity/18.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "فريدي ميركوري",
+    "image": "who-celebrity/19.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "أي شو سبيد",
+    "image": "who-celebrity/20.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "إيمان",
+    "image": "who-celebrity/21.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "جاستن بيبر",
+    "image": "who-celebrity/22.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "حادثة",
+    "image": "who-celebrity/23.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "كيتي بيري",
+    "image": "who-celebrity/24.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "جيرارد ديبارديو",
+    "image": "who-celebrity/25.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ليدي غاغا",
+    "image": "who-celebrity/26.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "مايلي سايرس",
+    "image": "who-celebrity/27.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ويتني هيوستن",
+    "image": "who-celebrity/28.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "شاه روخ خان",
+    "image": "who-celebrity/29.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "آفريل لافين",
+    "image": "who-celebrity/30.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "برادلي كوبر",
+    "image": "who-celebrity/31.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بوب مارلي",
+    "image": "who-celebrity/32.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "أغنيس مونيكا",
+    "image": "who-celebrity/33.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "كوربن بلو",
+    "image": "who-celebrity/34.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "رامي مالك",
+    "image": "who-celebrity/35.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ستيفن سبيلبرغ",
+    "image": "who-celebrity/36.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "إريك كلابتون",
+    "image": "who-celebrity/37.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "فين ديزل",
+    "image": "who-celebrity/38.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "زهرة هندي",
+    "image": "who-celebrity/39.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "جوليا بطرس",
+    "image": "who-celebrity/40.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "غاري أولدمان",
+    "image": "who-celebrity/41.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "مي القلماوي",
+    "image": "who-celebrity/42.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ناتاليا أوريرو",
+    "image": "who-celebrity/43.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "فوزية",
+    "image": "who-celebrity/44.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "أر كيلي",
+    "image": "who-celebrity/45.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "معطوب الوناس",
+    "image": "who-celebrity/46.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بيورك",
+    "image": "who-celebrity/47.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "لبنى أزابال",
+    "image": "who-celebrity/48.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "إيكون",
+    "image": "who-celebrity/49.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "صوفيا السعيدي",
+    "image": "who-celebrity/50.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "شاب مامي",
+    "image": "who-celebrity/51.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بروس سبرينغستين",
+    "image": "who-celebrity/52.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "أندريا بوتشيلي",
+    "image": "who-celebrity/53.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "عاليا بهات",
+    "image": "who-celebrity/54.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "أنتونيو بانديراس",
+    "image": "who-celebrity/55.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ميغان فوكس",
+    "image": "who-celebrity/56.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "أليشيا كيز",
+    "image": "who-celebrity/57.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "مستر بيست",
+    "image": "who-celebrity/58.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "مي المصري",
+    "image": "who-celebrity/59.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بريانكا شوبرا",
+    "image": "who-celebrity/60.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "هيام عباس",
+    "image": "who-celebrity/61.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "أدريانا ليما",
+    "image": "who-celebrity/62.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "فارس فارس",
+    "image": "who-celebrity/63.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "مايكل كرايتون",
+    "image": "who-celebrity/64.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "زاهو",
+    "image": "who-celebrity/65.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "نويمي",
+    "image": "who-celebrity/66.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "جون سينا",
+    "image": "who-celebrity/67.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "غال غادوت",
+    "image": "who-celebrity/68.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "ليزا جيرارد",
+    "image": "who-celebrity/69.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "بيتر هاندكه",
+    "image": "who-celebrity/70.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "إيمي آدمز",
+    "image": "who-celebrity/71.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المشهور؟",
+    "answer": "جيني كيم",
+    "image": "who-celebrity/72.jpg"
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "سهير حماد",
+    "image": "who-celebrity/73.jpg",
+    "options": [
+      "ديانا حداد",
+      "سهير حماد",
+      "فايزة غوين",
+      "داليا البحيري"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "ميراندا كير",
+    "image": "who-celebrity/74.jpg",
+    "options": [
+      "ديفيد فينشر",
+      "ميراندا كير",
+      "ساني ليون",
+      "ليندساي فون"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "لي مين هو",
+    "image": "who-celebrity/75.jpg",
+    "options": [
+      "كريس براون",
+      "كونر ماكغريغور",
+      "كولين فاريل",
+      "لي مين هو"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "جامالا",
+    "image": "who-celebrity/76.jpg",
+    "options": [
+      "آنا ماريا جوبيك",
+      "جامالا",
+      "أغنيتا فالتسكوغ",
+      "تيفاني ترمب"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "لوك بيسون",
+    "image": "who-celebrity/77.jpg",
+    "options": [
+      "هيو لوري",
+      "نيل غيمان",
+      "لوك بيسون",
+      "رالف فاينس"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "أسماء أبو اليزيد",
+    "image": "who-celebrity/78.jpg",
+    "options": [
+      "أسماء أبو اليزيد",
+      "عائشة هارت",
+      "تارا عماد",
+      "نادية كوندا"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "شرادها كابور",
+    "image": "who-celebrity/79.jpg",
+    "options": [
+      "إيما روبرتس",
+      "لينا ماير-لاندروت",
+      "شرادها كابور",
+      "كالي كوكو"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "ليام غلاغير",
+    "image": "who-celebrity/80.jpg",
+    "options": [
+      "ويل.آي.أم",
+      "تمبالاند",
+      "ليام غلاغير",
+      "تييستو"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "وينتر غوردون",
+    "image": "who-celebrity/81.jpg",
+    "options": [
+      "إيليزا دوليتل",
+      "وينتر غوردون",
+      "ريبيكا فيرجوسون",
+      "إيفا سيمونس"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "جيمس بلانت",
+    "image": "who-celebrity/82.jpg",
+    "options": [
+      "لارس ألريك",
+      "لوجك",
+      "جيمس بلانت",
+      "كريس مارتن"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "حمزة نمرة",
+    "image": "who-celebrity/83.jpg",
+    "options": [
+      "الشاب فضيل",
+      "حمزة نمرة",
+      "هاز سليمان",
+      "جوزيف فارس"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "هونر سليم",
+    "image": "who-celebrity/84.jpg",
+    "options": [
+      "هونر سليم",
+      "إيهاب توفيق",
+      "أحمد عز",
+      "رشيد الوالي"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "زين مالك",
+    "image": "who-celebrity/85.jpg",
+    "options": [
+      "زين مالك",
+      "كيندريك لامار",
+      "جيانز",
+      "نيكولاي نوسكوف"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "لورد",
+    "image": "who-celebrity/86.jpg",
+    "options": [
+      "آنا ماريا جوبيك",
+      "جوني ميتشل",
+      "كيندريك لامار",
+      "لورد"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "راش ليمبو",
+    "image": "who-celebrity/87.jpg",
+    "options": [
+      "بوب روس",
+      "دايفيد ييتس",
+      "ألكسندر سوكوروف",
+      "راش ليمبو"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "زبيدة ثروت",
+    "image": "who-celebrity/88.jpg",
+    "options": [
+      "آرسينيه خانجيان",
+      "داليا البحيري",
+      "زبيدة ثروت",
+      "أنوشكا"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "أحمد مكي",
+    "image": "who-celebrity/89.jpg",
+    "options": [
+      "أحمد صلاح حسني",
+      "هاز سليمان",
+      "الشاب فضيل",
+      "أحمد مكي"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "م. شادوز",
+    "image": "who-celebrity/90.jpg",
+    "options": [
+      "م. شادوز",
+      "أفروجاك",
+      "جيمس سوليفان",
+      "تيني تيمباه"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "تاكيشي كيتانو",
+    "image": "who-celebrity/91.jpg",
+    "options": [
+      "تاكيشي كيتانو",
+      "جيمس وودز",
+      "تيموثي دالتون",
+      "جيمي بيج"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "تامينو",
+    "image": "who-celebrity/92.jpg",
+    "options": [
+      "سولكينغ",
+      "تامينو",
+      "بشار مراد",
+      "محمد عساف"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "فريا ريدنغز",
+    "image": "who-celebrity/93.jpg",
+    "options": [
+      "فريا ريدنغز",
+      "ماندي كابريستو",
+      "يو يون جونغ",
+      "نيكي يانوفسكي"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "إيدي ريدماين",
+    "image": "who-celebrity/94.jpg",
+    "options": [
+      "ماكولي كولكين",
+      "إيدي ريدماين",
+      "توم هيدليستون",
+      "جايسون موموا"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "شانيا توين",
+    "image": "who-celebrity/95.jpg",
+    "options": [
+      "جوني ميتشل",
+      "سزاريا ايفورا",
+      "شانيا توين",
+      "لارس ألريك"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "إيناس الدغيدي",
+    "image": "who-celebrity/96.jpg",
+    "options": [
+      "نادية الفاني",
+      "إيناس الدغيدي",
+      "سورايا ميري",
+      "بثينة كامل"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "ساشا بيتيرس",
+    "image": "who-celebrity/97.jpg",
+    "options": [
+      "جوي كينج",
+      "أليسيا فيكاندير",
+      "ساشا بيتيرس",
+      "ريبيكا بلاك"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "سيتي نورهاليزا",
+    "image": "who-celebrity/98.jpg",
+    "options": [
+      "سيتي نورهاليزا",
+      "إيلي غولدنغ",
+      "نورا جونز",
+      "لورين"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "جينا ديفيس",
+    "image": "who-celebrity/99.jpg",
+    "options": [
+      "تيريزا تينغ",
+      "جينا ديفيس",
+      "بروك شيلدز",
+      "كيت بوش"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "كارل وولف",
+    "image": "who-celebrity/100.jpg",
+    "options": [
+      "أحمد شوقي",
+      "كارل وولف",
+      "محمد عساف",
+      "سولكينغ"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "روبرت بلانت",
+    "image": "who-celebrity/101.jpg",
+    "options": [
+      "سيد باريت",
+      "ديفيد غيلمور",
+      "فانجيليس",
+      "روبرت بلانت"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "حسين الجسمي",
+    "image": "who-celebrity/102.jpg",
+    "options": [
+      "أحمد شوقي",
+      "حسين الجسمي",
+      "أفرام روسو",
+      "حامد سنو"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "كانغ سولجي",
+    "image": "who-celebrity/103.jpg",
+    "options": [
+      "شير لويد",
+      "كانغ سولجي",
+      "ميغان تراينور",
+      "روزاليا"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "كيتي هولمز",
+    "image": "who-celebrity/104.jpg",
+    "options": [
+      "لورين",
+      "نورا جونز",
+      "إيلي غولدنغ",
+      "كيتي هولمز"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "دنيا بطمة",
+    "image": "who-celebrity/105.jpg",
+    "options": [
+      "دنيا بطمة",
+      "عايدة الكاشف",
+      "إيمان همام",
+      "نادية كوندا"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "بيلا ثورن",
+    "image": "who-celebrity/106.jpg",
+    "options": [
+      "بيلا ثورن",
+      "لينا ماير-لاندروت",
+      "ريبيكا بلاك",
+      "جوي كينج"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "حسن بلاسم",
+    "image": "who-celebrity/107.jpg",
+    "options": [
+      "أحمد الشقيري",
+      "يسري نصر الله",
+      "أبو بكر شوقي",
+      "حسن بلاسم"
+    ]
+  },
+  {
+    "category": "who-celebrity",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المشهور؟",
+    "answer": "إيفانجلين ليلي",
+    "image": "who-celebrity/108.jpg",
+    "options": [
+      "آليا",
+      "ليف تايلر",
+      "هايدي كلوم",
+      "إيفانجلين ليلي"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ريان غيغز",
+    "image": "guess-player/1.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "هرنان كرسبو",
+    "image": "guess-player/2.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "هيغو لوريس",
+    "image": "guess-player/3.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سفيان أمرابط",
+    "image": "guess-player/4.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "آريين روبن",
+    "image": "guess-player/5.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سامي خضيرة",
+    "image": "guess-player/6.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "لويس فان خال",
+    "image": "guess-player/7.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "فيليبي كوتينيو",
+    "image": "guess-player/8.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "رحيم ستيرلينغ",
+    "image": "guess-player/9.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "بيب غوارديولا",
+    "image": "guess-player/10.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ماريو غوتزه",
+    "image": "guess-player/11.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "يواخيم لوف",
+    "image": "guess-player/12.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سيرجيو بوسكيتس",
+    "image": "guess-player/13.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "جوردي ألبا",
+    "image": "guess-player/14.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "أوزيبيو",
+    "image": "guess-player/15.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "رافاييل فاران",
+    "image": "guess-player/16.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "لوكاس بودولسكي",
+    "image": "guess-player/17.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "دييغو فورلان",
+    "image": "guess-player/18.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "إبراهيم دياز",
+    "image": "guess-player/19.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "إسماعيل صيباري",
+    "image": "guess-player/20.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "جوردان هندرسون",
+    "image": "guess-player/21.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "وسام بن يدر",
+    "image": "guess-player/22.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "فرانك ريبيري",
+    "image": "guess-player/23.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "دافيد دي خيا",
+    "image": "guess-player/24.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "رود فان نيستلروي",
+    "image": "guess-player/25.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "زيكو",
+    "image": "guess-player/26.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "جيروم بواتينغ",
+    "image": "guess-player/27.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "رونالدو",
+    "image": "guess-player/28.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "روبين فان بيرسي",
+    "image": "guess-player/29.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "أليساندرو دل بييرو",
+    "image": "guess-player/30.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ألكس فيرغسون",
+    "image": "guess-player/31.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "مسعود أوزيل",
+    "image": "guess-player/32.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "نصير مزراوي",
+    "image": "guess-player/33.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "عادل رامي",
+    "image": "guess-player/34.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سمير نصري",
+    "image": "guess-player/35.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ديدييه ديشان",
+    "image": "guess-player/36.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "شينجي كاغاوا",
+    "image": "guess-player/37.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "هولغر بادشتوبر",
+    "image": "guess-player/38.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "فرناندو غاغو",
+    "image": "guess-player/39.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "لوك شاو",
+    "image": "guess-player/40.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ريان آيت نوري",
+    "image": "guess-player/41.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "وليد الرقراقي",
+    "image": "guess-player/42.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ترنت ألكسندر-أرنولد",
+    "image": "guess-player/43.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ياسين إبراهيمي",
+    "image": "guess-player/44.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "المعز علي",
+    "image": "guess-player/45.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ناتشو",
+    "image": "guess-player/46.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "كيفن كيغان",
+    "image": "guess-player/47.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "محمود تريزيجيه",
+    "image": "guess-player/48.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ويليان بورجس دا سيلفا",
+    "image": "guess-player/49.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "دافيد تريزيغيه",
+    "image": "guess-player/50.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "منير مهند محمدي",
+    "image": "guess-player/51.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ألان دزاغويف",
+    "image": "guess-player/52.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "دافور شوكر",
+    "image": "guess-player/53.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "فويتشيك شتشيسني",
+    "image": "guess-player/54.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ديوغو جوتا",
+    "image": "guess-player/55.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "علي الحبسي",
+    "image": "guess-player/56.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "جنارو غاتوزو",
+    "image": "guess-player/57.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "خريستو ستويتشكوف",
+    "image": "guess-player/58.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سانتي كازورلا",
+    "image": "guess-player/59.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "هنريخ مخيتاريان",
+    "image": "guess-player/60.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "جوليو سيزار",
+    "image": "guess-player/61.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "بيتر شمايكل",
+    "image": "guess-player/62.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ماريو كيمبس",
+    "image": "guess-player/63.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "نايف أكرد",
+    "image": "guess-player/64.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "جيمي كاراغر",
+    "image": "guess-player/65.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "بيوني سيستو",
+    "image": "guess-player/66.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "ميكل أرتيتا",
+    "image": "guess-player/67.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سيزار أزبيليكويتا",
+    "image": "guess-player/68.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سرخيو روميرو",
+    "image": "guess-player/69.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "سالفاتوري سكيلاتشي",
+    "image": "guess-player/70.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "بلال الخنوس",
+    "image": "guess-player/71.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا اللاعب؟",
+    "answer": "نيلسون سيميدو",
+    "image": "guess-player/72.jpg"
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "برونو مارتينز إيندي",
+    "image": "guess-player/73.jpg",
+    "options": [
+      "برونو مارتينز إيندي",
+      "مايكل كين",
+      "برانكو إليتش",
+      "نيكو إلفيدي"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "محمد الشناوي",
+    "image": "guess-player/74.jpg",
+    "options": [
+      "أيمن المثلوثي",
+      "أحمد رضا التكناوتي",
+      "محمد الشناوي",
+      "سعد الشيب"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "عبد الله عطيف",
+    "image": "guess-player/75.jpg",
+    "options": [
+      "يحيى الشهري",
+      "عبد الله عطيف",
+      "عمرو وردة",
+      "محمد كنو"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "أوليغ هوسييف",
+    "image": "guess-player/76.jpg",
+    "options": [
+      "جوزيه هوليباس",
+      "أوليغ هوسييف",
+      "كريستيان تيو",
+      "كيفن فولاند"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "إسماعيل العيساتي",
+    "image": "guess-player/77.jpg",
+    "options": [
+      "أسامة السعيدي",
+      "إسماعيل العيساتي",
+      "أنس الزروري",
+      "عادل تاعرابت"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "نذير بلحاج",
+    "image": "guess-player/78.jpg",
+    "options": [
+      "نذير بلحاج",
+      "علي عدنان",
+      "فوزي غلام",
+      "عبد الكريم حسن"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "أيمن عبد النور",
+    "image": "guess-player/79.jpg",
+    "options": [
+      "جوان العمري",
+      "أيمن عبد النور",
+      "حاتم الطرابلسي",
+      "ديلان برون"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "سيسينيو",
+    "image": "guess-player/80.jpg",
+    "options": [
+      "خوان كاميلو زونيغا",
+      "جوزيه هوليباس",
+      "سيسينيو",
+      "ميغيل لايون"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "نيكولاس تاغليافيكو",
+    "image": "guess-player/81.jpg",
+    "options": [
+      "نيكولاس تاغليافيكو",
+      "شيمس كولمان",
+      "كيفن غروسكرويتس",
+      "ماوريسيو إيسلا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "سليم أملاح",
+    "image": "guess-player/82.jpg",
+    "options": [
+      "فيصل فجر",
+      "سليم أملاح",
+      "المهدي كارسيلا",
+      "زكريا لبيض"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "يزيد منصوري",
+    "image": "guess-player/83.jpg",
+    "options": [
+      "مهدي مصطفى",
+      "جمال عبدون",
+      "يزيد منصوري",
+      "فؤاد قادير"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "محمد شول",
+    "image": "guess-player/84.jpg",
+    "options": [
+      "أندرياس مولر",
+      "بيرند شوستر",
+      "محمد شول",
+      "سباستيان كيل"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "تونينيو سيريسو",
+    "image": "guess-player/85.jpg",
+    "options": [
+      "جالمينيا",
+      "تيتي",
+      "تونينيو سيريسو",
+      "فيم يانسن"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "ريان نيلسن",
+    "image": "guess-player/86.jpg",
+    "options": [
+      "جوزيه هوليباس",
+      "أوغوتشي أونييوو",
+      "ريان نيلسن",
+      "سريتشكو كاتانيتس"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "باولو سيزار فونسيكا دو ناسيمينتو",
+    "image": "guess-player/87.jpg",
+    "options": [
+      "باولو سيزار فونسيكا دو ناسيمينتو",
+      "تيتي",
+      "ريناتو أوغوستو",
+      "جالمينيا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "جواد الياميق",
+    "image": "guess-player/88.jpg",
+    "options": [
+      "سعيد بلقالم",
+      "يوهان بن علوان",
+      "جواد الياميق",
+      "يونس قابول"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "سكوت باركر",
+    "image": "guess-player/89.jpg",
+    "options": [
+      "جو ألين",
+      "تاكاهيرو فوتاجاوا",
+      "سكوت باركر",
+      "فابيان ديلف"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "كريم زياني",
+    "image": "guess-player/90.jpg",
+    "options": [
+      "فيصل فجر",
+      "عبد المؤمن جابو",
+      "مهدي عبيد",
+      "كريم زياني"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "ألكس فيدال",
+    "image": "guess-player/91.jpg",
+    "options": [
+      "أندريس غواردادو",
+      "ألكس فيدال",
+      "أليخاندرو بالدي",
+      "أندوني إيراولا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "إدملسون",
+    "image": "guess-player/92.jpg",
+    "options": [
+      "ماريو فيرنانديز",
+      "إدملسون",
+      "توني بوبوفيتش",
+      "شوهي تيرادا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "كريغ بيلامي",
+    "image": "guess-player/93.jpg",
+    "options": [
+      "كريغ بيلامي",
+      "مايسون غرينوود",
+      "يون دال توماسون",
+      "ماركو بورييلو"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "سيموني إنزاغي",
+    "image": "guess-player/94.jpg",
+    "options": [
+      "سيموني إنزاغي",
+      "ماركو بورييلو",
+      "أندريا بيلوتي",
+      "فينتشينزو ياكوينتا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "باولو دي تشيليي",
+    "image": "guess-player/95.jpg",
+    "options": [
+      "لوكا أنتونيني",
+      "فاكوندو رونكاليا",
+      "باولو دي تشيليي",
+      "بارك جو هو"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "فيل نيفيل",
+    "image": "guess-player/96.jpg",
+    "options": [
+      "فابيان ديلف",
+      "فيل نيفيل",
+      "ياب ستام",
+      "شوهي تيرادا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "ميكائيل سلفستر",
+    "image": "guess-player/97.jpg",
+    "options": [
+      "سيفيوي تشابالالا",
+      "ميكائيل سلفستر",
+      "فدريكو فازيو",
+      "ريكاردو كوستا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "ساتوشي ياماغوتشي",
+    "image": "guess-player/98.jpg",
+    "options": [
+      "تاتسويو ساكاإي",
+      "يوإيتشي مارويوما",
+      "شوهي تيرادا",
+      "ساتوشي ياماغوتشي"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "إيفان هيسك",
+    "image": "guess-player/99.jpg",
+    "options": [
+      "ياروسلاف بلاشيل",
+      "أنتونين بانينكا",
+      "نستور غوروسيتو",
+      "إيفان هيسك"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "كو إيتاكورا",
+    "image": "guess-player/100.jpg",
+    "options": [
+      "كو إيتاكورا",
+      "شوهي تيرادا",
+      "تاتسويو ساكاإي",
+      "ناهويل مولينا"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "كازوميتشي تاكاجي",
+    "image": "guess-player/101.jpg",
+    "options": [
+      "تاتسويو ساكاإي",
+      "شوهي تيرادا",
+      "يوإيتشي مارويوما",
+      "كازوميتشي تاكاجي"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "فيليب دايمز",
+    "image": "guess-player/102.jpg",
+    "options": [
+      "برينت سانشو",
+      "فيليب دايمز",
+      "برونو سالتور غراو",
+      "ميلان دوديتش"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "خوسيلو",
+    "image": "guess-player/103.jpg",
+    "options": [
+      "خوسيلو",
+      "فرناندو مورينتس",
+      "كريستيان بينتيكي",
+      "دينيز أونداف"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "كمال غيلاس",
+    "image": "guess-player/104.jpg",
+    "options": [
+      "شريف أشرف",
+      "محمد علي شو",
+      "يوسف حجي",
+      "كمال غيلاس"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "باولو غيريرو",
+    "image": "guess-player/105.jpg",
+    "options": [
+      "باولو غيريرو",
+      "هوغو ألميدا",
+      "هاري كيول",
+      "دمبا با"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "مكسيم_شاتسكيخ",
+    "image": "guess-player/106.jpg",
+    "options": [
+      "بوبي زامورا",
+      "ويسلي سونك",
+      "إيميل مبينزا",
+      "مكسيم_شاتسكيخ"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "عادل الشاذلي",
+    "image": "guess-player/107.jpg",
+    "options": [
+      "فؤاد قادير",
+      "عادل الشاذلي",
+      "رضا عنتر",
+      "مهدي مصطفى"
+    ]
+  },
+  {
+    "category": "guess-player",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا اللاعب؟",
+    "answer": "فران ميريدا",
+    "image": "guess-player/108.jpg",
+    "options": [
+      "يوهان فونلانتين",
+      "ميراليم سوليماني",
+      "فران ميريدا",
+      "خافيير أكينو"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ميونخ",
+    "image": "cat-ms99op63-4jhir/1.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "مليونير متشرد",
+    "image": "cat-ms99op63-4jhir/2.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "سيد الخواتم: البرجان",
+    "image": "cat-ms99op63-4jhir/3.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "جريمة على نهر النيل",
+    "image": "cat-ms99op63-4jhir/4.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الفنان",
+    "image": "cat-ms99op63-4jhir/5.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "هاري بوتر وكأس النار",
+    "image": "cat-ms99op63-4jhir/6.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "العظمة",
+    "image": "cat-ms99op63-4jhir/7.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المجالد",
+    "image": "cat-ms99op63-4jhir/8.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "أميلي",
+    "image": "cat-ms99op63-4jhir/9.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "كازبلانكا",
+    "image": "cat-ms99op63-4jhir/10.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "حرب النجوم الجزء الأول: تهديد الشبح",
+    "image": "cat-ms99op63-4jhir/11.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ذا تيرميناتور",
+    "image": "cat-ms99op63-4jhir/12.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "كثيب: الجزء الثاني",
+    "image": "cat-ms99op63-4jhir/13.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ليون: المحترف",
+    "image": "cat-ms99op63-4jhir/14.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "خطاب الملك",
+    "image": "cat-ms99op63-4jhir/15.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "اسمي خان",
+    "image": "cat-ms99op63-4jhir/16.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "12 سنة من العبودية",
+    "image": "cat-ms99op63-4jhir/17.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "هاري بوتر وحجرة الأسرار",
+    "image": "cat-ms99op63-4jhir/18.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "عازف البيانو",
+    "image": "cat-ms99op63-4jhir/19.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "سيد الخواتم: عودة الملك",
+    "image": "cat-ms99op63-4jhir/20.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "قناص أمريكي",
+    "image": "cat-ms99op63-4jhir/21.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المريض الإنجليزي",
+    "image": "cat-ms99op63-4jhir/22.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "لا فيتا إي بيلا",
+    "image": "cat-ms99op63-4jhir/23.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "لورنس العرب",
+    "image": "cat-ms99op63-4jhir/24.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ترمنايتور 2: جادجمنت داي",
+    "image": "cat-ms99op63-4jhir/25.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ثاء رمزا للثأر",
+    "image": "cat-ms99op63-4jhir/26.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "سكايفول",
+    "image": "cat-ms99op63-4jhir/27.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الحديقة الجوارسية",
+    "image": "cat-ms99op63-4jhir/28.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "جمعية الشعراء الموتى",
+    "image": "cat-ms99op63-4jhir/29.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المواطن كين",
+    "image": "cat-ms99op63-4jhir/30.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المومياء",
+    "image": "cat-ms99op63-4jhir/31.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المنتقمون: الحرب اللانهائية",
+    "image": "cat-ms99op63-4jhir/32.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المطلع",
+    "image": "cat-ms99op63-4jhir/33.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "القيامة الآن",
+    "image": "cat-ms99op63-4jhir/34.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الطيب والشرير والقبيح",
+    "image": "cat-ms99op63-4jhir/35.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "البريق",
+    "image": "cat-ms99op63-4jhir/36.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الكتاب الأخضر",
+    "image": "cat-ms99op63-4jhir/37.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "السقوط",
+    "image": "cat-ms99op63-4jhir/38.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "شرلوك هولمز",
+    "image": "cat-ms99op63-4jhir/39.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "العنصر الخامس",
+    "image": "cat-ms99op63-4jhir/40.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "طيف",
+    "image": "cat-ms99op63-4jhir/41.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الهوبيت: قفرة سموغ",
+    "image": "cat-ms99op63-4jhir/42.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ريزدنت إيفل",
+    "image": "cat-ms99op63-4jhir/43.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الرجل الثالث",
+    "image": "cat-ms99op63-4jhir/44.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الحالة المحيرة لبنجامين بتن",
+    "image": "cat-ms99op63-4jhir/45.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الختم السابع",
+    "image": "cat-ms99op63-4jhir/46.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "داليدا",
+    "image": "cat-ms99op63-4jhir/47.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الإمبراطور الأخير",
+    "image": "cat-ms99op63-4jhir/48.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "بروميثيوس",
+    "image": "cat-ms99op63-4jhir/49.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "عملية البحر الأحمر",
+    "image": "cat-ms99op63-4jhir/50.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ترينسبوتينغ",
+    "image": "cat-ms99op63-4jhir/51.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "3 بلهاء",
+    "image": "cat-ms99op63-4jhir/52.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "فصيلة",
+    "image": "cat-ms99op63-4jhir/53.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "زيارة الفرقة الموسيقية",
+    "image": "cat-ms99op63-4jhir/54.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "إشراقة أبدية لعقل نظيف",
+    "image": "cat-ms99op63-4jhir/55.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "إنديانا جونز ومملكة الجمجمة الكريستالية",
+    "image": "cat-ms99op63-4jhir/56.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "خزانة الألم",
+    "image": "cat-ms99op63-4jhir/57.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "حدث ذات مرة في الغرب",
+    "image": "cat-ms99op63-4jhir/58.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الملفات الغامضة",
+    "image": "cat-ms99op63-4jhir/59.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الرجل العنكبوت: لا طريق للوطن",
+    "image": "cat-ms99op63-4jhir/60.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المشتبه بهم المعتادون",
+    "image": "cat-ms99op63-4jhir/61.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "العائد",
+    "image": "cat-ms99op63-4jhir/62.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ملكوت السماء",
+    "image": "cat-ms99op63-4jhir/63.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الرجل العنكبوت 2",
+    "image": "cat-ms99op63-4jhir/64.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "أخطر الرجال المطلوبين",
+    "image": "cat-ms99op63-4jhir/65.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "التلال لها عيون 2",
+    "image": "cat-ms99op63-4jhir/66.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "كم من العزاء",
+    "image": "cat-ms99op63-4jhir/67.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "موت الضوء",
+    "image": "cat-ms99op63-4jhir/68.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المصير",
+    "image": "cat-ms99op63-4jhir/69.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "سناتش",
+    "image": "cat-ms99op63-4jhir/70.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "حدود السيطرة",
+    "image": "cat-ms99op63-4jhir/71.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "سي زد 12",
+    "image": "cat-ms99op63-4jhir/72.jpg"
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "أربع زيجات وجنازة",
+    "image": "cat-ms99op63-4jhir/73.jpg",
+    "options": [
+      "أربع زيجات وجنازة",
+      "إمبراطورية الشمس",
+      "المهمة",
+      "العثور على أرض الخلود"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "حافة الغد",
+    "image": "cat-ms99op63-4jhir/74.jpg",
+    "options": [
+      "العالم الجوراسي 3",
+      "الركاب",
+      "العالم الجوراسي: المملكة الساقطة",
+      "حافة الغد"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "البيانو",
+    "image": "cat-ms99op63-4jhir/75.jpg",
+    "options": [
+      "جسور مقاطعة ماديسون",
+      "دوجفيل",
+      "المهمة",
+      "البيانو"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "بعد الموقعة",
+    "image": "cat-ms99op63-4jhir/76.jpg",
+    "options": [
+      "بعد الموقعة",
+      "الشتا اللي فات",
+      "زجاجة في بحر غزة",
+      "بعيدا عن الرجال"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "المختلين السبعة",
+    "image": "cat-ms99op63-4jhir/77.jpg",
+    "options": [
+      "المختلين السبعة",
+      "المحظوظ",
+      "اقتل أعزائك",
+      "يوغي بير"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "سابرينا",
+    "image": "cat-ms99op63-4jhir/78.jpg",
+    "options": [
+      "سابرينا",
+      "بوتش كاسيدي وساندانس كيد",
+      "شروط إظهار العاطفة",
+      "تحت الأَضواء"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ألفي",
+    "image": "cat-ms99op63-4jhir/79.jpg",
+    "options": [
+      "تذكر الجبابرة",
+      "كينسي",
+      "ألفي",
+      "ريتشل تتزوج"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ذا باتريوت",
+    "image": "cat-ms99op63-4jhir/80.jpg",
+    "options": [
+      "ذا باتريوت",
+      "أن تكون جون مالكوفيتش",
+      "سقوط الصقر الأسود",
+      "رجال ذو بزات سوداء 2"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "قفل ومخزون وبرميلين دخان",
+    "image": "cat-ms99op63-4jhir/81.jpg",
+    "options": [
+      "جاكي براون",
+      "المهمة الإيطالية",
+      "قفل ومخزون وبرميلين دخان",
+      "أوشن 12"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "كرة المال",
+    "image": "cat-ms99op63-4jhir/82.jpg",
+    "options": [
+      "كرة المال",
+      "ملحمة الشفق: بزوغ الفجر - الجزء 1",
+      "جونو",
+      "مباريات الجوع: ألسنة اللهب"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ريزدنت إيفل: نهاية العالم",
+    "image": "cat-ms99op63-4jhir/83.jpg",
+    "options": [
+      "ملك الحرب",
+      "اقتل بيل الجزء 2",
+      "ريزدنت إيفل: نهاية العالم",
+      "المهمة الإيطالية"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الكراهية",
+    "image": "cat-ms99op63-4jhir/84.jpg",
+    "options": [
+      "الكراهية",
+      "كسوف كلي",
+      "العائلة",
+      "معلم البيانو"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "عرب راقصون",
+    "image": "cat-ms99op63-4jhir/85.jpg",
+    "options": [
+      "يافا",
+      "ستموت في العشرين",
+      "عرب راقصون",
+      "فجر العالم"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "موسكو لا تؤمن بالدموع",
+    "image": "cat-ms99op63-4jhir/86.jpg",
+    "options": [
+      "ثيلما ولويز",
+      "موسكو لا تؤمن بالدموع",
+      "شروط إظهار العاطفة",
+      "نادي الإفطار"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "فالكيري",
+    "image": "cat-ms99op63-4jhir/87.jpg",
+    "options": [
+      "ملحمة الشفق: بزوغ الفجر - الجزء 1",
+      "جونو",
+      "فالكيري",
+      "ملك الحرب"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "عيد بابيت",
+    "image": "cat-ms99op63-4jhir/88.jpg",
+    "options": [
+      "نوسفيراتو مصاص الدماء",
+      "عيد بابيت",
+      "توين بيكس: النار تمشي معي",
+      "كسوف كلي"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "فرينزي",
+    "image": "cat-ms99op63-4jhir/89.jpg",
+    "options": [
+      "فرينزي",
+      "كل هذا الجاز",
+      "الخلاص",
+      "الموت في البندقية"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "لوليتا",
+    "image": "cat-ms99op63-4jhir/90.jpg",
+    "options": [
+      "بوتش كاسيدي وساندانس كيد",
+      "طفل روزماري",
+      "لوليتا",
+      "قصة حب"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "فورمولا 1",
+    "image": "cat-ms99op63-4jhir/91.jpg",
+    "options": [
+      "ملحمي",
+      "فارس ويوم",
+      "فورمولا 1",
+      "غودزيلا ضد كونغ"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "رجل لكل العصور",
+    "image": "cat-ms99op63-4jhir/92.jpg",
+    "options": [
+      "رجل لكل العصور",
+      "الملكة الإفريقية",
+      "طفل روزماري",
+      "بوتش كاسيدي وساندانس كيد"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "حوريات أنشرين",
+    "image": "cat-ms99op63-4jhir/93.jpg",
+    "options": [
+      "حوريات أنشرين",
+      "مدينة الكويكب",
+      "منتصف الصيف",
+      "فرانكشتاين"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "غرينش",
+    "image": "cat-ms99op63-4jhir/94.jpg",
+    "options": [
+      "ستاردست",
+      "غرينش",
+      "شبكة شارلوت",
+      "أوشن 12"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ذات الرداء الأحمر",
+    "image": "cat-ms99op63-4jhir/95.jpg",
+    "options": [
+      "الرمادي",
+      "ذات الرداء الأحمر",
+      "تماما مثل الجنة",
+      "30 يوما من الليل"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "هلاك",
+    "image": "cat-ms99op63-4jhir/96.jpg",
+    "options": [
+      "سيرينيتي",
+      "تحالف الخارقين",
+      "ضوء الشمس",
+      "هلاك"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "عصر يوم قائظ",
+    "image": "cat-ms99op63-4jhir/97.jpg",
+    "options": [
+      "لقاءات قريبة من النوع الثالث",
+      "سوبرمان",
+      "عصر يوم قائظ",
+      "العصابة البرية"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "عمارة يعقوبيان",
+    "image": "cat-ms99op63-4jhir/98.jpg",
+    "options": [
+      "أسماء",
+      "الشوق",
+      "إحكي يا شهرزاد",
+      "عمارة يعقوبيان"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "موسم الرجال",
+    "image": "cat-ms99op63-4jhir/99.jpg",
+    "options": [
+      "إن شاء الله ديمانش",
+      "علي زاوا",
+      "منفيون",
+      "موسم الرجال"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "كيك-آس",
+    "image": "cat-ms99op63-4jhir/100.jpg",
+    "options": [
+      "النسيان",
+      "ليتل ميس سانشاين",
+      "كيك-آس",
+      "ذا اكسبندابلز 2"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "الزغب الساخن",
+    "image": "cat-ms99op63-4jhir/101.jpg",
+    "options": [
+      "العائلة",
+      "تحالف الخارقين",
+      "الزغب الساخن",
+      "حياة والتر ميتي السرية"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "أرق",
+    "image": "cat-ms99op63-4jhir/102.jpg",
+    "options": [
+      "ستاردست",
+      "أوشن 12",
+      "فتاة، قوطعت",
+      "أرق"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ستار تريك 5: الحدود النهائية",
+    "image": "cat-ms99op63-4jhir/103.jpg",
+    "options": [
+      "ستار تريك 5: الحدود النهائية",
+      "تانغو وكاش",
+      "ابن آوى",
+      "كبينة الهاتف"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "خليج الخوف",
+    "image": "cat-ms99op63-4jhir/104.jpg",
+    "options": [
+      "خليج الخوف",
+      "إمبراطورية الشمس",
+      "رامبو 3",
+      "جسور مقاطعة ماديسون"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "أنورا",
+    "image": "cat-ms99op63-4jhir/105.jpg",
+    "options": [
+      "أن تكون جون مالكوفيتش",
+      "أنورا",
+      "الأحفاد",
+      "نوتينغ هيل"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "ألفين والسناجب",
+    "image": "cat-ms99op63-4jhir/106.jpg",
+    "options": [
+      "عرض الزواج",
+      "ألفين والسناجب",
+      "بيج فيش",
+      "جونو"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "شيخ جاكسون",
+    "image": "cat-ms99op63-4jhir/107.jpg",
+    "options": [
+      "الشتا اللي فات",
+      "أسماء",
+      "الماء والخضرة والوجه الحسن",
+      "شيخ جاكسون"
+    ]
+  },
+  {
+    "category": "cat-ms99op63-4jhir",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من طاقم الممثلين هذا، ما اسم الفيلم؟",
+    "answer": "مانشستر باي ذا سي",
+    "image": "cat-ms99op63-4jhir/108.jpg",
+    "options": [
+      "ملحمي",
+      "مانشستر باي ذا سي",
+      "جولي وجوليا",
+      "إجازات الربيع"
+    ]
+  }
+]
