@@ -50,7 +50,7 @@ export function BoardCategoryCard({
   return (
     <div
       className={cn(
-        'flex flex-col overflow-hidden rounded-2xl border-2 bg-card/50 backdrop-blur transition-all',
+        'flex flex-col overflow-hidden rounded-2xl border-2 bg-card/80 transition-all',
         allDone
           ? 'border-border/40 opacity-70'
           : 'border-border/60 hover:border-primary/40'
@@ -68,7 +68,7 @@ export function BoardCategoryCard({
           {category.name}
         </h3>
         {allDone && (
-          <div className="absolute right-3 top-3 rounded-full bg-background/80 px-3 py-1 text-xs font-bold text-success backdrop-blur">
+          <div className="absolute right-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-bold text-success">
             ✅ تم إنهاء التصنيف
           </div>
         )}

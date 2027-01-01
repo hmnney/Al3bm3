@@ -59,8 +59,8 @@
   body {
     @apply bg-background text-foreground antialiased;
     font-feature-settings: 'kern';
-    font-family: 'Cairo', 'Tajawal', 'Noto Kufi Arabic', system-ui, -apple-system,
-      'Segoe UI', Roboto, sans-serif;
+    font-family: var(--font-app), 'Tajawal', 'Noto Kufi Arabic', system-ui,
+      -apple-system, 'Segoe UI', Roboto, sans-serif;
     min-height: 100vh;
   }
 }
@@ -201,4 +201,23 @@
 }
 .animate-count-pop {
   animation: count-pop 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Respect reduced-motion: stop ambient/decorative animation */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float,
+  .animate-pulse-glow,
+  .animate-shimmer,
+  .animate-fade-up,
+  .animate-fade-in,
+  .animate-scale-in,
+  .animate-count-pop {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

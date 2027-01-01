@@ -125,7 +125,7 @@ function CategoriesPageInner() {
       {/* Interactive categories */}
       {enabledInteractive.length > 0 && (
         <div className="mt-10">
-          <span className="mb-3 block text-xs font-black uppercase tracking-wider text-primary">
+          <span className="mb-3 block text-xs font-black text-primary">
             تصنيفات تفاعلية
           </span>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -153,7 +153,7 @@ function CategoriesPageInner() {
       {/* Standard categories */}
       <div className="mt-10">
         {enabledInteractive.length > 0 && (
-          <span className="mb-3 block text-xs font-black uppercase tracking-wider text-muted-foreground">
+          <span className="mb-3 block text-xs font-black text-muted-foreground">
             تصنيفات عادية
           </span>
         )}
@@ -200,23 +200,35 @@ function CategoriesPageInner() {
         </div>
       </div>
 
-      {/* Continue */}
-      <div className="mt-12 flex flex-col items-center gap-3">
-        <GameButton
-          size="xl"
-          onClick={handleContinue}
-          disabled={selected.length !== REQUIRED_CATEGORY_COUNT}
-          className="w-full max-w-md"
-        >
-          ابدأ المباراة
-          <ArrowLeft className="h-6 w-6" />
-        </GameButton>
-        {selected.length !== REQUIRED_CATEGORY_COUNT && (
-          <p className="text-sm text-muted-foreground">
-            يجب اختيار {REQUIRED_CATEGORY_COUNT} تصنيفات بالضبط للمتابعة
-          </p>
-        )}
-      </div>
+      {/* Spacer so the sticky bar never covers the last cards */}
+      <div className="h-28" />
+
+      {/* Sticky start bar: visible from the first selection */}
+      {selected.length > 0 && (
+        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border/60 bg-background/95 px-4 py-3 shadow-2xl">
+          <div className="mx-auto flex w-full max-w-3xl items-center gap-4">
+            <div className="flex flex-col">
+              <span className="text-base font-black text-foreground">
+                {selected.length} / {REQUIRED_CATEGORY_COUNT} تصنيفات
+              </span>
+              <span className="text-xs font-semibold text-muted-foreground">
+                {remaining > 0
+                  ? `باقي ${remaining} للبدء`
+                  : 'جاهزون! يلا نبدأ'}
+              </span>
+            </div>
+            <GameButton
+              size="lg"
+              onClick={handleContinue}
+              disabled={selected.length !== REQUIRED_CATEGORY_COUNT}
+              className="ms-auto flex-1 sm:max-w-xs"
+            >
+              ابدأ المباراة
+              <ArrowLeft className="h-6 w-6" />
+            </GameButton>
+          </div>
+        </div>
+      )}
     </PageShell>
   );
 }

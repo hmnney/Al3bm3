@@ -20,11 +20,11 @@ export const GameButton = forwardRef<HTMLButtonElement, GameButtonProps>(
       primary:
         'bg-brand-gradient text-white glow-primary hover:brightness-110 hover:scale-[1.02]',
       secondary:
-        'bg-secondary text-secondary-foreground glow-secondary hover:brightness-110 hover:scale-[1.02]',
+        'bg-[hsl(210_82%_46%)] text-white glow-secondary hover:brightness-110 hover:scale-[1.02]',
       outline:
-        'border-2 border-primary/60 bg-card/40 text-foreground backdrop-blur hover:border-primary hover:bg-primary/10',
+        'border-2 border-primary/60 bg-card/70 text-foreground hover:border-primary hover:bg-primary/10',
       ghost:
-        'bg-card/40 text-muted-foreground backdrop-blur hover:bg-card/80 hover:text-foreground',
+        'bg-card/70 text-muted-foreground hover:bg-card/80 hover:text-foreground',
     };
 
     const sizes: Record<string, string> = {

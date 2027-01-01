@@ -1,6 +1,7 @@
 'use client';
 
 import { cn } from '@/lib/utils';
+import NumberFlow from '@number-flow/react';
 import type { Team } from '@/lib/types';
 import { TEAM_COLOR_MAP } from '@/lib/constants';
 
@@ -20,18 +21,18 @@ export function TeamScoreBadge({ team, side, className }: TeamScoreBadgeProps) {
   return (
     <div
       className={cn(
-        'flex items-center gap-3 rounded-xl border bg-card/70 px-4 py-2 backdrop-blur',
+        'flex items-center gap-3 rounded-xl border bg-card/85 px-4 py-2',
         className
       )}
       style={{ borderColor: `hsl(${color.hsl} / 0.5)` }}
     >
       <div
         className={cn(
-          'flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br text-sm font-black text-white shadow',
+          'flex min-w-[4.5rem] items-center justify-center rounded-lg bg-gradient-to-br px-2 py-1 text-2xl font-black tabular-nums text-white shadow',
           color.gradient
         )}
       >
-        {team.score}
+        <span dir="ltr"><NumberFlow value={team.score} /></span>
       </div>
       <div
         className={cn(

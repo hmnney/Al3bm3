@@ -21,6 +21,8 @@ import {
 } from '@/lib/media';
 import { useCountdownTimer } from '@/hooks/use-countdown-timer';
 import { GameButton } from './game-button';
+import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import NumberFlow from '@number-flow/react';
 import { MediaImage } from './media-image';
 import { AudioPlayer } from './audio-player';
 import { VideoPlayer } from './video-player';
@@ -57,6 +59,7 @@ export function QuestionModal({
   const [revealed, setRevealed] = useState(false);
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const timer = useCountdownTimer(timerSeconds);
+  const reduceMotion = useReducedMotion();
 
   // Auto-start the timer whenever a new question opens, and reset reveal state.
   useEffect(() => {
@@ -109,20 +112,44 @@ export function QuestionModal({
     if (!next) onClose();
   };
 
+  const verdict =
+    revealed && isMC && selectedOption
+      ? selectedOption === mcData?.correctLetter
+        ? 'correct'
+        : 'wrong'
+      : null;
   const timerColor = timer.seconds <= 10 ? 'text-destructive' : 'text-foreground';
   const timerWarn = timer.seconds <= 10;
 
   return (
     <DialogPrimitive.Root open={open} onOpenChange={handleOpenChange}>
       <DialogPrimitive.Portal>
-        <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-background/70 backdrop-blur-xl data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0" />
+        <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-background/85 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0" />
         <DialogPrimitive.Content
           className={cn(
             'fixed inset-0 z-50 flex flex-col bg-transparent p-4 outline-none sm:p-8',
             'data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0'
           )}
         >
-          <div className="mx-auto flex h-full w-full max-w-5xl flex-col overflow-hidden rounded-3xl border-2 bg-card/90 backdrop-blur-xl">
+          <motion.div
+            initial={reduceMotion ? false : { opacity: 0, scale: 0.94, y: 24 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ type: 'spring', stiffness: 260, damping: 26 }}
+            className="relative mx-auto flex h-full w-full max-w-5xl flex-col overflow-hidden rounded-3xl border-2 bg-card"
+          >
+            <AnimatePresence>
+              {verdict && (
+                <motion.div
+                  key={verdict}
+                  aria-hidden
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: [0, 0.22, 0] }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: reduceMotion ? 0.01 : 0.9, ease: 'easeOut' }}
+                  className={`pointer-events-none absolute inset-0 z-20 ${verdict === 'correct' ? 'bg-success' : 'bg-destructive'}`}
+                />
+              )}
+            </AnimatePresence>
             {/* ---- Top section ---- */}
             <div className="flex shrink-0 items-center justify-between gap-4 border-b border-border/60 px-5 py-4 sm:px-8">
               {/* Left: large timer */}
@@ -137,6 +164,12 @@ export function QuestionModal({
                 >
                   {formatMMSS(timer.seconds)}
                 </span>
+                <div className="h-1.5 w-24 overflow-hidden rounded-full bg-muted/50" aria-hidden>
+                  <div
+                    className={`h-full rounded-full transition-all duration-1000 ease-linear ${timerWarn ? 'bg-destructive' : 'bg-brand-gradient'}`}
+                    style={{ width: `${timerSeconds ? Math.max(0, Math.min(100, (timer.seconds / timerSeconds) * 100)) : 0}%` }}
+                  />
+                </div>
                 <span className="text-xs font-semibold text-muted-foreground">
                   الوقت المتبقي
                 </span>
@@ -151,7 +184,7 @@ export function QuestionModal({
                   className="text-base font-semibold sm:text-lg"
                   style={{ color: `hsl(${currentColor.hsl})` }}
                 >
-                  {currentTeam.score} نقطة
+                  <span dir="ltr"><NumberFlow value={currentTeam.score} /></span> نقطة
                 </span>
               </div>
 
@@ -453,7 +486,7 @@ export function QuestionModal({
                 ) : (
                   <div className="flex w-full max-w-3xl flex-col items-center gap-6 animate-scale-in">
                     <div className="w-full rounded-2xl border-2 border-success/40 bg-success/10 px-6 py-5 text-center">
-                      <p className="text-xs font-bold uppercase tracking-wider text-success">
+                      <p className="text-xs font-bold text-success">
                         الإجابة
                       </p>
                       <p className="mt-1 text-xl font-bold text-foreground sm:text-2xl">
@@ -511,7 +544,7 @@ export function QuestionModal({
                 إغلاق النافذة لا يُعيد المؤقت — استخدموا زر الإعادة
               </p>
             </div>
-          </div>
+          </motion.div>
         </DialogPrimitive.Content>
       </DialogPrimitive.Portal>
     </DialogPrimitive.Root>
@@ -536,7 +569,7 @@ function TimerCtrl({
       disabled={disabled}
       aria-label={label}
       className={cn(
-        'flex h-10 w-10 items-center justify-center rounded-lg border border-border/60 bg-background/60 text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30 disabled:hover:bg-background/60',
+        'flex h-12 w-12 items-center justify-center rounded-xl border border-border/60 bg-background/60 text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30 disabled:hover:bg-background/60',
         'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
       )}
     >

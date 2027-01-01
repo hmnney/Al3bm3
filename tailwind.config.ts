@@ -10,16 +10,16 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['var(--font-cairo)', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-app)', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic':
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
         'brand-gradient':
-          'linear-gradient(135deg, hsl(271 91% 65%) 0%, hsl(217 91% 60%) 100%)',
+          'linear-gradient(135deg, hsl(271 78% 53%) 0%, hsl(217 85% 48%) 100%)',
         'brand-gradient-soft':
-          'linear-gradient(135deg, hsl(271 91% 65% / 0.15) 0%, hsl(217 91% 60% / 0.15) 100%)',
+          'linear-gradient(135deg, hsl(271 78% 53% / 0.15) 0%, hsl(217 85% 48% / 0.15) 100%)',
       },
       borderRadius: {
         lg: 'var(--radius)',

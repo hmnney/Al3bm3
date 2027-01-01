@@ -8,9 +8,12 @@ import { GameButton } from '@/components/game/game-button';
 import { useGame } from '@/components/providers/game-provider';
 import { CATEGORY_MAP } from '@/lib/constants';
 import { cn } from '@/lib/utils';
+import { motion, useReducedMotion } from 'motion/react';
+import NumberFlow from '@number-flow/react';
 
 export default function SummaryPage() {
   const router = useRouter();
+  const reduceMotion = useReducedMotion();
   const { state, resetToHome } = useGame();
 
   const [team1, team2] = state.teams;
@@ -64,22 +67,32 @@ export default function SummaryPage() {
       {/* Winner banner */}
       <div className="mx-auto mt-10 w-full max-w-3xl">
         {winner ? (
-          <div className="flex flex-col items-center gap-3 rounded-3xl border-2 border-primary/50 bg-card/60 p-8 text-center backdrop-blur glow-primary animate-scale-in">
+          <motion.div
+            initial={reduceMotion ? false : { opacity: 0, scale: 0.92, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ type: 'spring', stiffness: 220, damping: 22 }}
+            className="relative flex flex-col items-center gap-3 overflow-hidden rounded-3xl border-2 border-primary/50 bg-card/70 p-8 text-center glow-primary"
+          >
+            {!reduceMotion && <ConfettiLite />}
             <Trophy className="h-14 w-14 text-primary animate-float" />
-            <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
+            <p className="text-sm font-bold text-muted-foreground">
               الفائز
             </p>
             <h2 className="bg-gradient-to-l from-primary via-primary-glow to-secondary bg-clip-text text-4xl font-black text-transparent sm:text-5xl">
               {winner.name}
             </h2>
             <p className="text-lg font-bold text-foreground">
-              النتيجة النهائية: {winner.score} نقطة
+              النتيجة النهائية:{' '}
+              <span dir="ltr">
+                <NumberFlow value={winner.score} />
+              </span>{' '}
+              نقطة
             </p>
-          </div>
+          </motion.div>
         ) : (
           <div className="flex flex-col items-center gap-3 rounded-3xl border-2 border-secondary/50 bg-card/60 p-8 text-center backdrop-blur glow-secondary animate-scale-in">
             <Users className="h-14 w-14 text-secondary animate-float" />
-            <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
+            <p className="text-sm font-bold text-muted-foreground">
               النتيجة
             </p>
             <h2 className="text-4xl font-black text-foreground sm:text-5xl">
@@ -216,8 +229,8 @@ function TeamSummaryCard({
     <div className={cn('rounded-2xl border-2 p-6 text-center', accent)}>
       {isWinner && <Trophy className="mx-auto mb-2 h-7 w-7 text-primary" />}
       <h3 className="text-2xl font-black text-foreground">{name}</h3>
-      <p className="mt-2 text-5xl font-black tabular-nums text-foreground">
-        {score}
+      <p dir="ltr" className="mt-2 text-5xl font-black tabular-nums text-foreground">
+        <NumberFlow value={score} />
       </p>
       <p className="mt-1 text-sm font-semibold text-muted-foreground">
         {correct} إجابة صحيحة
@@ -249,6 +262,30 @@ function StatCard({
         {value}
       </span>
       <span className="text-xs font-semibold">{label}</span>
+    </div>
+  );
+}
+
+function ConfettiLite() {
+  const pieces = Array.from({ length: 28 }, (_, i) => i);
+  const colors = ['#a78bfa', '#60a5fa', '#34d399', '#fbbf24', '#f472b6'];
+  return (
+    <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+      {pieces.map((i) => (
+        <motion.span
+          key={i}
+          initial={{ y: -16, x: 0, opacity: 0, rotate: 0 }}
+          animate={{
+            y: 340,
+            x: ((i * 37) % 61) - 30,
+            opacity: [0, 1, 1, 0],
+            rotate: (i % 2 ? 1 : -1) * 260,
+          }}
+          transition={{ duration: 2.4 + (i % 5) * 0.25, delay: (i % 7) * 0.12, ease: 'easeOut' }}
+          className="absolute top-0 h-2.5 w-1.5 rounded-sm"
+          style={{ left: `${(i * 100) / pieces.length}%`, backgroundColor: colors[i % colors.length] }}
+        />
+      ))}
     </div>
   );
 }
