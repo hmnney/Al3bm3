@@ -23,11 +23,11 @@ export function SectionHeader({
   return (
     <header className={cn('flex flex-col items-center text-center', className)}>
       {typeof step === 'number' && typeof totalSteps === 'number' && (
-        <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold text-primary">
+        <div className="mb-4 inline-flex items-center gap-2 rounded-full border-2 border-foreground bg-warning px-4 py-1.5 text-xs font-black text-foreground brutal-sm">
           <span>خطوة {step} من {totalSteps}</span>
         </div>
       )}
-      <h1 className="bg-gradient-to-l from-primary via-primary-glow to-secondary bg-clip-text text-4xl font-black leading-tight text-transparent sm:text-5xl md:text-6xl">
+      <h1 className="text-4xl font-black leading-tight text-foreground sm:text-5xl md:text-6xl">
         {title}
       </h1>
       {subtitle && (

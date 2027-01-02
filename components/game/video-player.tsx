@@ -86,7 +86,7 @@ export function VideoPlayer({ src, className, blur }: VideoPlayerProps) {
       aria-label={label}
       className="group relative z-20 flex flex-col items-center gap-3 focus-visible:outline-none"
     >
-      <span className="flex h-20 w-20 items-center justify-center rounded-full bg-brand-gradient text-white shadow-lg transition-transform group-hover:scale-110 group-focus-visible:ring-2 group-focus-visible:ring-ring">
+      <span className="flex h-20 w-20 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-transform group-hover:scale-110 group-focus-visible:ring-2 group-focus-visible:ring-ring">
         {icon}
       </span>
       <span className="text-base font-black text-foreground">{label}</span>
@@ -98,7 +98,7 @@ export function VideoPlayer({ src, className, blur }: VideoPlayerProps) {
     return (
       <div
         className={cn(
-          'relative flex aspect-video w-full flex-col items-center justify-center gap-3 overflow-hidden rounded-2xl border-2 border-border/60 bg-gradient-to-br from-background/60 to-muted/40 backdrop-blur',
+          'relative flex aspect-video w-full flex-col items-center justify-center gap-3 overflow-hidden rounded-2xl border-2 border-foreground bg-gradient-to-br from-background/60 to-muted/40',
           className
         )}
       >
@@ -119,7 +119,7 @@ export function VideoPlayer({ src, className, blur }: VideoPlayerProps) {
   return (
     <div
       className={cn(
-        'relative aspect-video w-full overflow-hidden rounded-2xl border-2 border-border/60 bg-black',
+        'relative aspect-video w-full overflow-hidden rounded-2xl border-2 border-foreground bg-black',
         className
       )}
       onContextMenu={(e) => e.preventDefault()}
@@ -169,7 +169,7 @@ export function VideoPlayer({ src, className, blur }: VideoPlayerProps) {
         className={cn(
           'absolute inset-0 z-10',
           blur &&
-            'flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-background via-muted/80 to-background backdrop-blur-2xl'
+            'flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-background via-muted/80 to-background-2xl'
         )}
       >
         {blur && status !== 'ended' && (

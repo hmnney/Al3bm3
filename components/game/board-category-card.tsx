@@ -1,7 +1,7 @@
 'use client';
 
 import { cn } from '@/lib/utils';
-import type { Category, QuestionSlot, Team } from '@/lib/types';
+import type { AnswerRecord, Category, QuestionSlot, Team } from '@/lib/types';
 import { POINT_VALUES, TEAM_COLOR_MAP } from '@/lib/constants';
 import { CategoryArt } from './category-art';
 import { PointButton } from './point-button';
@@ -10,6 +10,7 @@ interface BoardCategoryCardProps {
   category: Category;
   slots: QuestionSlot[];
   teams: [Team, Team];
+  answerHistory?: AnswerRecord[];
   onAnswer: (
     categoryId: Category['id'],
     points: QuestionSlot['points'],
@@ -30,6 +31,7 @@ export function BoardCategoryCard({
   category,
   slots,
   teams,
+  answerHistory = [],
   onAnswer,
 }: BoardCategoryCardProps) {
   const [team1, team2] = teams;
@@ -46,14 +48,21 @@ export function BoardCategoryCard({
     );
 
   const allDone = slots.every((s) => s.completed);
+  const resultFor = (points: number, team: QuestionSlot['team']) => {
+    const rec = [...answerHistory].reverse().find(
+      (r) => r.categoryId === category.id && r.points === points && r.slotTeam === team
+    );
+    if (!rec) return undefined;
+    if (!rec.winnerTeamId) return 'none' as const;
+    const winner = teams.find((t) => t.id === rec.winnerTeamId);
+    return winner ? TEAM_COLOR_MAP[winner.colorId].hsl : ('none' as const);
+  };
 
   return (
     <div
       className={cn(
-        'flex flex-col overflow-hidden rounded-2xl border-2 bg-card/80 transition-all',
-        allDone
-          ? 'border-border/40 opacity-70'
-          : 'border-border/60 hover:border-primary/40'
+        'flex flex-col overflow-hidden rounded-3xl bg-card brutal transition-all',
+        allDone ? 'opacity-80' : ''
       )}
     >
       {/* Header */}
@@ -63,12 +72,12 @@ export function BoardCategoryCard({
           large
           className="h-20 w-full rounded-none sm:h-24"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-card via-card/40 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-black/70 to-transparent" />
         <h3 className="absolute bottom-3 right-4 left-4 text-center text-lg font-black text-white drop-shadow-lg sm:text-xl">
           {category.name}
         </h3>
         {allDone && (
-          <div className="absolute right-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-bold text-success">
+          <div className="absolute right-3 top-3 rounded-full border-2 border-foreground bg-success px-3 py-1 text-xs font-black text-white">
             ✅ تم إنهاء التصنيف
           </div>
         )}
@@ -83,6 +92,7 @@ export function BoardCategoryCard({
               key={`t1-${points}`}
               points={points}
               completed={isCompleted(points, 'team-1')}
+              resultHsl={resultFor(points, 'team-1')}
               teamHsl={team1Color.hsl}
               onClick={() => onAnswer(category.id, points, 'team-1')}
             />
@@ -95,6 +105,7 @@ export function BoardCategoryCard({
               key={`t2-${points}`}
               points={points}
               completed={isCompleted(points, 'team-2')}
+              resultHsl={resultFor(points, 'team-2')}
               teamHsl={team2Color.hsl}
               onClick={() => onAnswer(category.id, points, 'team-2')}
             />

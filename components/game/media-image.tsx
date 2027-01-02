@@ -83,7 +83,7 @@ export function MediaImage({
 
       {enlarged && (
         <div
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-background/90 backdrop-blur-xl p-4 sm:p-8"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-background/90-xl p-4 sm:p-8"
           onClick={() => setEnlarged(false)}
         >
           <img

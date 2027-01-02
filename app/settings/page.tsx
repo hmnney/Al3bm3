@@ -12,7 +12,10 @@ import {
   ListChecks,
   Maximize2,
   Minimize2,
-  Moon,
+  PauseCircle,
+  BellRing,
+  Tv,
+  TrendingDown,
   Eye,
   RotateCcw,
 } from 'lucide-react';
@@ -61,12 +64,12 @@ function ToggleRow({
   return (
     <div
       className={cn(
-        'flex items-center justify-between gap-4 rounded-2xl border border-border/60 bg-card/50 p-5 backdrop-blur transition-all hover:border-primary/30',
+        'flex items-center justify-between gap-4 rounded-3xl bg-card p-5 brutal',
         disabled && 'opacity-60'
       )}
     >
       <div className="flex items-center gap-4">
-        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-gradient-soft text-primary">
+        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-soft text-primary">
           <Icon className="h-5 w-5" />
         </div>
         <div>
@@ -106,9 +109,9 @@ export default function SettingsPage() {
 
       <div className="mx-auto mt-10 flex w-full max-w-2xl flex-col gap-6">
         {/* ---- Question time presets ---- */}
-        <section className="rounded-2xl border border-border/60 bg-card/50 p-6 backdrop-blur">
+        <section className="rounded-3xl bg-card p-6 brutal">
           <div className="mb-4 flex items-center gap-4">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-gradient-soft text-primary">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-soft text-primary">
               <Timer className="h-5 w-5" />
             </div>
             <div>
@@ -120,7 +123,7 @@ export default function SettingsPage() {
               </p>
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
+          <div className="grid grid-cols-4 gap-2.5">
             {TIMER_PRESETS.map((sec) => {
               const active = settings.perQuestionSeconds === sec;
               return (
@@ -132,11 +135,9 @@ export default function SettingsPage() {
                   }
                   aria-pressed={active}
                   className={cn(
-                    'flex flex-col items-center gap-1 rounded-xl border-2 px-3 py-4 font-black transition-all',
+                    'flex flex-col items-center gap-1 rounded-2xl px-3 py-4 font-black transition-all',
                     'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                    active
-                      ? 'border-primary bg-primary/15 text-primary glow-primary'
-                      : 'border-border/60 bg-background/40 text-muted-foreground hover:border-primary/40 hover:text-foreground'
+                    active ? 'bg-primary text-white brutal-sm' : 'bg-card text-foreground brutal-sm hover:-translate-y-0.5'
                   )}
                 >
                   <span className="text-2xl tabular-nums">{sec}</span>
@@ -165,6 +166,34 @@ export default function SettingsPage() {
             description="تبديل الفريق تلقائياً بعد كل سؤال"
             checked={settings.autoSwitchTurn}
             onToggle={(v) => updateSettings({ autoSwitchTurn: v })}
+          />
+          <ToggleRow
+            icon={PauseCircle}
+            title="إيقاف المؤقت عند إظهار الإجابة"
+            description="يوقف العد تلقائياً أول ما تنكشف الإجابة"
+            checked={settings.autoPauseOnReveal}
+            onToggle={(v) => updateSettings({ autoPauseOnReveal: v })}
+          />
+          <ToggleRow
+            icon={BellRing}
+            title="تنبيه صوتي عند انتهاء الوقت"
+            description="صوت تنبيه إذا خلص مؤقت السؤال"
+            checked={settings.timeUpSound}
+            onToggle={(v) => updateSettings({ timeUpSound: v })}
+          />
+          <ToggleRow
+            icon={Tv}
+            title="وضع التلفزيون"
+            description="خطوط وأزرار أكبر تنقرأ من بعيد"
+            checked={settings.tvMode}
+            onToggle={(v) => updateSettings({ tvMode: v })}
+          />
+          <ToggleRow
+            icon={TrendingDown}
+            title="نقاط سالبة عند الخطأ"
+            description="ينخصم من الفريق صاحب الدور قيمة السؤال إذا ما جاوب صح"
+            checked={settings.negativePoints}
+            onToggle={(v) => updateSettings({ negativePoints: v })}
           />
           <ToggleRow
             icon={ListChecks}
@@ -196,21 +225,6 @@ export default function SettingsPage() {
           />
         </section>
 
-        {/* ---- Appearance ---- */}
-        <section className="flex flex-col gap-4">
-          <h4 className="px-1 text-sm font-bold text-muted-foreground">
-            المظهر
-          </h4>
-          <ToggleRow
-            icon={Moon}
-            title="الوضع الداكن"
-            description="ميزة قادمة — الوضع الداكن للتطبيق"
-            checked={settings.darkMode}
-            onToggle={(v) => updateSettings({ darkMode: v })}
-            disabled
-          />
-        </section>
-
         {/* ---- Audio ---- */}
         <section className="flex flex-col gap-4">
           <h4 className="px-1 text-sm font-bold text-muted-foreground">
@@ -237,9 +251,9 @@ export default function SettingsPage() {
           <h4 className="px-1 text-sm font-bold text-muted-foreground">
             الأسئلة المشاهدة
           </h4>
-          <div className="flex items-center justify-between gap-4 rounded-2xl border border-border/60 bg-card/50 p-5 backdrop-blur transition-all hover:border-primary/30">
+          <div className="flex items-center justify-between gap-4 rounded-3xl bg-card p-5 brutal">
             <div className="flex items-center gap-4">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-gradient-soft text-primary">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-soft text-primary">
                 <Eye className="h-5 w-5" />
               </div>
               <div>
@@ -257,7 +271,7 @@ export default function SettingsPage() {
                 <button
                   type="button"
                   disabled={seenCount === 0}
-                  className="flex shrink-0 items-center gap-2 rounded-xl border-2 border-border/60 bg-background/40 px-4 py-2.5 text-sm font-bold text-muted-foreground transition-all hover:border-destructive/50 hover:text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
+                  className="flex shrink-0 items-center gap-2 rounded-xl border-2 border-foreground bg-card px-4 py-2.5 text-sm font-bold text-muted-foreground transition-all hover:border-destructive/50 hover:text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   <RotateCcw className="h-4 w-4" />
                   تصفير الأسئلة المشاهدة

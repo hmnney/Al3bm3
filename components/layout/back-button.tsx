@@ -27,7 +27,7 @@ export function BackButton({ href, label = 'رجوع', className }: BackButtonPr
         router.push(href);
       }}
       className={cn(
-        'group inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/40 px-4 py-2 text-sm font-semibold text-muted-foreground backdrop-blur transition-all hover:border-primary/50 hover:bg-card/70 hover:text-foreground',
+        'group inline-flex items-center gap-2 rounded-full bg-card px-4 py-2 text-sm font-black text-foreground brutal-btn',
         className
       )}
     >

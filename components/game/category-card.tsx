@@ -32,16 +32,16 @@ export function CategoryCard({
       disabled={disabled && !selected}
       aria-pressed={selected}
       className={cn(
-        'group relative flex flex-col overflow-hidden rounded-2xl border-2 bg-card/60 text-right transition-all duration-300',
-        'hover:-translate-y-1 hover:shadow-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+        'group relative flex aspect-square flex-col overflow-hidden rounded-2xl bg-card text-right brutal-sm transition-all duration-200',
+        'hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning',
         selected
-          ? 'border-primary glow-primary'
-          : 'border-border/60 hover:border-primary/50',
-        disabled && !selected && 'cursor-not-allowed opacity-40'
+          ? '-translate-y-1 bg-warning/25'
+          : '',
+        disabled && !selected && 'cursor-not-allowed opacity-40 grayscale'
       )}
     >
       {/* Art */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden">
+      <div className="relative min-h-0 w-full flex-1 overflow-hidden border-b-[3px] border-foreground">
         <CategoryArt
           category={category}
           className="h-full w-full transition-transform duration-500 group-hover:scale-105"
@@ -49,8 +49,8 @@ export function CategoryCard({
 
         {/* Selected overlay + number badge */}
         {selected && (
-          <div className="absolute inset-0 flex items-center justify-center bg-primary/30 backdrop-blur-[2px]">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-gradient text-lg font-black text-white shadow-lg animate-count-pop">
+          <div className="absolute inset-0 bg-warning/20">
+            <div className="absolute right-2 top-2 flex h-9 w-9 items-center justify-center rounded-full border-[3px] border-foreground bg-primary text-base font-black text-white animate-count-pop">
               {typeof selectionIndex === 'number' ? selectionIndex + 1 : <Check className="h-5 w-5" />}
             </div>
           </div>
@@ -58,18 +58,18 @@ export function CategoryCard({
 
         {/* Disabled "limit reached" hint */}
         {disabled && !selected && (
-          <div className="absolute inset-0 flex items-center justify-center bg-background/50 text-xs font-semibold text-muted-foreground">
+          <div className="absolute inset-0 flex items-center justify-center bg-card text-xs font-black text-foreground">
             اكتمل العدد
           </div>
         )}
       </div>
 
       {/* Body */}
-      <div className="flex flex-1 flex-col gap-1 p-3">
-        <h3 className="text-base font-bold leading-snug text-foreground">
+      <div className="flex flex-col gap-0.5 p-2.5">
+        <h3 className="text-sm font-black leading-tight sm:text-base text-foreground">
           {category.name}
         </h3>
-        <p className="text-sm text-muted-foreground">{category.description}</p>
+        <p className="hidden text-xs text-muted-foreground line-clamp-1 lg:block">{category.description}</p>
       </div>
     </button>
   );

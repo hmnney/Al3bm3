@@ -18,13 +18,13 @@ export const GameButton = forwardRef<HTMLButtonElement, GameButtonProps>(
   ({ className, variant = 'primary', size = 'md', ...props }, ref) => {
     const variants: Record<string, string> = {
       primary:
-        'bg-brand-gradient text-white glow-primary hover:brightness-110 hover:scale-[1.02]',
+        'bg-primary text-white brutal-btn',
       secondary:
-        'bg-[hsl(210_82%_46%)] text-white glow-secondary hover:brightness-110 hover:scale-[1.02]',
+        'bg-secondary text-white brutal-btn',
       outline:
-        'border-2 border-primary/60 bg-card/70 text-foreground hover:border-primary hover:bg-primary/10',
+        'bg-card text-foreground brutal-btn',
       ghost:
-        'bg-card/70 text-muted-foreground hover:bg-card/80 hover:text-foreground',
+        'bg-card text-muted-foreground brutal-btn',
     };
 
     const sizes: Record<string, string> = {
@@ -38,7 +38,7 @@ export const GameButton = forwardRef<HTMLButtonElement, GameButtonProps>(
       <button
         ref={ref}
         className={cn(
-          'inline-flex items-center justify-center gap-2 rounded-full font-bold tracking-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-40 disabled:hover:scale-100 active:scale-[0.98]',
+          'inline-flex items-center justify-center gap-2 rounded-2xl font-black tracking-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-40 disabled:hover:scale-100 active:scale-[0.98]',
           variants[variant],
           sizes[size],
           className

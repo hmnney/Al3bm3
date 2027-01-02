@@ -75,7 +75,7 @@ export default function RoulettePage() {
             onKeyDown={(e) => e.key === 'Enter' && addPlayer()}
             placeholder="اكتب اسم اللاعب"
             maxLength={20}
-            className="h-12 border-2 bg-background/60 text-lg font-semibold"
+            className="h-12 border-[3px] border-foreground bg-card text-lg font-black"
           />
           <GameButton size="md" onClick={addPlayer} disabled={!nameInput.trim()}>
             <UserPlus className="h-5 w-5" />
@@ -93,9 +93,9 @@ export default function RoulettePage() {
           {players.map((p, i) => (
             <div
               key={p.id}
-              className="group inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/60 py-1.5 pl-2 pr-4 text-sm font-semibold backdrop-blur animate-scale-in"
+              className="group inline-flex items-center gap-2 rounded-full border border-foreground bg-card py-1.5 pl-2 pr-4 text-sm font-semibold animate-scale-in"
             >
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-gradient text-xs font-black text-white">
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary text-xs font-black text-white">
                 {i + 1}
               </span>
               {p.name}
@@ -114,14 +114,14 @@ export default function RoulettePage() {
       {/* Spin wheel */}
       <div className="mx-auto mt-12 flex w-full max-w-md flex-col items-center">
         <div
-          className={`relative flex h-56 w-56 items-center justify-center rounded-full border-4 border-primary/40 bg-card/40 backdrop-blur ${
+          className={`relative flex h-56 w-56 items-center justify-center rounded-full border-4 border-primary/40 bg-card ${
             spinning ? 'animate-spin' : ''
           }`}
           style={spinning ? { animationDuration: '1.2s' } : undefined}
         >
           {/* Wheel segments */}
           <div className="absolute inset-3 rounded-full bg-gradient-conic from-primary via-secondary to-primary-glow opacity-80" />
-          <div className="absolute inset-6 rounded-full bg-card/90 backdrop-blur" />
+          <div className="absolute inset-6 rounded-full bg-card/90" />
           <Dices
             className={`relative h-20 w-20 text-primary ${spinning ? 'animate-pulse' : ''}`}
           />
@@ -155,21 +155,21 @@ export default function RoulettePage() {
             تم تقسيم اللاعبين!
           </div>
           <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
-            <div className="rounded-2xl border-2 border-primary/40 bg-primary/5 p-5">
+            <div className="rounded-3xl bg-card p-5 brutal">
               <h3 className="mb-3 text-lg font-black text-primary">الفريق الأول</h3>
               <ul className="flex flex-col gap-2">
                 {result.team1.map((p) => (
-                  <li key={p.id} className="rounded-lg bg-card/60 px-4 py-2 font-semibold backdrop-blur">
+                  <li key={p.id} className="rounded-lg bg-card px-4 py-2 font-semibold">
                     {p.name}
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border-2 border-secondary/40 bg-secondary/5 p-5">
+            <div className="rounded-3xl bg-card p-5 brutal">
               <h3 className="mb-3 text-lg font-black text-secondary">الفريق الثاني</h3>
               <ul className="flex flex-col gap-2">
                 {result.team2.map((p) => (
-                  <li key={p.id} className="rounded-lg bg-card/60 px-4 py-2 font-semibold backdrop-blur">
+                  <li key={p.id} className="rounded-lg bg-card px-4 py-2 font-semibold">
                     {p.name}
                   </li>
                 ))}

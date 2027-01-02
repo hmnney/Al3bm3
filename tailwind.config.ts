@@ -17,9 +17,9 @@ const config: Config = {
         'gradient-conic':
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
         'brand-gradient':
-          'linear-gradient(135deg, hsl(271 78% 53%) 0%, hsl(217 85% 48%) 100%)',
+          'linear-gradient(135deg, #C9330E 0%, #C9330E 100%)',
         'brand-gradient-soft':
-          'linear-gradient(135deg, hsl(271 78% 53% / 0.15) 0%, hsl(217 85% 48% / 0.15) 100%)',
+          'linear-gradient(135deg, hsl(11 87% 42% / 0.12) 0%, hsl(11 87% 42% / 0.12) 100%)',
       },
       borderRadius: {
         lg: 'var(--radius)',

@@ -4,48 +4,37 @@
 
 @layer base {
   :root {
-    /* Brand palette — purple / dark blue */
-    --background: 232 28% 8%;
-    --background-soft: 232 25% 11%;
-    --foreground: 220 20% 94%;
-
-    --card: 232 22% 13%;
-    --card-foreground: 0 0% 98%;
-    --card-elevated: 232 22% 17%;
-
-    --popover: 232 22% 13%;
-    --popover-foreground: 0 0% 98%;
-
-    --primary: 258 68% 70%;
+    /* نظيف وجريء — light sandy, burnt orange-red, black borders */
+    --background: 43 38% 94%;          /* #F5F2EA */
+    --background-soft: 43 32% 90%;
+    --foreground: 240 7% 10%;          /* #16161A */
+    --card: 0 0% 100%;
+    --card-foreground: 240 7% 10%;
+    --card-elevated: 0 0% 100%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 7% 10%;
+    --primary: 11 87% 42%;             /* #C9330E */
     --primary-foreground: 0 0% 100%;
-
-    --primary-glow: 266 72% 74%;
-    --secondary: 210 72% 64%;
+    --primary-glow: 11 87% 42%;
+    --secondary: 224 76% 48%;          /* #1D4ED8 team blue */
     --secondary-foreground: 0 0% 100%;
-
-    --accent: 210 72% 64%;
+    --accent: 337 79% 43%;             /* #C2185B team pink */
     --accent-foreground: 0 0% 100%;
-
-    --muted: 232 18% 19%;
-    --muted-foreground: 220 14% 70%;
-
-    --destructive: 4 72% 62%;
-    --destructive-foreground: 0 0% 98%;
-
-    --success: 152 55% 48%;
-    --warning: 38 80% 56%;
-
-    --border: 232 18% 22%;
-    --input: 232 18% 24%;
-    --ring: 258 68% 70%;
-
-    --chart-1: 271 91% 65%;
-    --chart-2: 217 91% 60%;
-    --chart-3: 142 71% 45%;
-    --chart-4: 38 92% 50%;
-    --chart-5: 330 81% 60%;
-
-    --radius: 0.75rem;
+    --muted: 43 25% 88%;
+    --muted-foreground: 240 6% 32%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 60% 32%;
+    --warning: 38 90% 42%;
+    --border: 240 7% 10%;
+    --input: 240 7% 10%;
+    --ring: 11 87% 42%;
+    --chart-1: 11 87% 42%;
+    --chart-2: 224 76% 48%;
+    --chart-3: 337 79% 43%;
+    --chart-4: 38 92% 45%;
+    --chart-5: 152 60% 35%;
+    --radius: 1rem;
   }
 }
 
@@ -67,34 +56,26 @@
 
 @layer utilities {
   .text-glow {
-    text-shadow: 0 0 24px hsl(var(--primary) / 0.35),
-      0 0 48px hsl(var(--primary) / 0.18);
+    text-shadow: 3px 3px 0 hsl(var(--warning) / 0.55);
   }
   .text-glow-blue {
-    text-shadow: 0 0 24px hsl(var(--secondary) / 0.35),
-      0 0 48px hsl(var(--secondary) / 0.18);
+    text-shadow: 3px 3px 0 hsl(var(--accent) / 0.35);
   }
   .glow-primary {
-    box-shadow: 0 0 0 1px hsl(var(--primary) / 0.4),
-      0 8px 32px -12px hsl(var(--primary) / 0.45);
+    box-shadow: 5px 5px 0 #16161a;
   }
   .glow-secondary {
-    box-shadow: 0 0 0 1px hsl(var(--secondary) / 0.4),
-      0 8px 32px -12px hsl(var(--secondary) / 0.4);
+    box-shadow: 5px 5px 0 #16161a;
   }
   .bg-grid {
-    background-image: linear-gradient(
-        to right,
-        hsl(var(--foreground) / 0.04) 1px,
-        transparent 1px
-      ),
-      linear-gradient(
-        to bottom,
-        hsl(var(--foreground) / 0.04) 1px,
-        transparent 1px
-      );
-    background-size: 48px 48px;
+    background-image: radial-gradient(hsl(var(--foreground) / 0.14) 1.5px, transparent 1.5px);
+    background-size: 26px 26px;
   }
+  .brutal { border: 3px solid #16161a; box-shadow: 6px 6px 0 #16161a; }
+  .brutal-sm { border: 2.5px solid #16161a; box-shadow: 4px 4px 0 #16161a; }
+  .brutal-btn { border: 3px solid #16161a; box-shadow: 5px 5px 0 #16161a; transition: transform .15s, box-shadow .15s; }
+  .brutal-btn:hover { transform: translate(-2px,-2px); box-shadow: 7px 7px 0 #16161a; }
+  .brutal-btn:active { transform: translate(3px,3px); box-shadow: 2px 2px 0 #16161a; }
   .scrollbar-thin {
     scrollbar-width: thin;
     scrollbar-color: hsl(var(--primary) / 0.4) transparent;
@@ -221,3 +202,7 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* TV mode: bigger everything, readable across the room */
+html.tv-mode { font-size: 21px; }
+html.tv-mode body { letter-spacing: 0; }

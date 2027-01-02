@@ -41,13 +41,13 @@ export function createDefaultTeams(): [Team, Team] {
     {
       id: 'team-1',
       name: DEFAULT_TEAM_NAMES[0],
-      colorId: 'purple',
+      colorId: 'blue',
       score: 0,
     },
     {
       id: 'team-2',
       name: DEFAULT_TEAM_NAMES[1],
-      colorId: 'blue',
+      colorId: 'rose',
       score: 0,
     },
   ];
@@ -67,17 +67,21 @@ export function createDefaultState(): GameState {
     settings: {
       soundEnabled: true,
       musicEnabled: true,
-      perQuestionSeconds: 30,
+      perQuestionSeconds: 60,
       confirmEndMatch: true,
       autoSwitchTurn: true,
       showCompletedCounter: true,
       largeTimer: true,
       darkMode: false,
+      autoPauseOnReveal: true,
+      timeUpSound: true,
+      tvMode: false,
+      negativePoints: false,
     },
   };
 }
 
-export const TIMER_PRESETS: TimerPresetSeconds[] = [30, 45, 60, 90, 120];
+export const TIMER_PRESETS: TimerPresetSeconds[] = [30, 60, 120, 180];
 
 /** Stable id generator for roulette players (no DB involved). */
 export function createPlayerId(): string {

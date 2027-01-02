@@ -112,7 +112,7 @@ export interface RouletteAssignment {
   team2: RoulettePlayer[];
 }
 
-export type TimerPresetSeconds = 30 | 45 | 60 | 90 | 120;
+export type TimerPresetSeconds = 30 | 60 | 120 | 180;
 
 export interface GameSettings {
   soundEnabled: boolean;
@@ -123,6 +123,10 @@ export interface GameSettings {
   showCompletedCounter: boolean;
   largeTimer: boolean;
   darkMode: boolean;
+  autoPauseOnReveal: boolean;
+  timeUpSound: boolean;
+  tvMode: boolean;
+  negativePoints: boolean;
 }
 
 /** One resolved question, used to build the match summary stats. */
