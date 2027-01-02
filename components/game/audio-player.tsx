@@ -124,7 +124,7 @@ export function AudioPlayer({ src, label = 'صوت', className }: AudioPlayerPro
   return (
     <div
       className={cn(
-        'flex w-full items-center gap-4 rounded-2xl border-2 border-border/60 bg-background/40 px-5 py-4 backdrop-blur',
+        'flex w-full items-center gap-4 rounded-2xl border-2 border-foreground bg-card px-5 py-4',
         className
       )}
     >
@@ -137,7 +137,7 @@ export function AudioPlayer({ src, label = 'صوت', className }: AudioPlayerPro
         onClick={togglePlay}
         aria-label={playing ? 'إيقاف' : 'تشغيل'}
         className={cn(
-          'flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-gradient text-white shadow-lg transition-all hover:scale-105 active:scale-95',
+          'flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-all hover:scale-105 active:scale-95',
           'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
         )}
       >
@@ -166,7 +166,7 @@ export function AudioPlayer({ src, label = 'صوت', className }: AudioPlayerPro
             <div className="absolute inset-0 animate-pulse bg-muted" />
           ) : (
             <div
-              className="absolute inset-y-0 right-0 rounded-full bg-brand-gradient transition-[width] duration-150"
+              className="absolute inset-y-0 right-0 rounded-full bg-primary transition-[width] duration-150"
               style={{ width: `${progress}%` }}
             />
           )}
@@ -180,7 +180,7 @@ export function AudioPlayer({ src, label = 'صوت', className }: AudioPlayerPro
         aria-label="إعادة"
         disabled={status === 'loading' || status === 'idle'}
         className={cn(
-          'flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border/60 bg-background/60 text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30',
+          'flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-foreground bg-card text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30',
           'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
         )}
       >

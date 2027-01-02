@@ -5,6 +5,7 @@ import NumberFlow from '@number-flow/react';
 import { motion, useReducedMotion } from 'motion/react';
 import type { Team, TeamColor } from '@/lib/types';
 import { TEAM_COLOR_MAP } from '@/lib/constants';
+import { Crown } from 'lucide-react';
 
 interface BoardHeaderProps {
   currentTeam: Team;
@@ -32,25 +33,25 @@ export function BoardHeader({
   return (
     <div
       className={cn(
-        'flex flex-col gap-3 rounded-2xl border border-border/60 bg-card/85 p-4 lg:flex-row lg:items-center lg:justify-between',
+        'flex flex-col gap-3 rounded-3xl bg-card p-4 brutal lg:flex-row lg:items-center lg:justify-between',
         className
       )}
     >
-      <TeamBlock team={currentTeam} color={TEAM_COLOR_MAP[currentTeam.colorId]} active />
+      <TeamBlock team={currentTeam} color={TEAM_COLOR_MAP[currentTeam.colorId]} active leading={currentTeam.score > opponentTeam.score} />
 
       <div className={cn('order-last flex flex-col items-center gap-1.5 lg:order-none', !showCounter && 'invisible lg:invisible')}>
         <span className="text-xs font-semibold text-muted-foreground">
           {completedCount} / {totalCount} سؤال
         </span>
-        <div className="h-2 w-32 overflow-hidden rounded-full bg-muted/40">
+        <div className="h-3 w-36 overflow-hidden rounded-full border-2 border-foreground bg-card">
           <div
-            className="h-full rounded-full bg-brand-gradient transition-all duration-500"
+            className="h-full bg-primary transition-all duration-500"
             style={{ width: `${pct}%` }}
           />
         </div>
       </div>
 
-      <TeamBlock team={opponentTeam} color={TEAM_COLOR_MAP[opponentTeam.colorId]} />
+      <TeamBlock team={opponentTeam} color={TEAM_COLOR_MAP[opponentTeam.colorId]} leading={opponentTeam.score > currentTeam.score} />
     </div>
   );
 }
@@ -59,10 +60,12 @@ function TeamBlock({
   team,
   color,
   active,
+  leading,
 }: {
   team: Team;
   color: TeamColor;
   active?: boolean;
+  leading?: boolean;
 }) {
   const reduce = useReducedMotion();
   return (
@@ -70,26 +73,19 @@ function TeamBlock({
       animate={reduce ? undefined : { scale: active ? 1.03 : 1 }}
       transition={{ type: 'spring', stiffness: 300, damping: 24 }}
       className={cn(
-        'flex items-center gap-4 rounded-2xl border-2 px-4 py-3 transition-colors',
-        active ? 'shadow-lg' : 'border-transparent opacity-60'
+        'flex items-center gap-4 rounded-2xl px-4 py-3 transition-colors',
+        active ? 'brutal-sm bg-warning/25' : 'border-[3px] border-transparent opacity-70'
       )}
-      style={
-        active
-          ? {
-              borderColor: `hsl(${color.hsl})`,
-              backgroundColor: `hsl(${color.hsl} / 0.14)`,
-              boxShadow: `0 0 0 1px hsl(${color.hsl} / 0.5), 0 10px 36px -14px hsl(${color.hsl} / 0.7)`,
-            }
-          : undefined
-      }
+
     >
       <div className="flex flex-col">
         <div className="flex items-center gap-2">
           <span className="max-w-[12rem] truncate text-lg font-black text-foreground sm:text-xl">
             {team.name}
           </span>
+          {leading && <Crown className="h-6 w-6 shrink-0 text-warning" fill="currentColor" aria-label="المتصدر" />}
           {active && (
-            <span className="rounded-full bg-brand-gradient px-2.5 py-0.5 text-xs font-black text-white">
+            <span className="rounded-full border-2 border-foreground bg-primary px-2.5 py-0.5 text-xs font-black text-white">
               الدور الحالي
             </span>
           )}
@@ -101,9 +97,9 @@ function TeamBlock({
       <div
         dir="ltr"
         className={cn(
-          'ms-auto flex min-w-[5.5rem] items-center justify-center rounded-xl bg-gradient-to-br px-3 py-1.5 text-3xl font-black tabular-nums text-white shadow sm:text-4xl',
-          color.gradient
+          'ms-auto flex min-w-[6rem] items-center justify-center rounded-xl border-[3px] border-foreground px-3 py-1.5 text-4xl font-black tabular-nums text-white sm:text-5xl'
         )}
+        style={{ backgroundColor: `hsl(${color.hsl})` }}
       >
         <NumberFlow value={team.score} />
       </div>

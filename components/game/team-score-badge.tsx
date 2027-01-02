@@ -21,7 +21,7 @@ export function TeamScoreBadge({ team, side, className }: TeamScoreBadgeProps) {
   return (
     <div
       className={cn(
-        'flex items-center gap-3 rounded-xl border bg-card/85 px-4 py-2',
+        'flex items-center gap-3 rounded-xl border bg-card px-4 py-2',
         className
       )}
       style={{ borderColor: `hsl(${color.hsl} / 0.5)` }}

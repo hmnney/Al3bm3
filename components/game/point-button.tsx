@@ -7,6 +7,8 @@ interface PointButtonProps {
   points: PointValue;
   completed: boolean;
   teamHsl: string;
+  /** hsl of scoring team, 'none' if nobody, undefined if not completed */
+  resultHsl?: string | 'none';
   onClick: () => void;
 }
 
@@ -23,6 +25,7 @@ export function PointButton({
   points,
   completed,
   teamHsl,
+  resultHsl,
   onClick,
 }: PointButtonProps) {
   return (
@@ -31,30 +34,20 @@ export function PointButton({
       disabled={completed}
       onClick={onClick}
       className={cn(
-        'group relative flex h-14 w-full items-center justify-center rounded-xl border-2 text-xl font-black transition-all duration-200 sm:h-16 sm:text-2xl',
+        'group relative flex h-14 w-full items-center justify-center rounded-xl text-2xl font-black transition-all duration-200 sm:h-16 sm:text-3xl',
         'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
         completed
-          ? 'cursor-not-allowed border-border/40 bg-muted/30 text-muted-foreground/50'
-          : 'hover:-translate-y-0.5 active:translate-y-0 active:scale-95'
+          ? 'cursor-not-allowed border-[3px] border-foreground text-white'
+          : 'brutal-btn active:scale-95'
       )}
       style={
         completed
-          ? undefined
-          : {
-              borderColor: `hsl(${teamHsl} / 0.55)`,
-              backgroundColor: `hsl(${teamHsl} / 0.12)`,
-              color: `hsl(${teamHsl})`,
-            }
+          ? { backgroundColor: resultHsl && resultHsl !== 'none' ? `hsl(${resultHsl})` : '#9a9484' }
+          : { backgroundColor: `hsl(${teamHsl})`, color: '#fff' }
       }
       aria-label={`${points} نقطة${completed ? ' — مكتمل' : ''}`}
     >
-      <span className="tabular-nums tracking-tight">{points}</span>
-      {!completed && (
-        <span
-          className="absolute inset-0 rounded-xl opacity-0 transition-opacity group-hover:opacity-100"
-          style={{ boxShadow: `0 8px 24px -8px hsl(${teamHsl} / 0.7)` }}
-        />
-      )}
+      {completed ? <span className="text-3xl font-black">{resultHsl === 'none' ? '✗' : '✓'}</span> : <span className="tabular-nums tracking-tight">{points}</span>}
     </button>
   );
 }

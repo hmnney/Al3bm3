@@ -30,7 +30,7 @@ export function TeamSetupCard({
 
   return (
     <div
-      className="flex flex-col gap-5 rounded-2xl border-2 border-border/60 bg-card/60 p-6 backdrop-blur transition-all hover:border-white/10"
+      className="flex flex-col gap-5 rounded-3xl bg-card p-6 brutal"
       style={{
         boxShadow: `0 12px 40px -16px hsl(${color.hsl} / 0.5)`,
       }}
@@ -66,7 +66,7 @@ export function TeamSetupCard({
           onChange={(e) => onNameChange(e.target.value)}
           placeholder="اكتب اسم الفريق"
           maxLength={24}
-          className="h-12 border-2 bg-background/60 text-lg font-semibold"
+          className="h-12 border-[3px] border-foreground bg-card text-lg font-black"
           style={{ borderColor: `hsl(${color.hsl} / 0.4)` }}
         />
       </div>

@@ -7,6 +7,7 @@ import { PageShell } from '@/components/layout/page-shell';
 import { GameButton } from '@/components/game/game-button';
 import { BoardCategoryCard } from '@/components/game/board-category-card';
 import { BoardHeader } from '@/components/game/board-header';
+import { PointButton } from '@/components/game/point-button';
 import { QuestionModal } from '@/components/game/question-modal';
 import {
   AlertDialog,
@@ -263,6 +264,9 @@ function BoardPageInner() {
     } else if (result === 'opponent') {
       addScore(opponentTeam.id, question.points);
       winnerTeamId = opponentTeam.id;
+      if (settings.negativePoints) addScore(currentTeam.id, -question.points);
+    } else if (settings.negativePoints) {
+      addScore(currentTeam.id, -question.points);
     }
     recordAnswer({
       questionId: question.id,
@@ -398,11 +402,11 @@ function BoardPageInner() {
         completedCount={completedSlots}
         totalCount={totalSlots}
         showCounter={settings.showCompletedCounter}
-        className="sticky top-3 z-30 mb-6 shadow-xl"
+        className="sticky top-3 z-30 mb-6"
       />
 
       {allDone && (
-        <div className="mb-6 flex flex-col items-center gap-3 rounded-2xl border border-success/40 bg-success/10 px-6 py-5 text-center animate-scale-in">
+        <div className="mb-6 flex flex-col items-center gap-3 rounded-3xl bg-card brutal px-6 py-5 text-center animate-scale-in">
           <div className="flex items-center gap-3">
             <CheckCircle2 className="h-6 w-6 text-success" />
             <p className="text-lg font-bold text-foreground">
@@ -416,7 +420,7 @@ function BoardPageInner() {
       )}
 
       {adminReady && !hasAnyQuestions && (
-        <div className="mb-6 flex flex-col items-center gap-3 rounded-2xl border-2 border-amber-500/40 bg-amber-500/10 px-6 py-8 text-center">
+        <div className="mb-6 flex flex-col items-center gap-3 rounded-3xl bg-card brutal px-6 py-8 text-center">
           <AlertCircle className="h-10 w-10 text-amber-500" />
           <p className="text-xl font-black text-foreground">
             لا توجد أسئلة متاحة
@@ -465,6 +469,7 @@ function BoardPageInner() {
               category={category}
               slots={slots}
               teams={state.teams}
+              answerHistory={state.answerHistory}
               onAnswer={handleAnswer}
             />
           );
@@ -481,6 +486,8 @@ function BoardPageInner() {
         opponentTeam={opponentTeam}
         timerSeconds={settings.perQuestionSeconds}
         largeTimer={settings.largeTimer}
+        autoPauseOnReveal={settings.autoPauseOnReveal}
+        timeUpSound={settings.timeUpSound && settings.soundEnabled}
         onClose={() => setActiveQuestion(null)}
         onResult={handleResult}
       />
@@ -538,23 +545,21 @@ function InteractiveBoardCard({
   return (
     <div
       className={cn(
-        'flex flex-col overflow-hidden rounded-2xl border-2 bg-card/80 transition-all',
-        allDone
-          ? 'border-border/40 opacity-70'
-          : 'border-primary/40 hover:border-primary/60'
+        'flex flex-col overflow-hidden rounded-3xl bg-card brutal transition-all',
+        allDone ? 'opacity-80' : ''
       )}
     >
-      <div className="relative flex h-20 items-center justify-center bg-primary/10 sm:h-24">
+      <div className="relative flex h-20 items-center justify-center bg-warning/30 sm:h-24">
         <span className="text-3xl">{glyph}</span>
-        <div className="absolute inset-0 bg-gradient-to-t from-card via-card/40 to-transparent" />
-        <h3 className="absolute bottom-3 right-4 left-4 text-center text-lg font-black text-foreground drop-shadow-lg sm:text-xl">
+        
+        <h3 className="absolute bottom-3 right-4 left-4 text-center text-lg font-black text-foreground sm:text-xl">
           {category.name}
         </h3>
-        <div className="absolute right-3 top-3 rounded-full bg-primary/20 px-2.5 py-0.5 text-[10px] font-black text-primary">
+        <div className="absolute right-3 top-3 rounded-full border-2 border-foreground bg-accent px-2.5 py-0.5 text-[10px] font-black text-white">
           تفاعلي
         </div>
         {allDone && (
-          <div className="absolute left-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-bold text-success">
+          <div className="absolute left-3 top-3 rounded-full border-2 border-foreground bg-success px-3 py-1 text-xs font-black text-white">
             تم إنهاء التصنيف
           </div>
         )}
@@ -562,7 +567,7 @@ function InteractiveBoardCard({
       <div className="grid grid-cols-2 gap-3 p-4">
         <div className="flex flex-col gap-2.5">
           {POINT_VALUES.map((points) => (
-            <InteractivePointButton
+            <PointButton
               key={`t1-${points}`}
               points={points}
               completed={isCompleted(points, 'team-1')}
@@ -573,7 +578,7 @@ function InteractiveBoardCard({
         </div>
         <div className="flex flex-col gap-2.5">
           {POINT_VALUES.map((points) => (
-            <InteractivePointButton
+            <PointButton
               key={`t2-${points}`}
               points={points}
               completed={isCompleted(points, 'team-2')}
@@ -584,45 +589,6 @@ function InteractiveBoardCard({
         </div>
       </div>
     </div>
-  );
-}
-
-function InteractivePointButton({
-  points,
-  completed,
-  teamHsl,
-  onClick,
-}: {
-  points: PointValue;
-  completed: boolean;
-  teamHsl: string;
-  onClick: () => void;
-}) {
-  return (
-    <button
-      type="button"
-      disabled={completed}
-      onClick={onClick}
-      className={cn(
-        'group relative flex h-14 w-full items-center justify-center rounded-xl border-2 text-xl font-black transition-all duration-200 sm:h-16 sm:text-2xl',
-        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-        completed
-          ? 'cursor-not-allowed border-border/40 bg-muted/30 text-muted-foreground/50'
-          : 'hover:-translate-y-0.5 active:translate-y-0 active:scale-95'
-      )}
-      style={
-        completed
-          ? undefined
-          : {
-              borderColor: `hsl(${teamHsl} / 0.55)`,
-              backgroundColor: `hsl(${teamHsl} / 0.12)`,
-              color: `hsl(${teamHsl})`,
-            }
-      }
-      aria-label={`${points} نقطة${completed ? ' — مكتمل' : ''}`}
-    >
-      <span className="tabular-nums tracking-tight">{points}</span>
-    </button>
   );
 }
 
@@ -700,10 +666,10 @@ function InteractiveGameModal({
   }, [sessions, category.id]);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-background/85 p-4 sm:p-8">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-foreground/60 p-4 sm:p-8">
       <div className="mx-auto flex h-full max-h-[90vh] w-full max-w-3xl flex-col overflow-hidden rounded-3xl border-2 bg-card">
         {/* Header — timer + category + close */}
-        <div className="flex items-center justify-between gap-4 border-b border-border/60 px-5 py-4 sm:px-8">
+        <div className="flex items-center justify-between gap-4 border-b border-foreground px-5 py-4 sm:px-8">
           {/* Left: timer */}
           <div className="flex flex-col items-center gap-1">
             <span
@@ -722,7 +688,7 @@ function InteractiveGameModal({
           </div>
 
           {/* Center: category + points */}
-          <div className="flex items-center gap-2 rounded-full border border-border/60 bg-background/40 px-4 py-1.5">
+          <div className="flex items-center gap-2 rounded-full border border-foreground bg-card px-4 py-1.5">
             <span className="text-xl">{getInteractiveGlyph(category)}</span>
             <span className="text-sm font-bold text-foreground">
               {category.name}
@@ -743,7 +709,7 @@ function InteractiveGameModal({
                 onClick={timer.start}
                 disabled={timer.running || timer.seconds === 0}
                 aria-label="تشغيل"
-                className="flex h-10 w-10 items-center justify-center rounded-lg border border-border/60 bg-background/60 text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30"
+                className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground bg-card text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30"
               >
                 <Play className="h-4 w-4" />
               </button>
@@ -752,7 +718,7 @@ function InteractiveGameModal({
                 onClick={timer.pause}
                 disabled={!timer.running}
                 aria-label="إيقاف"
-                className="flex h-10 w-10 items-center justify-center rounded-lg border border-border/60 bg-background/60 text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30"
+                className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground bg-card text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30"
               >
                 <Pause className="h-4 w-4" />
               </button>
@@ -760,7 +726,7 @@ function InteractiveGameModal({
                 type="button"
                 onClick={timer.reset}
                 aria-label="إعادة"
-                className="flex h-10 w-10 items-center justify-center rounded-lg border border-border/60 bg-background/60 text-foreground transition-all hover:border-primary/50 hover:bg-primary/10"
+                className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground bg-card text-foreground transition-all hover:border-primary/50 hover:bg-primary/10"
               >
                 <RotateCcw className="h-4 w-4" />
               </button>
@@ -768,7 +734,7 @@ function InteractiveGameModal({
                 type="button"
                 onClick={onClose}
                 aria-label="إغلاق"
-                className="flex h-10 w-10 items-center justify-center rounded-lg border border-border/60 bg-background/60 text-muted-foreground transition-colors hover:text-foreground"
+                className="flex h-10 w-10 items-center justify-center rounded-lg border border-foreground bg-card text-muted-foreground transition-colors hover:text-foreground"
               >
                 <Home className="h-4 w-4" />
               </button>
@@ -805,7 +771,7 @@ function InteractiveGameModal({
         </div>
 
         {/* Result buttons */}
-        <div className="border-t border-border/60 px-5 py-4 sm:px-8">
+        <div className="border-t border-foreground px-5 py-4 sm:px-8">
           <div className="grid w-full grid-cols-1 gap-3 sm:grid-cols-3">
             <button
               type="button"
@@ -830,7 +796,7 @@ function InteractiveGameModal({
             <button
               type="button"
               onClick={() => onResult('none')}
-              className="flex flex-col items-center gap-2 rounded-2xl border-2 border-border/60 bg-muted/30 px-4 py-5 text-center text-muted-foreground transition-all hover:-translate-y-0.5 hover:bg-muted/50 active:scale-95"
+              className="flex flex-col items-center gap-2 rounded-2xl border-2 border-foreground bg-muted/30 px-4 py-5 text-center text-muted-foreground transition-all hover:-translate-y-0.5 hover:bg-muted/50 active:scale-95"
             >
               <Home className="h-6 w-6" />
               <span className="text-sm font-bold sm:text-base">محد جاوب</span>
@@ -890,7 +856,7 @@ function QRGameContent({
           />
         </div>
       ) : (
-        <div className="flex h-60 w-60 items-center justify-center rounded-2xl border-2 border-dashed border-border/40 bg-muted/20">
+        <div className="flex h-60 w-60 items-center justify-center rounded-2xl border-2 border-dashed border-foreground/40 bg-muted/20">
           <span className="text-sm text-muted-foreground">يجري إنشاء الجلسة…</span>
         </div>
       )}

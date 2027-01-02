@@ -348,6 +348,10 @@ export function GameProvider({ children }: { children: ReactNode }) {
     return createRoulettePlayer(name);
   }, []);
 
+  useEffect(() => {
+    document.documentElement.classList.toggle('tv-mode', !!state.settings.tvMode);
+  }, [state.settings.tvMode]);
+
   // Persist settings whenever they change (after hydration).
   useEffect(() => {
     writeStoredSettings(state.settings);

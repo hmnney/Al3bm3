@@ -89,7 +89,7 @@ function CategoriesPageInner() {
         {selected.length > 0 && (
           <button
             onClick={clearCategories}
-            className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/40 px-4 py-2 text-sm font-semibold text-muted-foreground transition-all hover:border-destructive/50 hover:text-destructive"
+            className="inline-flex items-center gap-2 rounded-full bg-card px-4 py-2 text-sm font-black text-foreground brutal-btn"
           >
             <RotateCcw className="h-4 w-4" />
             مسح الاختيار
@@ -111,7 +111,7 @@ function CategoriesPageInner() {
             <div
               key={i}
               className={`h-3 w-10 rounded-full transition-all duration-300 ${
-                i < selected.length ? 'bg-brand-gradient' : 'bg-muted/40'
+                i < selected.length ? 'bg-primary border-2 border-foreground' : 'bg-card border-2 border-foreground/30'
               }`}
             />
           ))}
@@ -128,7 +128,7 @@ function CategoriesPageInner() {
           <span className="mb-3 block text-xs font-black text-primary">
             تصنيفات تفاعلية
           </span>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">
             {enabledInteractive.map((ic) => {
               const id = ic.id as CategoryId;
               const isSelected = selected.includes(id);
@@ -157,7 +157,7 @@ function CategoriesPageInner() {
             تصنيفات عادية
           </span>
         )}
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">
           {CATEGORIES.map((category) => {
             const isSelected = selected.includes(category.id);
             const selectionIndex = isSelected
@@ -205,7 +205,7 @@ function CategoriesPageInner() {
 
       {/* Sticky start bar: visible from the first selection */}
       {selected.length > 0 && (
-        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border/60 bg-background/95 px-4 py-3 shadow-2xl">
+        <div className="fixed inset-x-0 bottom-0 z-40 border-t-[3px] border-foreground bg-card px-4 py-3">
           <div className="mx-auto flex w-full max-w-3xl items-center gap-4">
             <div className="flex flex-col">
               <span className="text-base font-black text-foreground">
@@ -254,34 +254,34 @@ function InteractiveCategoryChip({
       onClick={onToggle}
       disabled={disabled}
       className={cn(
-        'relative flex flex-col gap-2 rounded-2xl border-2 p-4 text-right transition-all duration-200',
+        'relative flex aspect-square flex-col gap-1 rounded-2xl bg-card p-2.5 text-right brutal-sm transition-all duration-200',
         selected
-          ? 'border-primary bg-primary/15 shadow-lg'
-          : 'border-border/50 bg-card/40 hover:border-primary/40',
-        disabled && 'cursor-not-allowed opacity-50'
+          ? 'bg-warning/30 -translate-y-1'
+          : 'hover:-translate-y-0.5',
+        disabled && 'cursor-not-allowed opacity-40 grayscale'
       )}
     >
       {/* Badge */}
-      <div className="absolute left-4 top-4 rounded-full bg-primary/20 px-2.5 py-0.5 text-[10px] font-black text-primary">
+      <div className="absolute left-2 top-2 rounded-full border-2 border-foreground bg-accent px-2 py-0.5 text-[10px] font-black text-white">
         تفاعلي
       </div>
 
       {/* Selection number */}
       {selected && selectionIndex !== undefined && (
-        <div className="absolute right-4 top-4 flex h-7 w-7 items-center justify-center rounded-full bg-brand-gradient text-xs font-black text-white shadow">
+        <div className="absolute right-2 top-2 z-10 flex h-8 w-8 items-center justify-center rounded-full border-[3px] border-foreground bg-primary text-sm font-black text-white">
           {selectionIndex + 1}
         </div>
       )}
 
       {/* Glyph */}
-      <div className="flex h-14 items-center justify-center">
-        <span className="text-3xl">{glyph}</span>
+      <div className="flex flex-1 items-center justify-center">
+        <span className="text-4xl">{glyph}</span>
       </div>
 
       {/* Name + description */}
       <div className="flex flex-col gap-1">
-        <h3 className="text-lg font-black text-foreground">{category.name}</h3>
-        <p className="text-xs text-muted-foreground line-clamp-2">
+        <h3 className="text-sm font-black leading-tight text-foreground sm:text-base">{category.name}</h3>
+        <p className="hidden text-xs text-muted-foreground line-clamp-2 sm:block">
           {category.description}
         </p>
       </div>

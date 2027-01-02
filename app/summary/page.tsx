@@ -71,7 +71,7 @@ export default function SummaryPage() {
             initial={reduceMotion ? false : { opacity: 0, scale: 0.92, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ type: 'spring', stiffness: 220, damping: 22 }}
-            className="relative flex flex-col items-center gap-3 overflow-hidden rounded-3xl border-2 border-primary/50 bg-card/70 p-8 text-center glow-primary"
+            className="relative flex flex-col items-center gap-3 overflow-hidden rounded-3xl bg-card p-8 text-center brutal"
           >
             {!reduceMotion && <ConfettiLite />}
             <Trophy className="h-14 w-14 text-primary animate-float" />
@@ -90,7 +90,7 @@ export default function SummaryPage() {
             </p>
           </motion.div>
         ) : (
-          <div className="flex flex-col items-center gap-3 rounded-3xl border-2 border-secondary/50 bg-card/60 p-8 text-center backdrop-blur glow-secondary animate-scale-in">
+          <div className="flex flex-col items-center gap-3 rounded-3xl bg-card p-8 text-center brutal animate-scale-in">
             <Users className="h-14 w-14 text-secondary animate-float" />
             <p className="text-sm font-bold text-muted-foreground">
               النتيجة
@@ -168,15 +168,15 @@ export default function SummaryPage() {
                   : 'بدون إجابة';
               const tone =
                 h.result === 'none'
-                  ? 'text-muted-foreground border-border/60'
+                  ? 'text-muted-foreground border-foreground'
                   : 'text-success border-success/40';
               return (
                 <div
                   key={i}
-                  className="flex items-center justify-between rounded-xl border border-border/60 bg-card/40 px-4 py-3 backdrop-blur"
+                  className="flex items-center justify-between rounded-xl border border-foreground bg-card px-4 py-3"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-background/60 text-sm">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-card text-sm">
                       {cat?.glyph ?? '?'}
                     </span>
                     <div>
@@ -253,7 +253,7 @@ function StatCard({
   const tones: Record<string, string> = {
     success: 'border-success/40 bg-success/5 text-success',
     destructive: 'border-destructive/40 bg-destructive/5 text-destructive',
-    muted: 'border-border/60 bg-muted/20 text-muted-foreground',
+    muted: 'border-foreground bg-muted/20 text-muted-foreground',
   };
   return (
     <div className={cn('flex flex-col items-center gap-2 rounded-2xl border-2 p-5 text-center', tones[tone])}>

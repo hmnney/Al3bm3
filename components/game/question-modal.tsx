@@ -33,6 +33,8 @@ interface QuestionModalProps {
   opponentTeam: Team;
   timerSeconds: number;
   largeTimer: boolean;
+  autoPauseOnReveal?: boolean;
+  timeUpSound?: boolean;
   onClose: () => void;
   onResult: (
     question: ActiveQuestion,
@@ -52,6 +54,8 @@ export function QuestionModal({
   opponentTeam,
   timerSeconds,
   largeTimer,
+  autoPauseOnReveal = true,
+  timeUpSound = true,
   onClose,
   onResult,
 }: QuestionModalProps) {
@@ -70,6 +74,23 @@ export function QuestionModal({
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, question?.question.id, question?.team]);
+
+  useEffect(() => {
+    if (!open || timer.seconds !== 0 || !timeUpSound) return;
+    try {
+      const ctx = new (window.AudioContext || (window as any).webkitAudioContext)();
+      [0, 0.25, 0.5].forEach((delay) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.frequency.value = 880;
+        gain.gain.value = 0.15;
+        osc.connect(gain).connect(ctx.destination);
+        osc.start(ctx.currentTime + delay);
+        osc.stop(ctx.currentTime + delay + 0.18);
+      });
+    } catch { /* sound is best-effort */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [timer.seconds === 0, open]);
 
   const category = question ? CATEGORY_MAP[question.question.categoryId] : null;
   const currentColor = TEAM_COLOR_MAP[currentTeam.colorId];
@@ -97,10 +118,14 @@ export function QuestionModal({
   })();
   const isMC = mcData !== null;
 
+  const reveal = () => {
+    setRevealed(true);
+    if (autoPauseOnReveal) timer.pause();
+  };
   const handleOptionClick = (letter: string) => {
     if (revealed) return;
     setSelectedOption(letter);
-    setRevealed(true);
+    reveal();
   };
 
   const handleResult = (result: 'current' | 'opponent' | 'none') => {
@@ -124,7 +149,7 @@ export function QuestionModal({
   return (
     <DialogPrimitive.Root open={open} onOpenChange={handleOpenChange}>
       <DialogPrimitive.Portal>
-        <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-background/85 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0" />
+        <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-foreground/60 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0" />
         <DialogPrimitive.Content
           className={cn(
             'fixed inset-0 z-50 flex flex-col bg-transparent p-4 outline-none sm:p-8',
@@ -135,7 +160,7 @@ export function QuestionModal({
             initial={reduceMotion ? false : { opacity: 0, scale: 0.94, y: 24 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ type: 'spring', stiffness: 260, damping: 26 }}
-            className="relative mx-auto flex h-full w-full max-w-5xl flex-col overflow-hidden rounded-3xl border-2 bg-card"
+            className="relative mx-auto flex h-full w-full max-w-5xl flex-col overflow-hidden rounded-3xl bg-card"
           >
             <AnimatePresence>
               {verdict && (
@@ -151,7 +176,7 @@ export function QuestionModal({
               )}
             </AnimatePresence>
             {/* ---- Top section ---- */}
-            <div className="flex shrink-0 items-center justify-between gap-4 border-b border-border/60 px-5 py-4 sm:px-8">
+            <div className="flex shrink-0 items-center justify-between gap-4 border-b border-foreground px-5 py-4 sm:px-8">
               {/* Left: large timer */}
               <div className="flex flex-col items-center gap-1">
                 <span
@@ -166,7 +191,7 @@ export function QuestionModal({
                 </span>
                 <div className="h-1.5 w-24 overflow-hidden rounded-full bg-muted/50" aria-hidden>
                   <div
-                    className={`h-full rounded-full transition-all duration-1000 ease-linear ${timerWarn ? 'bg-destructive' : 'bg-brand-gradient'}`}
+                    className={`h-full rounded-full transition-all duration-1000 ease-linear ${timerWarn ? 'bg-destructive' : 'bg-primary'}`}
                     style={{ width: `${timerSeconds ? Math.max(0, Math.min(100, (timer.seconds / timerSeconds) * 100)) : 0}%` }}
                   />
                 </div>
@@ -221,7 +246,7 @@ export function QuestionModal({
                 {/* MC: scrollable center with clickable options */}
                 <div className="flex flex-1 flex-col items-center gap-4 overflow-y-auto px-5 py-6 text-center sm:px-10">
                   {category && (
-                    <div className="flex shrink-0 items-center gap-2 rounded-full border border-border/60 bg-background/40 px-4 py-1.5">
+                    <div className="flex shrink-0 items-center gap-2 rounded-full border-[3px] border-foreground bg-warning px-4 py-1.5 brutal-sm">
                       <span className="text-xl">{category.glyph}</span>
                       <span className="text-sm font-bold text-foreground">
                         {category.name}
@@ -237,7 +262,7 @@ export function QuestionModal({
 
                   {/* Question text */}
                   <div className="max-w-3xl">
-                    <p className="text-2xl font-bold leading-snug text-foreground sm:text-3xl md:text-4xl">
+                    <p className="text-3xl font-black leading-snug text-foreground sm:text-3xl md:text-4xl">
                       {question?.question.question}
                     </p>
                   </div>
@@ -255,7 +280,7 @@ export function QuestionModal({
                             className={cn(
                               'flex items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left transition-all duration-300',
                               !revealed &&
-                                'border-border/60 bg-card/60 hover:border-primary/50 hover:bg-primary/5 active:scale-[0.98] cursor-pointer',
+                                'border-foreground bg-card hover:border-primary/50 hover:bg-primary/5 active:scale-[0.98] cursor-pointer',
                               revealed &&
                                 selectedOption === letter &&
                                 letter === mcData.correctLetter &&
@@ -271,13 +296,13 @@ export function QuestionModal({
                               revealed &&
                                 letter !== mcData.correctLetter &&
                                 letter !== selectedOption &&
-                                'border-border/40 bg-card/30 opacity-50'
+                                'border-foreground/40 bg-card/30 opacity-50'
                             )}
                           >
                             <span
                               className={cn(
                                 'flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-sm font-black text-white transition-colors duration-300',
-                                !revealed && 'bg-brand-gradient',
+                                !revealed && 'bg-primary',
                                 revealed &&
                                   letter === mcData.correctLetter &&
                                   'bg-success',
@@ -329,7 +354,7 @@ export function QuestionModal({
                       <MediaImage
                         src={questionImageUrl(question.question.image)}
                         alt="صورة السؤال"
-                        className="aspect-video w-full rounded-2xl border-2 border-border/60 bg-card/60"
+                        className="aspect-video w-full rounded-2xl border-2 border-foreground bg-card"
                       />
                     </div>
                   )}
@@ -354,7 +379,7 @@ export function QuestionModal({
                 </div>
 
                 {/* MC: pinned scoring panel — always visible, never pushed off-screen */}
-                <div className="shrink-0 border-t border-border/60 bg-card/80 px-5 py-4 sm:px-8">
+                <div className="shrink-0 border-t border-foreground bg-card px-5 py-4 sm:px-8">
                   <div className="mx-auto grid w-full max-w-2xl grid-cols-3 gap-3">
                     <ResultButton
                       onClick={() => handleResult('current')}
@@ -384,7 +409,7 @@ export function QuestionModal({
               /* ---- Text questions: original layout completely unchanged ---- */
               <div className="flex flex-1 flex-col items-center justify-center gap-6 px-5 py-8 text-center sm:px-10">
                 {category && (
-                  <div className="flex items-center gap-2 rounded-full border border-border/60 bg-background/40 px-4 py-1.5">
+                  <div className="flex items-center gap-2 rounded-full border-[3px] border-foreground bg-warning px-4 py-1.5 brutal-sm">
                     <span className="text-xl">{category.glyph}</span>
                     <span className="text-sm font-bold text-foreground">
                       {category.name}
@@ -400,7 +425,7 @@ export function QuestionModal({
 
                 {/* Question text */}
                 <div className="max-w-3xl">
-                  <p className="text-2xl font-bold leading-snug text-foreground sm:text-3xl md:text-4xl">
+                  <p className="text-3xl font-black leading-snug text-foreground sm:text-3xl md:text-4xl">
                     {question?.question.question}
                   </p>
                 </div>
@@ -429,9 +454,9 @@ export function QuestionModal({
                         text ? (
                           <div
                             key={letter}
-                            className="flex items-center gap-3 rounded-2xl border-2 border-border/60 bg-card/60 px-4 py-3 text-left"
+                            className="flex items-center gap-3 rounded-2xl border-2 border-foreground bg-card px-4 py-3 text-left"
                           >
-                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-gradient text-sm font-black text-white">
+                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary text-sm font-black text-white">
                               {letter}
                             </span>
                             <span className="text-base font-bold text-foreground sm:text-lg">
@@ -450,7 +475,7 @@ export function QuestionModal({
                     <MediaImage
                       src={questionImageUrl(question.question.image)}
                       alt="صورة السؤال"
-                      className="aspect-video w-full rounded-2xl border-2 border-border/60 bg-card/60"
+                      className="aspect-video w-full rounded-2xl border-2 border-foreground bg-card"
                     />
                   </div>
                 )}
@@ -478,14 +503,14 @@ export function QuestionModal({
                   <GameButton
                     variant="outline"
                     size="lg"
-                    onClick={() => setRevealed(true)}
+                    onClick={reveal}
                   >
                     <Eye className="h-5 w-5" />
                     إظهار الإجابة
                   </GameButton>
                 ) : (
                   <div className="flex w-full max-w-3xl flex-col items-center gap-6 animate-scale-in">
-                    <div className="w-full rounded-2xl border-2 border-success/40 bg-success/10 px-6 py-5 text-center">
+                    <div className="w-full rounded-2xl border-2 border-foreground bg-success/15 brutal-sm px-6 py-5 text-center">
                       <p className="text-xs font-bold text-success">
                         الإجابة
                       </p>
@@ -539,7 +564,7 @@ export function QuestionModal({
             )}
 
             {/* Footer hint */}
-            <div className="shrink-0 border-t border-border/60 px-5 py-3 text-center sm:px-8">
+            <div className="shrink-0 border-t border-foreground px-5 py-3 text-center sm:px-8">
               <p className="text-xs text-muted-foreground">
                 إغلاق النافذة لا يُعيد المؤقت — استخدموا زر الإعادة
               </p>
@@ -569,7 +594,7 @@ function TimerCtrl({
       disabled={disabled}
       aria-label={label}
       className={cn(
-        'flex h-12 w-12 items-center justify-center rounded-xl border border-border/60 bg-background/60 text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30 disabled:hover:bg-background/60',
+        'flex h-12 w-12 items-center justify-center rounded-xl border border-foreground bg-card text-foreground transition-all hover:border-primary/50 hover:bg-primary/10 disabled:opacity-30 disabled:hover:bg-card',
         'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
       )}
     >
@@ -594,7 +619,7 @@ function ResultButton({
   const tones: Record<string, string> = {
     success: 'border-success/50 bg-success/10 text-success hover:bg-success/20',
     secondary: 'border-secondary/50 bg-secondary/10 text-secondary hover:bg-secondary/20',
-    muted: 'border-border/60 bg-muted/30 text-muted-foreground hover:bg-muted/50',
+    muted: 'border-foreground bg-muted/30 text-muted-foreground hover:bg-muted/50',
   };
   return (
     <button

@@ -16,39 +16,32 @@ interface HomeAction {
 const ACTIONS: HomeAction[] = [
   {
     href: '/teams',
-    label: 'ابدأ اللعبة',
+    label: 'ابدأ اللعب',
     description: 'جهّز الفريقين وابدأ المباراة',
     icon: Play,
     variant: 'primary',
   },
   {
     href: '/roulette',
-    label: 'روليت',
+    label: 'الروليت',
     description: 'وزّع اللاعبين عشوائياً على فريقين',
     icon: Dices,
     variant: 'secondary',
   },
   {
     href: '/how-to-play',
-    label: 'طريقة اللعب',
+    label: 'معرفة اللعب',
     description: 'تعرّف على القواعد قبل البدء',
     icon: BookOpen,
-    variant: 'outline',
-  },
-  {
-    href: '/settings',
-    label: 'الإعدادات',
-    description: 'الصوت، الموسيقى، والمؤقت',
-    icon: Settings,
     variant: 'outline',
   },
 ];
 
 const variantClasses: Record<HomeAction['variant'], string> = {
-  primary: 'bg-brand-gradient text-white glow-primary hover:brightness-110',
-  secondary: 'bg-secondary text-secondary-foreground glow-secondary hover:brightness-110',
-  outline: 'border-2 border-primary/50 bg-card/40 text-foreground backdrop-blur hover:border-primary hover:bg-primary/10',
-  ghost: 'bg-card/40 text-muted-foreground backdrop-blur hover:bg-card/80 hover:text-foreground',
+  primary: 'bg-primary text-white brutal-btn',
+  secondary: 'bg-secondary text-white brutal-btn',
+  outline: 'bg-card text-foreground brutal-btn',
+  ghost: 'bg-card text-muted-foreground brutal-btn',
 };
 
 export default function HomePage() {
@@ -60,7 +53,7 @@ export default function HomePage() {
       <Sparkles className="mb-6 h-10 w-10 text-primary animate-float" />
 
       {/* Title */}
-      <h1 className="bg-gradient-to-l from-primary via-primary-glow to-secondary bg-clip-text text-6xl font-black leading-[1.05] text-transparent drop-shadow-[0_0_40px_rgba(168,85,247,0.35)] sm:text-7xl md:text-8xl lg:text-9xl">
+      <h1 className="text-6xl font-black leading-[1.05] text-foreground text-glow sm:text-7xl md:text-8xl lg:text-9xl">
         العب مع شلتك
       </h1>
 
@@ -77,17 +70,17 @@ export default function HomePage() {
       </div>
 
       {/* Actions */}
-      <div className="mt-10 grid w-full max-w-3xl grid-cols-1 gap-4 sm:grid-cols-2">
+      <div className="mt-10 flex w-full max-w-xl flex-col gap-4">
         {ACTIONS.map((action, i) => {
           const Icon = action.icon;
           return (
             <Link
               key={action.href}
               href={action.href}
-              className={`group relative flex items-center gap-4 overflow-hidden rounded-2xl p-5 text-right transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl animate-fade-up ${variantClasses[action.variant]}`}
+              className={`group relative flex items-center gap-4 overflow-hidden rounded-3xl p-5 text-right animate-fade-up ${variantClasses[action.variant]}`}
               style={{ animationDelay: `${i * 80}ms` }}
             >
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10 backdrop-blur transition-transform group-hover:scale-110">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/25 border-2 border-foreground/20 transition-transform group-hover:scale-110">
                 <Icon className="h-6 w-6" />
               </div>
               <div className="flex flex-1 flex-col items-start">
@@ -104,6 +97,10 @@ export default function HomePage() {
           );
         })}
       </div>
+
+      <Link href="/settings" className="mt-6 inline-flex items-center gap-2 rounded-full bg-card px-5 py-2.5 text-sm font-black text-foreground brutal-btn">
+        <Settings className="h-4 w-4" /> الإعدادات
+      </Link>
 
       {/* Footer hint */}
       <p className="mt-12 text-xs font-medium text-muted-foreground/70">

@@ -67,10 +67,10 @@ export default function HowToPlayPage() {
           return (
             <div
               key={step.title}
-              className="group relative flex gap-4 rounded-2xl border border-border/60 bg-card/50 p-6 backdrop-blur transition-all hover:-translate-y-1 hover:border-primary/40 animate-fade-up"
+              className="group relative flex gap-4 rounded-3xl bg-card p-6 brutal transition-all hover:-translate-y-1 animate-fade-up"
               style={{ animationDelay: `${i * 70}ms` }}
             >
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-gradient text-white shadow-lg">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary text-white shadow-lg">
                 <Icon className="h-6 w-6" />
               </div>
               <div className="flex flex-col gap-1">
