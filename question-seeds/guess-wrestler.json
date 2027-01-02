@@ -1,0 +1,1000 @@
+[
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "هالك هوغان",
+    "image": "guess-wrestler/1.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "جون سينا",
+    "image": "guess-wrestler/2.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ذا روك",
+    "image": "guess-wrestler/3.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "بريت هارت",
+    "image": "guess-wrestler/4.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ريك فلير",
+    "image": "guess-wrestler/5.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "راندي سافاج",
+    "image": "guess-wrestler/6.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "أولتيميت واريور",
+    "image": "guess-wrestler/7.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "أندريه العملاق",
+    "image": "guess-wrestler/8.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "غولدبيرغ",
+    "image": "guess-wrestler/9.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "باتيستا",
+    "image": "guess-wrestler/10.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ري ميستيريو",
+    "image": "guess-wrestler/11.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "رومان رينز",
+    "image": "guess-wrestler/12.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "سي إم بانك",
+    "image": "guess-wrestler/13.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "دانيال براين",
+    "image": "guess-wrestler/14.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "كيرت أنغل",
+    "image": "guess-wrestler/15.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "براي وايت",
+    "image": "guess-wrestler/16.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "بيغ شو",
+    "image": "guess-wrestler/17.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "بوكر تي",
+    "image": "guess-wrestler/18.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "إيدي غيريرو",
+    "image": "guess-wrestler/19.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "جيف هاردي",
+    "image": "guess-wrestler/20.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ميك فولي",
+    "image": "guess-wrestler/21.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "كيفن ناش",
+    "image": "guess-wrestler/22.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "سكوت هول",
+    "image": "guess-wrestler/23.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ستينغ",
+    "image": "guess-wrestler/24.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "سيث رولينز",
+    "image": "guess-wrestler/25.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "شارلوت فلير",
+    "image": "guess-wrestler/26.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "روندا راوزي",
+    "image": "guess-wrestler/27.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "ساشا بانكس",
+    "image": "guess-wrestler/28.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "كودي رودز",
+    "image": "guess-wrestler/29.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "درو ماكنتاير",
+    "image": "guess-wrestler/30.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "جاي أوسو",
+    "image": "guess-wrestler/31.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "ريا ريبلي",
+    "image": "guess-wrestler/32.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "بيانكا بيلير",
+    "image": "guess-wrestler/33.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 250,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "أسوكا",
+    "image": "guess-wrestler/34.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "إيه جاي ستايلز",
+    "image": "guess-wrestler/35.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ساموا جو",
+    "image": "guess-wrestler/36.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "شينسكي ناكامورا",
+    "image": "guess-wrestler/37.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "سيزارو",
+    "image": "guess-wrestler/38.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "دولف زيغلر",
+    "image": "guess-wrestler/39.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "جيمي أوسو",
+    "image": "guess-wrestler/40.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "غونثر",
+    "image": "guess-wrestler/41.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "داميان بريست",
+    "image": "guess-wrestler/42.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "برون بريكر",
+    "image": "guess-wrestler/43.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "تيفاني ستراتون",
+    "image": "guess-wrestler/44.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "إيو سكاي",
+    "image": "guess-wrestler/45.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "جايد كارغيل",
+    "image": "guess-wrestler/46.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "بوبي لاشلي",
+    "image": "guess-wrestler/47.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "برون سترومان",
+    "image": "guess-wrestler/48.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "بينتا",
+    "image": "guess-wrestler/49.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ري فينيكس",
+    "image": "guess-wrestler/50.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "كيني أوميغا",
+    "image": "guess-wrestler/51.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "ويل أوسبراي",
+    "image": "guess-wrestler/52.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "جون موكسلي",
+    "image": "guess-wrestler/53.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "إم جي إف",
+    "image": "guess-wrestler/54.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "سويرف ستريكلاند",
+    "image": "guess-wrestler/55.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "توني ستورم",
+    "image": "guess-wrestler/56.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "كريستيان كيج",
+    "image": "guess-wrestler/57.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "روب فان دام",
+    "image": "guess-wrestler/58.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "سابو",
+    "image": "guess-wrestler/59.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "دايموند دالاس بيج",
+    "image": "guess-wrestler/60.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "أوين هارت",
+    "image": "guess-wrestler/61.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "يوكوزونا",
+    "image": "guess-wrestler/62.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "تشاينا",
+    "image": "guess-wrestler/63.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذه المصارعة؟",
+    "answer": "ميكي جيمس",
+    "image": "guess-wrestler/64.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "كازوتشيكا أوكادا",
+    "image": "guess-wrestler/65.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "هيروشي تاناهاشي",
+    "image": "guess-wrestler/66.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 500,
+    "difficulty": "medium",
+    "question": "من هذا المصارع؟",
+    "answer": "جو هندري",
+    "image": "guess-wrestler/67.jpg"
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "بروزير برودي",
+    "image": "guess-wrestler/68.jpg",
+    "options": [
+      "أندرتيكر",
+      "برونو سامارتينو",
+      "بروزير برودي",
+      "فيدر"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "ستان هانسن",
+    "image": "guess-wrestler/69.jpg",
+    "options": [
+      "ستان هانسن",
+      "داستي رودز",
+      "فيرن غانييه",
+      "ذا شيك"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "تيري فانك",
+    "image": "guess-wrestler/70.jpg",
+    "options": [
+      "شون مايكلز",
+      "ذا شيك",
+      "دوري فانك جونيور",
+      "تيري فانك"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "هارلي ريس",
+    "image": "guess-wrestler/71.jpg",
+    "options": [
+      "برونو سامارتينو",
+      "هارلي ريس",
+      "دوري فانك جونيور",
+      "بريتيش بولدوغ"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "بوب باكلاند",
+    "image": "guess-wrestler/72.jpg",
+    "options": [
+      "بوب باكلاند",
+      "كارلوس كولون",
+      "دوري فانك جونيور",
+      "غورجس جورج"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "سوبرستار بيلي غراهام",
+    "image": "guess-wrestler/73.jpg",
+    "options": [
+      "سوبرستار بيلي غراهام",
+      "كارلوس كولون",
+      "ذا شيك",
+      "سيد فيشوس"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "لو ثيسز",
+    "image": "guess-wrestler/74.jpg",
+    "options": [
+      "كارلوس كولون",
+      "ذا شيك",
+      "برونو سامارتينو",
+      "لو ثيسز"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "نيك بوكوينكل",
+    "image": "guess-wrestler/75.jpg",
+    "options": [
+      "ريك رود",
+      "مستر بيرفكت",
+      "شون مايكلز",
+      "نيك بوكوينكل"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "عبد الله الجزار",
+    "image": "guess-wrestler/76.jpg",
+    "options": [
+      "برونو سامارتينو",
+      "غورجس جورج",
+      "عبد الله الجزار",
+      "سيد فيشوس"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "ميل ماسكاراس",
+    "image": "guess-wrestler/77.jpg",
+    "options": [
+      "أتلانتيس",
+      "ميل ماسكاراس",
+      "أندرادي",
+      "بيرو أغوايو"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "إل سانتو",
+    "image": "guess-wrestler/78.jpg",
+    "options": [
+      "أتلانتيس",
+      "أندرادي",
+      "بيرو أغوايو",
+      "إل سانتو"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "بلو ديمون",
+    "image": "guess-wrestler/79.jpg",
+    "options": [
+      "أتلانتيس",
+      "بيرو أغوايو",
+      "دراغون لي",
+      "بلو ديمون"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "دكتور واغنر جونيور",
+    "image": "guess-wrestler/80.jpg",
+    "options": [
+      "أتلانتيس",
+      "دكتور واغنر جونيور",
+      "نيغرو كاساس",
+      "بانديدو"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "أولتيمو دراغون",
+    "image": "guess-wrestler/81.jpg",
+    "options": [
+      "أندرادي",
+      "نيغرو كاساس",
+      "أولتيمو دراغون",
+      "بيرو أغوايو"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "جوشين لايغر",
+    "image": "guess-wrestler/82.jpg",
+    "options": [
+      "ميتسوهارو ميساوا",
+      "أكيرا تاوي",
+      "جوشين لايغر",
+      "تيتسويا نايتو"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "غريت موتا",
+    "image": "guess-wrestler/83.jpg",
+    "options": [
+      "جاينت بابا",
+      "ميتسوهارو ميساوا",
+      "غريت موتا",
+      "تيتسويا نايتو"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "أنطونيو إينوكي",
+    "image": "guess-wrestler/84.jpg",
+    "options": [
+      "أنطونيو إينوكي",
+      "تورو يانو",
+      "جاينت بابا",
+      "جاي وايت"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "ماساهيرو تشونو",
+    "image": "guess-wrestler/85.jpg",
+    "options": [
+      "جاي وايت",
+      "أكيرا تاوي",
+      "ماساهيرو تشونو",
+      "ميتسوهارو ميساوا"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "شينيا هاشيموتو",
+    "image": "guess-wrestler/86.jpg",
+    "options": [
+      "شينيا هاشيموتو",
+      "جاي وايت",
+      "كونوسكي تاكيشيتا",
+      "ميتسوهارو ميساوا"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "كينتا كوباشي",
+    "image": "guess-wrestler/87.jpg",
+    "options": [
+      "هيرومو تاكاهاشي",
+      "كونوسكي تاكيشيتا",
+      "كينتا كوباشي",
+      "أكيرا تاوي"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "جون أكياما",
+    "image": "guess-wrestler/88.jpg",
+    "options": [
+      "أكيرا تاوي",
+      "جاينت بابا",
+      "توشياكي كاوادا",
+      "جون أكياما"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "كوتا إيبوشي",
+    "image": "guess-wrestler/89.jpg",
+    "options": [
+      "كوتا إيبوشي",
+      "جاينت بابا",
+      "جاي وايت",
+      "هيرومو تاكاهاشي"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "مينورو سوزوكي",
+    "image": "guess-wrestler/90.jpg",
+    "options": [
+      "مينورو سوزوكي",
+      "زاك سيبر جونيور",
+      "كونوسكي تاكيشيتا",
+      "جاي وايت"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "توموهيرو إيشي",
+    "image": "guess-wrestler/91.jpg",
+    "options": [
+      "ميتسوهارو ميساوا",
+      "جاي وايت",
+      "هيرومو تاكاهاشي",
+      "توموهيرو إيشي"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "ميستيكو",
+    "image": "guess-wrestler/92.jpg",
+    "options": [
+      "ميستيكو",
+      "بانديدو",
+      "دراغون لي",
+      "كوماندر"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "إل إيه بارك",
+    "image": "guess-wrestler/93.jpg",
+    "options": [
+      "سانتوس إسكوبار",
+      "إل إيه بارك",
+      "دراغون لي",
+      "كوماندر"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "سايكو كلاون",
+    "image": "guess-wrestler/94.jpg",
+    "options": [
+      "أندرادي",
+      "سايكو كلاون",
+      "دراغون لي",
+      "بانديدو"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "إل هيخو ديل فيكينغو",
+    "image": "guess-wrestler/95.jpg",
+    "options": [
+      "أندرادي",
+      "كوماندر",
+      "إل هيخو ديل فيكينغو",
+      "سانتوس إسكوبار"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "نيك غيج",
+    "image": "guess-wrestler/96.jpg",
+    "options": [
+      "نيك غيج",
+      "مايك بيلي",
+      "فرانكي كازاريان",
+      "مات كاردونا"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "دانهاوزن",
+    "image": "guess-wrestler/97.jpg",
+    "options": [
+      "كولت كابانا",
+      "دانهاوزن",
+      "سامي كاليهان",
+      "مات كاردونا"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذه المصارعة؟",
+    "answer": "جوردين غريس",
+    "image": "guess-wrestler/98.jpg",
+    "options": [
+      "جوردين غريس",
+      "كيلاني جوردان",
+      "ريهو",
+      "كيلر كيلي"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذا المصارع؟",
+    "answer": "إيليا دراغونوف",
+    "image": "guess-wrestler/99.jpg",
+    "options": [
+      "أوبا فيمي",
+      "إيليا دراغونوف",
+      "كريستوفر دانييلز",
+      "ويس لي"
+    ]
+  },
+  {
+    "category": "guess-wrestler",
+    "points": 750,
+    "difficulty": "hard",
+    "question": "من هذه المصارعة؟",
+    "answer": "جوليا",
+    "image": "guess-wrestler/100.jpg",
+    "options": [
+      "روزماري",
+      "جوليا",
+      "كيلر كيلي",
+      "تايا فالكيري"
+    ]
+  }
+]
